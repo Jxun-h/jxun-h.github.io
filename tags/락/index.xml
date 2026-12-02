@@ -11,12 +11,12 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:00:00 +0900</lastBuildDate>
     <atom:link href="https://jxun-h.github.io/tags/%EB%9D%BD/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>같은 번호가 두 건에 찍히는 이유</title>
       <link>https://jxun-h.github.io/engineering/03-serial-number-contention/</link>
-      <pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
       <guid>https://jxun-h.github.io/engineering/03-serial-number-contention/</guid>
       <description>유일해야 하는 값은 애플리케이션이 아니라 DB 가 보장한다.</description>
     </item>
