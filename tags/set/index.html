@@ -1,252 +1,47 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>set | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/tags/set/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/tags/set/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="set" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/tags/set/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="set"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/tags/">Tags</a></div>
-  <h1>
-    set
-    <a href="/tags/set/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[Programmers] 외벽 점검 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 Programmers 외벽 점검 with Python 💡 조건 외벽의 총 둘레길이 (1 &lt;= n &lt;= 200)
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>Set | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/tags/set/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/tags/set/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/tags/set/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/tags/set/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="Set"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="Set"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/tags/>Tags</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>Set
+<a href=/tags/set/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[Programmers] 외벽 점검 with Python</h2></header><div class=entry-content><p>📌 Programmers 외벽 점검 with Python 💡 조건 외벽의 총 둘레길이 (1 &lt;= n &lt;= 200)
 취약 지점의 위치가 담긴 배열 (1&lt; = weak &lt;= 15) 서로 다른 두 취약점의 위치가 같을 경우는 없다. 취약지점의 위치는 오름차순이다. (0 &lt;= weak의 원소 &lt;= n-1) 친구가 1시간 동안 이동할 수 있는 거리 (1&lt;= dist &lt;= 8) 친구들을 최소한으로 투입시켜서 외벽 점검을 해야한다.
-만약 친구들이 모두 투입되어도 외벽을 모두 점검할 수 없다면, -1을 출력....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-12-06 00:00:00 +0000 UTC'>December 6, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [Programmers] 외벽 점검 with Python" href="https://jxun-h.github.io/posts/problem-solving/programmers-%EC%99%B8%EB%B2%BD-%EC%A0%90%EA%B2%80-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[Programmers] 후보키 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 Programmers 후보키 with Python 💡 조건 relation 은 2차원 문자열 배열이다.
+만약 친구들이 모두 투입되어도 외벽을 모두 점검할 수 없다면, -1을 출력. 순열, 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 print(solution(12, [1, 5, 6, 10], [1, 2, 3, 4], 2)) 실행결과 2 ⌨️ 문제 풀이 점검 해야할 외벽의 길이를 구하기 위해 weak의 길이를 leng 이라는 변수에 담아준다.
+총 n 만큼의 외벽이 있으니, weak 의 길이만큼 순회하면서 weak 의 원소에 n을 더하여
+원형 모양의 외벽을 펼쳐준다고 생각하자.
+answer의 값은 점검을 투입할 수 있는 친구들의 수(dist의 길이)보다 1 많게 저장한다.
+이 과정이 있어야 모두 투입시켜도 안될 때 -1을 출력하게 할 수 있다.
+취약점 어디서부터 시작할지에 따라서 인원의 수가 적어질 수도, 많아질 수도 있다.
+그렇기 때문에 start(출발지점) 을 weak의 길이만큼 순회시켜 돌게하고,
+친구들이 투입될 순서는 permutations 함수를 통해 변경한다.
+count = 0으로 초기화 한 뒤, position을 정한다.
+취약점 배열에서 start 번째에서
+친구들의 1시간동안 이동거리를 permutations로 뽑아낸 배열의 count - 1 번째의 값을
+빼준 것이 position 값이다.
+그렇다면, 취약점 시작부분(start) 부터 취약점 시작부분(start) + 취약점의 개수(leng)까지 순회하면서(index)
+현재 포지션 값이 취약점배열의 index에 해당하는 값보다 작다면 count += 1 을 해준다.
+count 가 혹시 친구의 수를 넘었다면 바로 중단한다.
+그게 아니라면 작업을 한 후, position을 갱신한다.
+answer 와 count 중에 가장 작은 것을 answer에 담아 갱신한 뒤, answer가 dist의 길이보다 크다면 -1을 반환하고
+그게 아니라면 answer를 반환한다.
+...</p></div><footer class=entry-footer><span title=2021-12-06T00:00:00+00:00>2021년 12월 6일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [Programmers] 외벽 점검 with Python" href=https://jxun-h.github.io/posts/problem-solving/programmers-%EC%99%B8%EB%B2%BD-%EC%A0%90%EA%B2%80-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[Programmers] 후보키 with Python</h2></header><div class=entry-content><p>📌 Programmers 후보키 with Python 💡 조건 relation 은 2차원 문자열 배열이다.
 1 &lt;= relation 의 컬럼의 길이 &lt;= 8
 1 &lt;= relation 의 로우의 길이 &lt;= 20
 1 &lt;= relation 의 모든 문자열의 길이 &lt;= 8, 알파벳 소문자와 숫자로만 이루어져 있다.
 중복되는 튜플은 없다. 학생들의 인적사항이 주어졌을 때, 후보 키의 최대 개수를 구하라.
-즉, 학생들을 구별할 수 있는 유일성과 최소성을 지키는 키의 조합의 개수를 구하면 된다. 조합의 개수를 구하는 문제 🔖 예제 및 실행결과 예제 [[&#34;100&#34;,&#34;ryan&#34;,&#34;music&#34;,&#34;2&#34;],[&#34;200&#34;,&#34;apeach&#34;,&#34;math&#34;,&#34;2&#34;],[&#34;300&#34;,&#34;tube&#34;,&#34;computer&#34;,&#34;3&#34;],[&#34;400&#34;,&#34;con&#34;,&#34;computer&#34;,&#34;4&#34;],[&#34;500&#34;,&#34;muzi&#34;,&#34;music&#34;,&#34;3&#34;],[&#34;600&#34;,&#34;apeach&#34;,&#34;music&#34;,&#34;2&#34;]] 실행결과 2 ⌨️ 문제 풀이 row와 column 의 개수를 구해 변수로 둔다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-11-27 00:00:00 +0000 UTC'>November 27, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [Programmers] 후보키 with Python" href="https://jxun-h.github.io/posts/problem-solving/programmers-%ED%9B%84%EB%B3%B4%ED%82%A4-with-python/"></a>
-</article>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+즉, 학생들을 구별할 수 있는 유일성과 최소성을 지키는 키의 조합의 개수를 구하면 된다. 조합의 개수를 구하는 문제 🔖 예제 및 실행결과 예제 [["100","ryan","music","2"],["200","apeach","math","2"],["300","tube","computer","3"],["400","con","computer","4"],["500","muzi","music","3"],["600","apeach","music","2"]] 실행결과 2 ⌨️ 문제 풀이 row와 column 의 개수를 구해 변수로 둔다.
+키값이 될 수 있는 1개부터 column 의 길이의 조합을 각각 구해서 candidates에 저장한다.
+1번에서 구한 조합의 경우의 수를 순회하면서 해당되는 relation 의 데이터를 tmp 에 저장한 후
+set() 으로 자료형을 변경하여 중복을 제거한 후, row의 개수와 비교한다.
+만약 같다면, 후보키가 될 수 있는 것이기에 unique 변수에 저장한다
+추출한 데이터가 유일성을 가지는지에 대해서 검사하는 것.
+answer 변수에 3번 작업을 통해 나온 unique 변수에 있는 데이터를 set() 자료형으로 중복을 제거한 뒤 저장한다.
+unique 변수의 길이만큼 순회하면서 (i)
+i 이후의 각 키조합에 (j) i가 포함이 되어 있다면, answer에서 j를 제거한다.
+i가 j에 포함이 된다면, j는 원소 하나가 빠져도 최소성을 만족하지 않기에 제거하는 것.
+answer의 길이를 반환
+...</p></div><footer class=entry-footer><span title=2021-11-27T00:00:00+00:00>2021년 11월 27일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [Programmers] 후보키 with Python" href=https://jxun-h.github.io/posts/problem-solving/programmers-%ED%9B%84%EB%B3%B4%ED%82%A4-with-python/></a></article></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

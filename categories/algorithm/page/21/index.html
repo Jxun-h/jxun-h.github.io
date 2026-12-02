@@ -1,367 +1,97 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>Algorithm | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/categories/algorithm/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/categories/algorithm/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="Algorithm" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/categories/algorithm/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="Algorithm"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/categories/">Categories</a></div>
-  <h1>
-    Algorithm
-    <a href="/categories/algorithm/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[Programmers] 순위 검색 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 Programmers - 순위 검색 💡 조건 및 풀이 조건을 만족하는 사람 중 코딩테스트 점수를 X점 이상 받은 사람은 모두 몇 명인가?
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>Algorithm | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/categories/algorithm/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/categories/algorithm/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/categories/algorithm/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/categories/algorithm/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="Algorithm"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="Algorithm"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/categories/>Categories</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>Algorithm
+<a href=/categories/algorithm/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[Programmers] 표 편집 with Python</h2></header><div class=entry-content><p>📌 Programmers - 표 편집 💡 조건 및 풀이 표의 원본 행의 개수를 나타내는 변수 n
+5 ≤ n ≤ 1,000,000 처음에 선택되어 있는 행의 위치 k
+0 ≤ k &lt; n 수행한 명령어들이 담긴 문자열 배열 cmd
+1 ≤ cmd의 원소 개수 ≤ 200,000 cmd의 각 원소는 "U X", "D X", "C", "Z" 중 하나 Linked List 자료구조 문제 표의 모든 행을 제거하여, 행이 하나도 남지 않는 경우는 입력으로 주어지지 않는다. 원래대로 복구할 행이 없을 때(즉, 삭제된 행이 없을 때) “Z"가 명령어로 주어지는 경우는 없다. 정답은 표의 0행부터 n - 1행까지에 해당되는 O, X를 순서대로 이어붙인 문자열 형태로 return 🔖 예제 및 실행결과 예제 print(solution(8, 2, ["D 2", "C", "U 3", "C", "D 4", "C", "U 2", "Z", "Z"])) print(solution(8, 2, ["D 2", "C", "U 3", "C", "D 4", "C", "U 2", "Z", "Z", "U 1", "C"])) 실행결과 "OOOOXOOO" "OOXOXOOO" ⌨️ 문제 풀이 Double Linked List 자료구조를 알고, 구현할 수 있다면 풀이가 가능한 문제이다. Double Linked List 는 쉽게 말해 각 노드의 포인터가 다음, 혹은 이전의 노드를 가리키는 정보를 두개 담고 있다. 연결리스트를 사용해 cmd 에 있는 명령을 수행하기 전의 원본 표의 데이터를 입력한다. class Node: def __init__(self, data=None, state=1): # 노드의 정보, 값을 저장 self.value = data # 노드가 가지고 있을 전, 후를 가리키는 값은 None으로 초기화 self.next = None self.priv = None def __init__(self): self.header = Node() self.tail = Node() self.header.next = self.tail self.header.priv = self.header self.tail.next = self.tail self.tail.priv = self.header self.pointer = self.header linkedlist = DoubleLinkedList() pointer = linkedlist.header for i in range(n): # 노드를 추가함 linkedlist.add(Node(i)) 가장 처음에 가리키고 있는 포인터를 정해주어야하기 때문에 현재 연결리스트의 포인터를 k로 맞춰주는 작업을 한다. # 포인터의 값이 k와 다르면 계속 반복 while pointer.value != k: # 포인터는 현재 포인터의 다음 것을 가리킨다. pointer = pointer.next cmd를 순회하면서 요쳉에 대한 작업을 진행한다.
+삭제를 진행하고, 복구를 하는 작업은 stack(list) 을 하나 만들어, 삭제가 진행됐을 때 저장한다.
+복구를 할 때는 리스트에서 pop 을 하여 데이터를 꺼내오면 된다. 삭제의 작업은 다음과 같다.
+삭제될 노드를 미리 stack 에 넣어준 뒤,
+현재의 포인터 기준으로 이전 노드에서 자신을 가리키던 것을 다음 노드를 가리키게 해주면 된다. def delete(self, pointer): if pointer.priv == self.header: self.header.next = pointer.next pointer.next.priv = self.header return self.header.next elif pointer.next == self.tail: _pointer = pointer.priv self.tail.priv = _pointer _pointer.next = self.tail return _pointer else: _pointer = pointer.next pointer.priv.next = pointer.next pointer.next.priv = pointer.priv return _pointer 복구의 작업은 다음과 같다.
+복구될 노드를 stack에서 뽑아 변수에 저장한 뒤, 추가를 해준다. def add(self, node): self.pointer.next = node node.priv = self.pointer node.next = self.tail self.pointer = node 가리키는 곳을 이동하는 것은 이동하려는 칸의 수만큼 반복문을 통해 옮겨주면 된다. def move(self, pointer, v, step): for _ in range(step): if v == 'D': pointer = pointer.next else: pointer = pointer.priv return pointer 🖥 소스 코드 class Node: def __init__(self, data=None, state=1): # 노드의 정보, 값을 저장 self.value = data # 노드가 가지고 있을 전, 후를 가리키는 값은 None으로 초기화 self.next = None self.priv = None class DoubleLinkedList: def __init__(self): self.header = Node() self.tail = Node() self.header.next = self.tail self.header.priv = self.header self.tail.next = self.tail self.tail.priv = self.header self.pointer = self.header def add(self, node): self.pointer.next = node node.priv = self.pointer node.next = self.tail self.pointer = node def move(self, pointer, v, step): for _ in range(step): if v == 'D': pointer = pointer.next else: pointer = pointer.priv return pointer def delete(self, pointer): if pointer.priv == self.header: self.header.next = pointer.next pointer.next.priv = self.header return self.header.next elif pointer.next == self.tail: _pointer = pointer.priv self.tail.priv = _pointer _pointer.next = self.tail return _pointer else: _pointer = pointer.next pointer.priv.next = pointer.next pointer.next.priv = pointer.priv return _pointer def insert(self, pointer): pointer.priv.next = pointer pointer.next.priv = pointer def get_answer(n, linkedlist): # 답이 될 리스트 생성 answer = ['X' for _ in range(n)] # 연결리스트의 첫 헤더부터 포인터를 따라 순차적으로 방문하여 # answer 원소 갱신 pointer = linkedlist.header.next while pointer != linkedlist.tail: answer[pointer.value] = 'O' pointer = pointer.next return ''.join(answer) def solution(n, k, cmd): # double linked list 초기화 linkedlist = DoubleLinkedList() # 포인터 설정 pointer = linkedlist.header # 삭제 요청 수행 시 삭제된 노드를 넣을 쓰레기통 stack = [] for i in range(n): # 노드를 추가함 linkedlist.add(Node(i)) # 포인터의 값이 k와 다르면 계속 반복 while pointer.value != k: # 포인터는 현재 포인터의 다음 것을 가리킨다. pointer = pointer.next # 요청 문자에 대하 수행 시작 for string in cmd: # 삭제 요청 if string == 'C': # 현재 삭제될 포인터를 쓰레기통에 넣음 stack.append(pointer) # 연결 리스트에서 노드를 삭제 pointer = linkedlist.delete(pointer) # 복구 요청 elif string == 'Z': # 쓰레기 통에 가장 마지막으로 추가된 노드 추출 # == 연결 리스트에서 가장 최근에 삭제된 노드 _pointer = stack.pop() # 연결리스트에 삽입 linkedlist.insert(_pointer) else: v, step = string.split() # 포인터 이동 pointer = linkedlist.move(pointer, v, int(step)) # 답 만들기 answer = get_answer(n, linkedlist) return answer print(solution(8, 2, ["D 2", "C", "U 3", "C", "D 4", "C", "U 2", "Z", "Z"])) print(solution(8, 2, ["D 2", "C", "U 3", "C", "D 4", "C", "U 2", "Z", "Z", "U 1", "C"])) 💾 느낀점 문제를 풀지 못해서 다른 분의 아이디어를 참고하여 연결리스트를 먼저 구현해보고자 했었다.
+자료구조를 class 형식으로 구현하는 연결리스트에 놀랬다.
+처음보는 자료구조였고, 감탄할 수밖에 없는 풀이였다.
+그 후 이중 연결 리스트를 보면서 비슷한 유형의 문제가 나온다면
+연결리스트를 구현해서 풀어보고 싶다는 생각을 했다. 단순히 stack에 삭제한 노드 번호를 넣고, 노드번호를 이분탐색으로 제자리에 복구하려는 시도를 했으나
+구현부분이 까다롭고 구현하면서도 조금씩 제한되고 구현하기에 어려운 부분이 있어 풀이를 참고 했다. 현재까지 2회 풀었는데, 아직 이전 소스를 참고하지 않고 완벽하게 이중 연결 리스트를 구현하기가 어려웠다.
+매일 볼때마다 조금은 새로운 이중 연결 리스트 구현 방법의 숙달과 관련 문제 풀이가 필요할 것 같다.</p></div><footer class=entry-footer><span title=2021-10-17T00:00:00+00:00>2021년 10월 17일</span>&nbsp;·&nbsp;<span>5 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [Programmers] 표 편집 with Python" href=https://jxun-h.github.io/posts/problem-solving/programmers-%ED%91%9C-%ED%8E%B8%EC%A7%91-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[Programmers] 순위 검색 with Python</h2></header><div class=entry-content><p>📌 Programmers - 순위 검색 💡 조건 및 풀이 조건을 만족하는 사람 중 코딩테스트 점수를 X점 이상 받은 사람은 모두 몇 명인가?
 를 구하는 문제
-&#39;-&#39; 표시는 해당 조건을 고려하지 않겠다는 의미.
-&#34;cpp and - and senior and pizza 500&#34; 은를 의미한다.
-&#34;cpp로 코딩테스트를 봤으며, 경력은 senior 이면서 소울푸드로 pizza를 선택한 지원자 중 코딩테스트 점수를 500점 이상 받은 사람은 모두 몇 명인가?&#34;
+'-' 표시는 해당 조건을 고려하지 않겠다는 의미.
+"cpp and - and senior and pizza 500" 은를 의미한다.
+"cpp로 코딩테스트를 봤으며, 경력은 senior 이면서 소울푸드로 pizza를 선택한 지원자 중 코딩테스트 점수를 500점 이상 받은 사람은 모두 몇 명인가?"
 브루트포스 알고리즘 유형의 문제에 해당한다.
-🔖 예제 및 실행결과 예제 info = [&#34;java backend junior pizza 150&#34;, &#34;python frontend senior chicken 210&#34;, &#34;python frontend senior chicken 150&#34;,&#34;cpp backend senior pizza 260&#34;, &#34;java backend junior chicken 80&#34;, &#34;python backend senior chicken 50&#34;] query = [&#34;java and backend and junior and pizza 100&#34;, &#34;python and frontend and senior and chicken 200&#34;, &#34;cpp and - and senior and pizza 250&#34;, &#34;- and backend and senior and - 150&#34;, &#34;- and - and - and chicken 100&#34;, &#34;- and - and - and - 150&#34;] 실행결과 [1,1,1,1,2,4] ⌨️ 문제 풀이 info 배열을 순회하며 얻은 데이터를 잘라 배열로 만들고, 그 배열을 각각 데이터와 점수 부분으로 나누어 준다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-14 00:00:00 +0000 UTC'>October 14, 2021</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [Programmers] 순위 검색 with Python" href="https://jxun-h.github.io/posts/problem-solving/programmers-%EC%88%9C%EC%9C%84-%EA%B2%80%EC%83%89-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 10775 공항 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 10775 공항 💡 조건 및 풀이 공항에는 G개의 게이트가 있으며 각각은 1에서 G까지의 번호를 가지고 있다. 공항에는 P개의 비행기가 순서대로 도착할 예정. i번째 비행기를 1번부터 gi (1 ≤ gi ≤ G) 번째 게이트중 하나에 영구적으로 도킹 비행기가 어느 게이트에도 도킹할 수 없다면 공항이 폐쇄되고, 이후 어떤 비행기도 도착할 수 없다. Union - Find 알고리즘 유형의 문제 비행기를 최대 몇 대 도킹시킬 수 있는지 구하는 문제. 게이트의 수 G (1 ≤ G ≤ 105)...</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-13 00:00:00 +0000 UTC'>October 13, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 10775 공항 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-10775-%EA%B3%B5%ED%95%AD-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[Programmers] 메뉴 리뉴얼 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 Programmers - 메뉴 리뉴얼 💡 조건 및 풀이 orders 배열의 크기는 2 이상 20 이하. orders 배열의 각 원소는 크기가 2 이상 10 이하인 문자열.
+🔖 예제 및 실행결과 예제 info = ["java backend junior pizza 150", "python frontend senior chicken 210", "python frontend senior chicken 150","cpp backend senior pizza 260", "java backend junior chicken 80", "python backend senior chicken 50"] query = ["java and backend and junior and pizza 100", "python and frontend and senior and chicken 200", "cpp and - and senior and pizza 250", "- and backend and senior and - 150", "- and - and - and chicken 100", "- and - and - and - 150"] 실행결과 [1,1,1,1,2,4] ⌨️ 문제 풀이 info 배열을 순회하며 얻은 데이터를 잘라 배열로 만들고, 그 배열을 각각 데이터와 점수 부분으로 나누어 준다. temp = j.split() condition = temp[:-1] score = int(temp[-1]) 지원서에 입력한 4개의 값 range(4)의 데이터를 combinations 을 이용해
+짝을 지어 각 1부터 4개까지의 경우의 수와 점수를 dict 자료구조에 넣어준다. for i in range(5): comb = list(combinations(range(4), i)) for c in comb: test_case = condition.copy() for idx in c: test_case[idx] = '-' case = ''.join(test_case) if case not in data: data[case] = [score] else: data[case].append(score) 이분탐색 라이브러리인 bisect 라이브러리를 사용해 사용을 할 것이기 때문에 dict 자료구조의 value를 정렬해준다. 파라미터로 받아온 sql을 순차적으로 돌면서 and 문자열을 ‘‘로 바꾸어주고 split 해준다.
+test_query 와 test_score 로 나누어주고, test_query에 해당하는 인원 중(data의 key)
+test_score 이상의 점수를 얻은(data의 value) 인원의 수를 계산하여 answer에 입력해준다. 🖥 소스 코드 from itertools import combinations from bisect import bisect_left def solution(info, query): answer, data, sql = [], {}, [] n, m = len(info), len(query) for j in info: temp = j.split() condition = temp[:-1] score = int(temp[-1]) for i in range(5): comb = list(combinations(range(4), i)) for c in comb: test_case = condition.copy() for idx in c: test_case[idx] = '-' case = ''.join(test_case) if case not in data: data[case] = [score] else: data[case].append(score) for i in data.values(): i.sort() for i in range(m): sql = query[i].replace('and', '').split() test_query = ''.join(sql[:-1]) test_score = int(sql[-1]) if test_query in data: idx = bisect_left(data[test_query], test_score) answer.append(len(data[test_query]) - idx) else: answer.append(0) return answer 💾 느낀점 모든 경우의 수를 data 에 입력하여 찾는 아이디어를 구상하는 것이 힘이 들었다. sql에 해당하는 지원자를 이분탐색으로 찾을 아이디어와 dict 자료구조를 사용할 아이디어를 떠올리니
+구현하는데에는 큰 무리가 없었던 것 같다. 포스팅 내용을 보니 아예 아이디어를 얻지 못한 분들이 보시기에 괜찮을까 라는 생각이 들면서,
+설명하는 능력이 조금 부족하다고 느낀다.</p></div><footer class=entry-footer><span title=2021-10-14T00:00:00+00:00>2021년 10월 14일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [Programmers] 순위 검색 with Python" href=https://jxun-h.github.io/posts/problem-solving/programmers-%EC%88%9C%EC%9C%84-%EA%B2%80%EC%83%89-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 10775 공항 with Python</h2></header><div class=entry-content><p>📌 BOJ 10775 공항 💡 조건 및 풀이 공항에는 G개의 게이트가 있으며 각각은 1에서 G까지의 번호를 가지고 있다. 공항에는 P개의 비행기가 순서대로 도착할 예정. i번째 비행기를 1번부터 gi (1 ≤ gi ≤ G) 번째 게이트중 하나에 영구적으로 도킹 비행기가 어느 게이트에도 도킹할 수 없다면 공항이 폐쇄되고, 이후 어떤 비행기도 도착할 수 없다. Union - Find 알고리즘 유형의 문제 비행기를 최대 몇 대 도킹시킬 수 있는지 구하는 문제. 게이트의 수 G (1 ≤ G ≤ 105)
+비행기의 수 P (1 ≤ P ≤ 105)
+P개의 줄에 gi (1 ≤ gi ≤ G) 🔖 예제 및 실행결과 예제 4 3 4 1 1 실행결과 2 ⌨️ 문제 풀이 각 비행기의 번호를 입력 받을 때 1부터 시작하기 때문에 게이트 수 + 1 만큼 배열 parent 를 생성한다. 배열의 원소값은 각 인덱스 값과 동일하게 하는데, 이것을 부모를 자신으로 둔 것이라고 생각하면 좋다. 비행기의 번호 gi 를 입력 받아 gi의 부모를 찾는다. data = find_parent(parent, gi) 만약 data 가 존재하지 않는 0번 게이트에 도킹을 해야할 경우 반복문을 중단한다. 4번 이 아니라면 res += 1. gi 번 비행기가 data 번 게이트에 도킹을 했고, 그 게이트에는 다른 비행기가 도킹 할 수 없으니
+data - 1 번호의 게이트를 가리키는 게이트가 됐다고 생각하자. union_parent(parent, data, data - 1) 순서대로 들어오는 비행기를 반복적으로 수행하다, 4번 의 조건에 걸리는 경우 반복문을 중단하고 결과를 출력한다. 🖥 소스 코드 from sys import stdin def find_parent(parent, x): if parent[x] != x: parent[x] = find_parent(parent, parent[x]) return parent[x] def union_parent(parent, a, b): a = find_parent(parent,a) b = find_parent(parent,b) if a >b: parent[a] = b else: parent[b] = a g = int(stdin.readline()) p = int(stdin.readline()) parent = [x for x in range(g + 1)] res = 0 for i in range(p): gi = int(stdin.readline()) data = find_parent(parent, gi) if data == 0: break res += 1 union_parent(parent, data, data - 1) print(res) 💾 느낀점 내가 좋아하는 Union-Find 문제이다. 처음 풀어보는 유형이라 조금 헷갈리긴 했지만, 게이트와 비행기의 관계를 조금 파악하니
+소스코드라도 짜면서 시도해볼 수 있었다. 유파 알고리즘 문제는 find_parent, union_parent 의 로직을 외워두니 훨~씬 수월했다.</p></div><footer class=entry-footer><span title=2021-10-13T00:00:00+00:00>2021년 10월 13일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 10775 공항 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-10775-%EA%B3%B5%ED%95%AD-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[Programmers] 메뉴 리뉴얼 with Python</h2></header><div class=entry-content><p>📌 Programmers - 메뉴 리뉴얼 💡 조건 및 풀이 orders 배열의 크기는 2 이상 20 이하. orders 배열의 각 원소는 크기가 2 이상 10 이하인 문자열.
 각 문자열은 알파벳 대문자로만 이루어져 있으며 중복은 허용 안함. course 배열의 크기는 1 이상 10 이하.
 course 배열의 각 원소는 2 이상 10 이하인 자연수가 오름차순으로 정렬 정답은 각 코스요리 메뉴의 구성을 문자열 형식으로 배열에 담아 사전 순으로 오름차순 정렬해서 return
-배열의 각 원소에 저장된 문자열 또한 알파벳 오름차순으로 정렬...</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-13 00:00:00 +0000 UTC'>October 13, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [Programmers] 메뉴 리뉴얼 with Python" href="https://jxun-h.github.io/posts/problem-solving/programmers-%EB%A9%94%EB%89%B4-%EB%A6%AC%EB%89%B4%EC%96%BC-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2143 두 배열의 합 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2143 두 배열의 합 💡 조건 및 풀이 (-1,000,000,000 ≤ T ≤ 1,000,000,000) (1 ≤ n ≤ 1,000) (1 ≤ m ≤ 1,000) 누적합 유형의 문제 두 배열의 부분배열을 사용하여 합을 구해 T를 만들 수 있는 개수를 구한다. 🔖 예제 및 실행결과 예제 5 4 1 3 1 2 3 1 3 2 실행결과 7 ⌨️ 문제 풀이 A 부분 배열의 합들과 B 부분 배열의 합들을 더해 T가 만들어지는 경우의 수를 구하는 문제였다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-12 00:00:00 +0000 UTC'>October 12, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2143 두 배열의 합 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2143-%EB%91%90-%EB%B0%B0%EC%97%B4%EC%9D%98-%ED%95%A9-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1799 비숍 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1799 비숍 💡 조건 및 풀이 체스판의 크기는 10 이하의 자연수 비숍을 놓을 수 있는 곳에는 1, 비숍을 놓을 수 없는 곳에는 0 대각선 방향으로 움직이는 비숍이 이동할 수 있는 경로에 비숍을 놓을 수 없다. 백트래킹 유형의 문제 🔖 예제 및 실행결과 예제 5 1 1 0 1 1 0 1 0 0 0 1 0 1 0 1 1 0 0 0 0 1 0 1 1 1 실행결과 7 ⌨️ 문제 풀이 흑과 백을 구분할 수 있는 체스판을 True 와 False 를 사용해 다시 만든다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-11 00:00:00 +0000 UTC'>October 11, 2021</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1799 비숍 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1799-%EB%B9%84%EC%88%8D-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1967 트리의 지름 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1967 트리의 지름 💡 조건 및 풀이 노드의 개수 (1 ≤ n ≤ 10,000) 첫 번째 정수는 간선이 연결하는 두 노드 중 부모 노드의 번호
+배열의 각 원소에 저장된 문자열 또한 알파벳 오름차순으로 정렬
+만약 가장 많이 함께 주문된 메뉴 구성이 여러 개라면, 모두 배열에 담아 return
+무조건 return 하는 배열의 길이가 1 이상 Python 조합(combinations) 라이브러리를 사용해 구현
+dict를 사용해도 되는 문제.
+정렬이 중요한 문제. 각 손님은 단품메뉴를 2개 이상 주문해야 한다. 최소 2명 이상의 손님으로부터 주문된 단품메뉴 조합에 대해서만 코스요리 메뉴 후보에 포함 🔖 예제 및 실행결과 예제 print(solution(["ABCFG", "AC", "CDE", "ACDE", "BCFG", "ACDEH"], [2, 3, 4])) 실행결과 ["AC", "ACDE", "BCFG", "CDE"] ⌨️ 문제 풀이 주문을 받은 orders 배열을 순차적으로 순회할 반복문.
+순회하며 메뉴들을 리스트로 만들어 정렬.
+코스를 만들 메뉴 개수를 순회할 반복문. « 여기까지 2중 반복문. j
+조합 라이브러리를 사용해 3번 반복문에서 나오는 코스의 메뉴개수만큼 메뉴를 뽑아서
+중복을 없앤 뒤 t문자열에 저장. (t는 j 개를 뽑아 만든 메뉴의 조합입니다.)
+list(set(combinations(data, j))) # set()은 중복을 없애줍니다! t 가 점수판에 없으면 새로 등록시켜 1점 부여
+t 가 점수판에 있으면 1점 부여
+최소 2명 이상의 손님으로부터 주문된 단품메뉴 조합 만 해당하기 때문에
+score에 저장된 점수가 1점 이상이라면 new_score에 (메뉴, 점수) 형식으로 저장 후 점수를 기준으로 정렬
+""" # lambda 설명 x 를 x[1] 기준으로 정렬할건데, -가 붙으면 역순입니다. """ new_score.sort(key=lambda x: -x[1]) 마지막으로 코스요리를 구성할 메뉴 개수를 순회하면서 new_score에 넣은 코스메뉴 후보들을 검사하면서
+정답으로 반환할 배열 answer에 넣어주고, 정렬을 한 뒤 반환 시켜준다.
+...</p></div><footer class=entry-footer><span title=2021-10-13T00:00:00+00:00>2021년 10월 13일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [Programmers] 메뉴 리뉴얼 with Python" href=https://jxun-h.github.io/posts/problem-solving/programmers-%EB%A9%94%EB%89%B4-%EB%A6%AC%EB%89%B4%EC%96%BC-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2143 두 배열의 합 with Python</h2></header><div class=entry-content><p>📌 BOJ 2143 두 배열의 합 💡 조건 및 풀이 (-1,000,000,000 ≤ T ≤ 1,000,000,000) (1 ≤ n ≤ 1,000) (1 ≤ m ≤ 1,000) 누적합 유형의 문제 두 배열의 부분배열을 사용하여 합을 구해 T를 만들 수 있는 개수를 구한다. 🔖 예제 및 실행결과 예제 5 4 1 3 1 2 3 1 3 2 실행결과 7 ⌨️ 문제 풀이 A 부분 배열의 합들과 B 부분 배열의 합들을 더해 T가 만들어지는 경우의 수를 구하는 문제였다.
+두 배열을 각 구간에 해당하는 누적합을 각각의 dict 자료구조에 넣고, 중복되어 나오는 경우 +1 을 해준다.
+A 배열의 키 값을 순차적으로 순회하면서
+구하고자 하는 t 값에서 A 배열의 키 값을 빼준 값이 B배열의 키값으로 있다면,
+res에 해당 B배열의 값과 A배열의 값을 곱하여 더해준다.
+for key in Asum.keys(): if (t - key) in Bsum: res += Bsum[t - key] * Asum[key] ...</p></div><footer class=entry-footer><span title=2021-10-12T00:00:00+00:00>2021년 10월 12일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2143 두 배열의 합 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2143-%EB%91%90-%EB%B0%B0%EC%97%B4%EC%9D%98-%ED%95%A9-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1799 비숍 with Python</h2></header><div class=entry-content><p>📌 BOJ 1799 비숍 💡 조건 및 풀이 체스판의 크기는 10 이하의 자연수 비숍을 놓을 수 있는 곳에는 1, 비숍을 놓을 수 없는 곳에는 0 대각선 방향으로 움직이는 비숍이 이동할 수 있는 경로에 비숍을 놓을 수 없다. 백트래킹 유형의 문제 🔖 예제 및 실행결과 예제 5 1 1 0 1 1 0 1 0 0 0 1 0 1 0 1 1 0 0 0 0 1 0 1 1 1 실행결과 7 ⌨️ 문제 풀이 흑과 백을 구분할 수 있는 체스판을 True 와 False 를 사용해 다시 만든다. 비숍을 놓을 수 있는 좌표를 흑과 백으로 나누어 각각 black 과 white 리스트에 넣어준다. 비숍을 놓고, 놓을 수 없는 곳을 표시할 때 사용할 isused 리스트를 생성한다. 재귀함수를 타고 각 좌표에 해당하는 곳이 isused01, isused02 모두 사용 중이거나
+놓을 수 없는 자리라면 index를 하나 늘리고 다시 재귀. 4번에 해장하지 않으면 비숍을 놓고 놓은 비숍 개수와 index를 1씩 늘리고 재귀 재귀를 빠져나오면 직전에 놓았던 비숍의 정보를 제거하고 다음 좌표로 넘어가기 위해 index + 1 하고 재귀 index값이 흰색 혹은 검정색 비숍 좌표의 길이와 같다면 검정색의 최댓값과 흰색의 최댓값을 각각 Bcnt와 Wcnt에 저장한다. 🖥 소스 코드 from sys import stdin n = int(stdin.readline()) chess_map = [] black = [] white = [] color = [[0] * n for _ in range(n)] for i in range(n): for j in range(n): color[i][j] = (i % 2 == 0 and j % 2 == 0) or (i % 2 != 0 and j % 2 != 0) for i in range(n): chess_map.append(list(map(int, input().split()))) for j in range(n): # True가 검은색 if chess_map[i][j] == 1 and color[i][j] == 1: black.append((i, j)) # False가 흰색 if chess_map[i][j] == 1 and color[i][j] == 0: white.append((i, j)) # 검은색인 경우 Bcnt = 0 # 흰색인 경우 Wcnt = 0 isused01 = [0] * (n * 2 - 1) isused02 = [0] * (n * 2 - 1) def fun(bishop, index, count): global Bcnt, Wcnt if index == len(bishop): rx, ry = bishop[index - 1] # 블랙이면 Bcnt 최대값 if color[rx][ry]: Bcnt = max(Bcnt, count) # 흰색이면 Wcnt 최대값 else: Wcnt = max(Wcnt, count) return x, y = bishop[index] if isused01[x + y] or isused02[x - y + n - 1]: fun(bishop, index + 1, count) else: isused01[x + y] = 1 isused02[x - y + n - 1] = 1 fun(bishop, index + 1, count + 1) isused01[x + y] = 0 isused02[x - y + n - 1] = 0 fun(bishop, index + 1, count) if len(black) > 0: fun(black, 0, 0) if len(white) > 0: fun(white, 0, 0) print(Bcnt + Wcnt) 💾 느낀점 무지성 백트래킹으로 풀려다가 시간초과가 떴다. 백트래킹을 잘하려면 재귀를 잘 짤줄 알아야하는데 아직도 재귀함수가 약점이다. 흑, 백 칸을 구분지어 구현하는데에도 헷갈리는 부분이 있었다. 함수를 구현하고서도 이해가 안되는 부분이 있어서 별표를 많이 쳐놨다. 다시는 풀고 싶지 않은 유형이지만, 그래도 옛날보다는 나아지는 느낌을 받는다.
+다시 풀어봐야겠다.</p></div><footer class=entry-footer><span title=2021-10-11T00:00:00+00:00>2021년 10월 11일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1799 비숍 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1799-%EB%B9%84%EC%88%8D-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1967 트리의 지름 with Python</h2></header><div class=entry-content><p>📌 BOJ 1967 트리의 지름 💡 조건 및 풀이 노드의 개수 (1 ≤ n ≤ 10,000) 첫 번째 정수는 간선이 연결하는 두 노드 중 부모 노드의 번호
 두 번째 정수는 자식 노드
 세 번째 정수는 간선의 가중치 부모 노드의 번호가 작은 것이 먼저 입력되고,
 부모 노드의 번호가 같으면 자식 노드의 번호가 작은 것이 먼저 입력된다. BFS 유형의 문제 루트 노드의 번호는 항상 1
-간선의 가중치는 100보다 크지 않은 양의 정수 트리에 존재하는 모든 경로들 중, 가장 긴 경로를 출력하는 문제이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-11 00:00:00 +0000 UTC'>October 11, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1967 트리의 지름 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1967-%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%A7%80%EB%A6%84-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 13305 주유소 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 13305 주유소 💡 조건 및 풀이 도시의 개수 2 &lt;= N &lt;= 100000 도시를 연결하는 간선의 길이가 N-1개 주어진다. 그리디 알고리즘 유형 문제 제일 왼쪽에서 오른쪽으로 이동하는 최소 비용을 계산 어느 도시에서 기름을 넣어 이동하는 것이 가장 비용이 저렴한지에 대해 계산하면 된다. 서브태스크 점수가 주어진다 17점 모든 주유소의 리터당 가격은 1원 41점 2 &lt;= N &lt;= 1000
+간선의 가중치는 100보다 크지 않은 양의 정수 트리에 존재하는 모든 경로들 중, 가장 긴 경로를 출력하는 문제이다. 🔖 예제 및 실행결과 예제 12 1 2 3 1 3 2 2 4 5 3 5 11 3 6 9 4 7 1 4 8 7 5 9 15 5 10 4 6 11 6 6 12 10 실행결과 45 ⌨️ 문제 풀이 BFS 문제 였지만, 트리의 길이를 구하는 문제라고 하기에 당황을 했다. BFS 를 통해 루트 노드인 1 부터 탐색을 시작해서 가중치가 가장 높은 것을
+반환받아 변수에 담는다. 변수에는 (node, cost) 형식으로 있는데, 이 node 번호를 다시 BFS에 넣어 처리한다. 3번을 통해서 반환 된 (node, cost) 에서 cost가 답이 된다. 다시 설명하자면,
+2번에서 BFS 로 가장 가중치가 많이 쌓이는 노드를 탐색한다. 이를 A-node 라고 하고,
+3번에서 A-node에서부터 가장 가중치가 많이 쌓이는 곳으로 순회를 하여 B-node라고 한다.
+문제에서 설명하듯, 이 두 노드가 가장 높은 가중치를 가지고 있는 경로 즉, 지름이 된다. 🖥 소스 코드 from sys import stdin from collections import deque n = int(stdin.readline()) tree = [[] for _ in range(n + 1)] for _ in range(n - 1): a, b, c = map(int, stdin.readline().split()) tree[a].append((b, c)) tree[b].append((a, c)) def bfs(i): visited = set() q = deque() q.append((i, 0)) visited.add(i) res = (0, 0) while q: now, cost = q.popleft() for n, c in tree[now]: if n not in visited: visited.add(n) t = c + cost q.append((n, t)) if res[1] &lt; t: res = (n, t) return res a = bfs(1) b = bfs(a[0]) print(b[1]) 💾 느낀점 BFS를 응용하여 푸는 문제였다. 두번이나 돌릴 생각을 못해서 헤맸다. 문제를 해석하고 압축하는 능력을 더 키우고, 생각의 전환을 하는 습관을 길러야겠다.</p></div><footer class=entry-footer><span title=2021-10-11T00:00:00+00:00>2021년 10월 11일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1967 트리의 지름 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1967-%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%A7%80%EB%A6%84-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 13305 주유소 with Python</h2></header><div class=entry-content><p>📌 BOJ 13305 주유소 💡 조건 및 풀이 도시의 개수 2 &lt;= N &lt;= 100000 도시를 연결하는 간선의 길이가 N-1개 주어진다. 그리디 알고리즘 유형 문제 제일 왼쪽에서 오른쪽으로 이동하는 최소 비용을 계산 어느 도시에서 기름을 넣어 이동하는 것이 가장 비용이 저렴한지에 대해 계산하면 된다. 서브태스크 점수가 주어진다 17점 모든 주유소의 리터당 가격은 1원 41점 2 &lt;= N &lt;= 1000
 제일 왼쪽 도시부터 제일 오른쪽 도시까지의 거리는 최대 10000,
-리터 당 가격은 최대 10000 42점 원래의 제약조건 이외에 아무 제약조건이 없다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-09-22 00:00:00 +0000 UTC'>September 22, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 13305 주유소 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-13305-%EC%A3%BC%EC%9C%A0%EC%86%8C-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 6987 월드컵 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 6987 월드컵 💡 조건 및 풀이 6개의 국가가 있고, 총 18번의 경기를 한다. 승, 무, 패의 결과가 있으며, 승, 무, 패의 수는 6보다 작거나 같은 자연수 또는 0 백트래킹 유형의 문제 입력은 네 줄로 들어오며, 각 줄에 대해 가능한 결과 1, 불가능한 결과 0 을출력하는 문제이다 🔖 예제 및 실행결과 예제 5 0 0 3 0 2 2 0 3 0 0 5 4 0 1 1 0 4 4 1 0 3 0 2 4 1 0 1 1 3 0 0 5 1 1 3 5 0 0 4 0 1 2 2 1 2 0 3 1 0 4 0 0 5 5 0 0 3 1 1 2 1 2 2 0 3 0 0 5 1 0 4 실행결과 1 1 0 0 ⌨️ 문제 풀이 data 변수에 각 나라의 일정을 담고, res 베열에 3개씩 쪼개어 다시 넣는다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-09-22 00:00:00 +0000 UTC'>September 22, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 6987 월드컵 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-6987-%EC%9B%94%EB%93%9C%EC%BB%B5-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 16507 어두운 건 무서워 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 16507 어두운 건 무서워 💡 조건 및 풀이 사진 크기를 의미하는 1 &lt;= R, C &lt;= 1000 사진 일부분의 밝기 평균을 알아볼 개수 Q Q개의 각 줄에는 사진의 일부분을 나타내기 위한 두 꼭짓점을 의미하는 정수 r1, c1, r2, c2 가 주어진다.
-(1 ≤ r1 ≤ r2 ≤ R, 1 ≤ c1 ≤ c2 ≤ C) 누적합 문제 Q개의 각 줄에 주어진 사진에서 두 점 (r1, c1)과 (r2, c2)를 꼭짓점으로 하는 직사각형의 밝기 평균을 출력한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-09-12 00:00:00 +0000 UTC'>September 12, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 16507 어두운 건 무서워 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-16507-%EC%96%B4%EB%91%90%EC%9A%B4-%EA%B1%B4-%EB%AC%B4%EC%84%9C%EC%9B%8C-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 17521 Byte Coin with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 17521 Byte Coin 💡 조건 및 풀이 주식 시장에서 단타를 치는 국제자본 부동산 회사를 도와 최고의 수익을 내는 문제. 일 수를 나타내는 1 &lt;= n &lt;= 15 초기 현금을 나타내는 W 다음 n 개의 줄에서, i번째 줄은 i일의 바이트 코인 가격을 나타내는
-정수 si가 주어진다(1 ≤ si ≤ 50). 단순 구현, 그리디 알고리즘 문제 🔖 예제 및 실행결과 예제 10 24 5 7 5 4 2 7 8 5 3 4 실행결과 170 ⌨️ 문제 풀이 현재 매수한 코인이 있는지의 상태를 체크할 수 있는 변수 &#34;m&#34; (기본값은 False)...</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-09-12 00:00:00 +0000 UTC'>September 12, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 17521 Byte Coin with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-17521-byte-coin-with-python/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="prev" href="https://jxun-h.github.io/categories/algorithm/page/20/">
-      «&nbsp;Prev&nbsp;20/23
-    </a>
-    <a class="next" href="https://jxun-h.github.io/categories/algorithm/page/22/">Next&nbsp;22/23&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+리터 당 가격은 최대 10000 42점 원래의 제약조건 이외에 아무 제약조건이 없다. 🔖 예제 및 실행결과 예제 4 2 3 1 5 2 4 1 실행결과 18 ⌨️ 문제 풀이 도로의 길이를 저장할 리스트 dist
+주유소의 리터당 가격을 저장할 리스트 cost 가장 왼쪽에 있는 도시의 주유소의 리터당 가격을 변수 c 에 넣어준다. k-1 반복문을 실행하여 주유소의 리터 당 가격을 순회한다. 만약 현재 계산된 c 가 i 번째 리터 당 가격보다 비싸다면 c 를 갱신한다.
+그게 아니라면, 결과값을 저장할 res에 리터 당 가격 * i번째 도로의 길이를 더해준다 🖥 소스 코드 from sys import stdin k = int(stdin.readline()) dist = list(map(int, stdin.readline().split())) cost = list(map(int, stdin.readline().split())) res = 0 c = cost[0] for i in range(k - 1): if c > cost[i]: c = cost[i] res += c * dist[i] print(res) 💾 느낀점 그리디 문제라고해서 얕봤다가 로직이 한순간 꼬여서 고생을 좀 했다. 리스트를 따로 처리해 사용하다가 머리가 순간 복잡해지는 것을 방지하기 위해 노력을 해야겠다. 그림을 그려 차분히 로직을 생각하고 구현하는 습관을 길러야겠다.</p></div><footer class=entry-footer><span title=2021-09-22T00:00:00+00:00>2021년 9월 22일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 13305 주유소 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-13305-%EC%A3%BC%EC%9C%A0%EC%86%8C-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 6987 월드컵 with Python</h2></header><div class=entry-content><p>📌 BOJ 6987 월드컵 💡 조건 및 풀이 6개의 국가가 있고, 총 18번의 경기를 한다. 승, 무, 패의 결과가 있으며, 승, 무, 패의 수는 6보다 작거나 같은 자연수 또는 0 백트래킹 유형의 문제 입력은 네 줄로 들어오며, 각 줄에 대해 가능한 결과 1, 불가능한 결과 0 을출력하는 문제이다 🔖 예제 및 실행결과 예제 5 0 0 3 0 2 2 0 3 0 0 5 4 0 1 1 0 4 4 1 0 3 0 2 4 1 0 1 1 3 0 0 5 1 1 3 5 0 0 4 0 1 2 2 1 2 0 3 1 0 4 0 0 5 5 0 0 3 1 1 2 1 2 2 0 3 0 0 5 1 0 4 실행결과 1 1 0 0 ⌨️ 문제 풀이 data 변수에 각 나라의 일정을 담고, res 베열에 3개씩 쪼개어 다시 넣는다. 결과를 담을 ans 변수를 0으로 초기화 시킨다. 팀끼리의 경기의 조합을 위해 itertools의 combinations를 사용.
+game이라는 변수에 0~5번의 국가가 경기를 할 수 있는 조합을 만들어 저장한다. solution 함수에서 총 라운드를 파라미터로 입력받으며, 초기의 값은 0이다. 각 라운드를 순회하면서 res 배열의 값을 빼주면서 승, 무, 패 의 값이 남아있다면
+ans = 0으로 초기화해서 불가능한 경기라고 answer 리스트에 저장하면 된다. 승에 해당하는 원소를 -1 할 때, 패에 해당하는 원소를 -1 해준다.
+무에 해당하는 원소를 -1 할 때, 무에 해당하는 다른 원소를 -1 해준다. round 값이 15라운드가 되었다면 ans의 값을 1로 변경하고 검사를 시작한다.
+res 변수에 있는 0의 값이 3개가 아니라면 ans 를 0으로 변경 🖥 소스 코드 from sys import stdin from itertools import combinations as cb def solution(round): global ans if round == 15: ans = 1 for sub in res: if sub.count(0) != 3: ans = 0 break return t1, t2 = game[round] for x, y in ((0, 2), (1, 1), (2, 0)): if res[t1][x] > 0 and res[t2][y] > 0: res[t1][x] -= 1 res[t2][y] -= 1 solution(round + 1) res[t1][x] += 1 res[t2][y] += 1 answer = [] game = list(cb(range(6), 2)) # 백트래킹 for _ in range(4): data = list(map(int, stdin.readline().split())) res = [data[i:i + 3] for i in range(0, 16, 3)] ans = 0 solution(0) answer.append(ans) print(*answer) 💾 느낀점 백트래킹을 위해 재귀함수를 구현하여 조건을 풀어내는 일련의 과정이 힘겹다.
+조금 더 백트래킹 및 재귀에 관한 문제를 풀어보아야겠다. 문제를 조금 더 내가 스스로도 납득하고 이해할 수 있게 풀어내는 방법을 생각해봐야겠다. 문제 및 로직에 대해 생각하는 시간이 너무 짧고, 문제를 풀기 위해 손부터 나가는 나쁜 습관을 고쳐야겠다. 아이디어를 떠올리지 못해 고생을 많이 했던 문제인 것 같다.
+블로그에 글을 포스팅하면서 다시 한 번 정리하니 도움이 되는 것 같다.</p></div><footer class=entry-footer><span title=2021-09-22T00:00:00+00:00>2021년 9월 22일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 6987 월드컵 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-6987-%EC%9B%94%EB%93%9C%EC%BB%B5-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 16507 어두운 건 무서워 with Python</h2></header><div class=entry-content><p>📌 BOJ 16507 어두운 건 무서워 💡 조건 및 풀이 사진 크기를 의미하는 1 &lt;= R, C &lt;= 1000 사진 일부분의 밝기 평균을 알아볼 개수 Q Q개의 각 줄에는 사진의 일부분을 나타내기 위한 두 꼭짓점을 의미하는 정수 r1, c1, r2, c2 가 주어진다.
+(1 ≤ r1 ≤ r2 ≤ R, 1 ≤ c1 ≤ c2 ≤ C) 누적합 문제 Q개의 각 줄에 주어진 사진에서 두 점 (r1, c1)과 (r2, c2)를 꼭짓점으로 하는 직사각형의 밝기 평균을 출력한다. 평균은 정수 나눗셈으로 몫만 취한다. 🔖 예제 및 실행결과 예제 5 6 1 4 1 3 4 9 5 1 2 8 7 5 5 8 1 2 5 3 2 1 5 3 4 2 5 5 2 1 2 3 5 2 2 4 5 실행결과 3 ⌨️ 문제 풀이 누적합 문제다.
+꼭지점을 의미하는 정수가 1부터 시작되기에 인덱스 에러를 조심해야한다.
+그래서 나는 (R + 1) * (C + 1) 크기릐 배열을 만들어 코드도 단순화 시켰다.
+입력 받은 R * C 크기의 데이터를 배열에 넣고 누적합을 구해 배열에 넣어준다.
+꼭지점 좌표를 입력받아 x좌표의 크기를 오픔차순으로 정렬시켰다.
+가장 왼쪽에 위치하고 있는 좌표를 찾으려고 했다.
+직사각형의 크기를 알아야 누적합을 이용해 찾은 밝기의 합도 나눌 수 있다.
+그래서 정렬 시킨 좌표를 사용해 직사각형의 크기를 계산했다.
+(abs(addr[0][0]-addr[1][0]) + 1) * (abs(addr[0][1]-addr[1][1]) + 1) 배열의 각 가로줄마다 따로 계산을 해주었다.
+누적합의 성질은 예를 들자면 다음과 같다.
+[4, 5, 8, 12, 21, 26] 의 배열이 있을 때, 배열의 두번째 원소부터 네번째 원소의 합을 구하려고한다.
+그렇다면 네번째 원소에서 첫번째 원소의 값을 빼주면 구하려는 값이 된다.
+...</p></div><footer class=entry-footer><span title=2021-09-12T00:00:00+00:00>2021년 9월 12일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 16507 어두운 건 무서워 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-16507-%EC%96%B4%EB%91%90%EC%9A%B4-%EA%B1%B4-%EB%AC%B4%EC%84%9C%EC%9B%8C-with-python/></a></article><footer class=page-footer><nav class=pagination><a class=prev href=https://jxun-h.github.io/categories/algorithm/page/20/>«&nbsp;Prev&nbsp;20/23
+</a><a class=next href=https://jxun-h.github.io/categories/algorithm/page/22/>Next&nbsp;22/23&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

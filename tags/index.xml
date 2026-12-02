@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on Jxun-h Dev Log</title>
     <link>https://jxun-h.github.io/tags/</link>
@@ -9,10 +9,73 @@
       <url>https://jxun-h.github.io/images/papermod-cover.png</url>
       <link>https://jxun-h.github.io/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en</language>
-    <lastBuildDate>Tue, 18 Apr 2023 17:44:00 +0000</lastBuildDate>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Wed, 02 Dec 2026 11:00:00 +0900</lastBuildDate>
     <atom:link href="https://jxun-h.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>데이터베이스</title>
+      <link>https://jxun-h.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4/</link>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>동시성</title>
+      <link>https://jxun-h.github.io/tags/%EB%8F%99%EC%8B%9C%EC%84%B1/</link>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EB%8F%99%EC%8B%9C%EC%84%B1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>락</title>
+      <link>https://jxun-h.github.io/tags/%EB%9D%BD/</link>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EB%9D%BD/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>POI</title>
+      <link>https://jxun-h.github.io/tags/poi/</link>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/poi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>메모리</title>
+      <link>https://jxun-h.github.io/tags/%EB%A9%94%EB%AA%A8%EB%A6%AC/</link>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EB%A9%94%EB%AA%A8%EB%A6%AC/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>성능</title>
+      <link>https://jxun-h.github.io/tags/%EC%84%B1%EB%8A%A5/</link>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EC%84%B1%EB%8A%A5/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>스트리밍</title>
+      <link>https://jxun-h.github.io/tags/%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D/</link>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>멱등성</title>
+      <link>https://jxun-h.github.io/tags/%EB%A9%B1%EB%93%B1%EC%84%B1/</link>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EB%A9%B1%EB%93%B1%EC%84%B1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>트랜잭션</title>
+      <link>https://jxun-h.github.io/tags/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98/</link>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/tags/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98/</guid>
+      <description></description>
+    </item>
     <item>
       <title>BOJ</title>
       <link>https://jxun-h.github.io/tags/boj/</link>
@@ -203,6 +266,20 @@
       <description></description>
     </item>
     <item>
+      <title>소수판별</title>
+      <link>https://jxun-h.github.io/tags/%EC%86%8C%EC%88%98%ED%8C%90%EB%B3%84/</link>
+      <pubDate>Wed, 06 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EC%86%8C%EC%88%98%ED%8C%90%EB%B3%84/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>정수론</title>
+      <link>https://jxun-h.github.io/tags/%EC%A0%95%EC%88%98%EB%A1%A0/</link>
+      <pubDate>Wed, 06 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>https://jxun-h.github.io/tags/%EC%A0%95%EC%88%98%EB%A1%A0/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>구성적</title>
       <link>https://jxun-h.github.io/tags/%EA%B5%AC%EC%84%B1%EC%A0%81/</link>
       <pubDate>Sat, 02 Jul 2022 00:00:00 +0000</pubDate>
@@ -266,7 +343,7 @@
       <description></description>
     </item>
     <item>
-      <title>imos</title>
+      <title>Imos</title>
       <link>https://jxun-h.github.io/tags/imos/</link>
       <pubDate>Tue, 17 May 2022 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/tags/imos/</guid>
@@ -298,13 +375,6 @@
       <link>https://jxun-h.github.io/tags/%EC%8A%A4%ED%83%9D/</link>
       <pubDate>Wed, 16 Mar 2022 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/tags/%EC%8A%A4%ED%83%9D/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>정수론</title>
-      <link>https://jxun-h.github.io/tags/%EC%A0%95%EC%88%98%EB%A1%A0/</link>
-      <pubDate>Wed, 16 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>https://jxun-h.github.io/tags/%EC%A0%95%EC%88%98%EB%A1%A0/</guid>
       <description></description>
     </item>
     <item>
@@ -378,7 +448,7 @@
       <description></description>
     </item>
     <item>
-      <title>set</title>
+      <title>Set</title>
       <link>https://jxun-h.github.io/tags/set/</link>
       <pubDate>Mon, 06 Dec 2021 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/tags/set/</guid>
@@ -427,14 +497,14 @@
       <description></description>
     </item>
     <item>
-      <title>Union-find</title>
+      <title>Union-Find</title>
       <link>https://jxun-h.github.io/tags/union-find/</link>
       <pubDate>Wed, 13 Oct 2021 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/tags/union-find/</guid>
       <description></description>
     </item>
     <item>
-      <title>prefix sum</title>
+      <title>Prefix Sum</title>
       <link>https://jxun-h.github.io/tags/prefix-sum/</link>
       <pubDate>Tue, 12 Oct 2021 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/tags/prefix-sum/</guid>
@@ -459,13 +529,6 @@
       <link>https://jxun-h.github.io/tags/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/</link>
       <pubDate>Thu, 02 Sep 2021 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/tags/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>소수판별</title>
-      <link>https://jxun-h.github.io/tags/%EC%86%8C%EC%88%98%ED%8C%90%EB%B3%84/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://jxun-h.github.io/tags/%EC%86%8C%EC%88%98%ED%8C%90%EB%B3%84/</guid>
       <description></description>
     </item>
   </channel>

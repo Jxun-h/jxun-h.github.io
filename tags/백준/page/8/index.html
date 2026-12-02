@@ -1,378 +1,93 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>백준 | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="백준" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="백준"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/tags/">Tags</a></div>
-  <h1>
-    백준
-    <a href="/tags/%EB%B0%B1%EC%A4%80/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2637 장난감 조립 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2637 장난감 조립 💡 조건 우리는 어떤 장난감을 여러 가지 부품으로 조립하여 만들려고 한다.
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>백준 | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="백준"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="백준"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/tags/>Tags</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>백준
+<a href=/tags/%EB%B0%B1%EC%A4%80/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 6010 Music Notes with Python</h2></header><div class=entry-content><p>📌 BOJ 6010 Music Notes 💡 조건 노래는 음표 N개로 구성되며, i 번째 음표는 B_i 비트동안 지속된다.
+N(1 &lt;= N &lt;= 50,000), B_i(1 &lt;= B_i &lt;= 10,000)
+어떤 노래도 5억 비트 보다 길지 않다.
+0에서 노래를 연주하기 시작하며, 0에서부터 B_1 전까지 음표 1개, 시간 B_1에서 B_1 + B_2 직전까지 음표 2개를 연주한다.
+T 시간부터 T+1 직전까지의 간격에서 어떤 음표를 연주해야하는지 구하는 문제.
+질문의 개수는 Q개가 있다.
+Q(1 &lt;= Q &lt;= 50,000)
+질문은 T_i(0 &lt;= T_i &lt;= end_of_song)으로 제공된다.
+이분탐색 알고리즘 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-06-03T00:00:00+00:00>2022년 6월 3일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 6010 Music Notes with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-6010-music-notes-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2637 장난감 조립 with Python</h2></header><div class=entry-content><p>📌 BOJ 2637 장난감 조립 💡 조건 우리는 어떤 장난감을 여러 가지 부품으로 조립하여 만들려고 한다.
 이 장난감을 만드는데는 기본 부품과 그 기본 부품으로 조립하여 만든 중간 부품이 사용된다.
 기본 부품은 다른 부품을 사용하여 조립될 수 없는 부품이다. 중간 부품은 또 다른 중간 부품이나 기본 부품을 이용하여 만들어지는 부품이다.
 어떤 장난감 완제품과 그에 필요한 부품들 사이의 관계가 주어져 있을 때 하나의 장난감 완제품을 조립하기 위해
-필요한 기본 부품의 종류별 개수를 계산하는 문제....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-06-01 00:00:00 +0000 UTC'>June 1, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2637 장난감 조립 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2637-%EC%9E%A5%EB%82%9C%EA%B0%90-%EC%A1%B0%EB%A6%BD-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 3151 합이 0 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 3151 합이 0 💡 조건 1 ≤ N ≤ 10000
+필요한 기본 부품의 종류별 개수를 계산하는 문제.
+자연수 N(3 ≤ N ≤ 100), 1부터 N-1까지는 기본 부품이나 중간 부품의 번호를 나타내고, N은 완제품의 번호를 나타낸다.
+자연수 M(3 ≤ M ≤ 100)이 주어지고, 그 다음 M개의 줄에는 어떤 부품을 완성하는데 필요한 부품들 간의 관계가 3개의 자연수 X, Y, K로 주어진다.
+“중간 부품이나 완제품 X를 만드는데 중간 부품 혹은 기본 부품 Y가 K개 필요하다"는 뜻
+하나의 완제품을 조립하는데 필요한 기본 부품의 수를 한 줄에 하나씩 출력하되(중간 부품은 출력하지 않음)
+반드시 기본 부품의 번호가 작은 것부터 큰 순서가 되도록 한다. 각 줄에는 기본 부품의 번호와 소요 개수를 출력한다.
+정답은 2,147,483,647 이하이다.
+위상 정렬 알고리즘 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-06-01T00:00:00+00:00>2022년 6월 1일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2637 장난감 조립 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2637-%EC%9E%A5%EB%82%9C%EA%B0%90-%EC%A1%B0%EB%A6%BD-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 3151 합이 0 with Python</h2></header><div class=entry-content><p>📌 BOJ 3151 합이 0 💡 조건 1 ≤ N ≤ 10000
 -10000 ≤ Ai ≤ 10000
 대회는 정확히 3명으로 구성된 팀만 참가가 가능하다.
 코딩 실력이 좋으면 팀워크가 떨어지고, 팀워크가 좋을수록 코딩 실력이 떨어진다. 그리고 출전하고자 하는 대회는 코딩 실력과 팀워크 모두가 중요하다.
 세 팀원의 코딩 실력의 합이 0이 되는 팀을 만들고자 한다.
 대회에 출전할 수 있는 팀을 얼마나 많이 만들 수 있는지를 계산하여라.
-N명의 학생들의 코딩 실력 Ai가 -10000부터 10000사이의 정수로 주어질 때, 합이 0이 되는 3인조를 만들 수 있는 경우의 수를 구하는 문제....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-06-01 00:00:00 +0000 UTC'>June 1, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 3151 합이 0 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-3151-%ED%95%A9%EC%9D%B4-0-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 18291 비요뜨의 징검다리 건너기 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 18291 비요뜨의 징검다리 건너기 💡 조건 징검다리는 비요뜨가 있는 방향에서부터 반대 방향까지 차례로 1번, 2번, …, N번의 번호를 가지고 있다.
+N명의 학생들의 코딩 실력 Ai가 -10000부터 10000사이의 정수로 주어질 때, 합이 0이 되는 3인조를 만들 수 있는 경우의 수를 구하는 문제.
+이분 탐색, 투 포인터 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-06-01T00:00:00+00:00>2022년 6월 1일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 3151 합이 0 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-3151-%ED%95%A9%EC%9D%B4-0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 18291 비요뜨의 징검다리 건너기 with Python</h2></header><div class=entry-content><p>📌 BOJ 18291 비요뜨의 징검다리 건너기 💡 조건 징검다리는 비요뜨가 있는 방향에서부터 반대 방향까지 차례로 1번, 2번, …, N번의 번호를 가지고 있다.
 비요뜨는 1번 징검다리 위에 올라갔다. 그리고 아래 두 가지 규칙을 지키며 징검다리를 건너려고 한다.
-1 ≤ X ≤ N 인 임의의 정수 X에 대해, 현재 있는 징검다리의 번호를 i번이라고 할 때 i&#43;X번 징검다리로 뛸 수 있다. N번째 징검다리를 지나쳐선 안 되고, 정확히 도착해야 한다 첫 번째 줄에 테스트 케이스의 수 T가 주어진다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-20 00:00:00 +0000 UTC'>May 20, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 18291 비요뜨의 징검다리 건너기 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-18291-%EB%B9%84%EC%9A%94%EB%9C%A8%EC%9D%98-%EC%A7%95%EA%B2%80%EB%8B%A4%EB%A6%AC-%EA%B1%B4%EB%84%88%EA%B8%B0-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2342 Dance Dance Revolution with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2342 Dance Dance Revolution 💡 조건 편의상 중점을 0, 위를 1, 왼쪽을 2, 아래를 3, 오른쪽을 4라고 정하자. 처음에 게이머는 두 발을 중앙에 모으고 있다.(그림에서 0의 위치)
+1 ≤ X ≤ N 인 임의의 정수 X에 대해, 현재 있는 징검다리의 번호를 i번이라고 할 때 i+X번 징검다리로 뛸 수 있다. N번째 징검다리를 지나쳐선 안 되고, 정확히 도착해야 한다 첫 번째 줄에 테스트 케이스의 수 T가 주어진다. (1 ≤ T ≤ 1000)
+각 테스트 케이스는 한 줄로 구성되며, 징검다리의 개수를 의미하는 N이 주어진다. (1 ≤ N ≤ 109)
+각 테스트 케이스에 대해, 한 줄에 하나씩 규칙을 만족하면서 징검다리를 건너는 경우의 수를 109+7로 나눈 나머지를 출력한다.
+수학 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-05-20T00:00:00+00:00>2022년 5월 20일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 18291 비요뜨의 징검다리 건너기 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-18291-%EB%B9%84%EC%9A%94%EB%9C%A8%EC%9D%98-%EC%A7%95%EA%B2%80%EB%8B%A4%EB%A6%AC-%EA%B1%B4%EB%84%88%EA%B8%B0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2342 Dance Dance Revolution with Python</h2></header><div class=entry-content><p>📌 BOJ 2342 Dance Dance Revolution 💡 조건 편의상 중점을 0, 위를 1, 왼쪽을 2, 아래를 3, 오른쪽을 4라고 정하자. 처음에 게이머는 두 발을 중앙에 모으고 있다.(그림에서 0의 위치)
 그리고 게임이 시작하면, 지시에 따라 왼쪽 또는 오른쪽 발을 움직인다. 하지만 그의 두 발이 동시에 움직이지는 않는다.
 두 발이 같은 지점에 있는 것이 허락되지 않는다.
-한 발이 1의 위치에 있고, 다른 한 발이 3의 위치에 있을 때, 3을 연속으로 눌러야 한다면, 3의 위치에 있는 발로 반복해야 눌러야 한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-20 00:00:00 +0000 UTC'>May 20, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2342 Dance Dance Revolution with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2342-dance-dance-revolution-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 17204 죽음의 게임 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 17204 죽음의 게임 💡 조건 게임에 참여하는 N명의 사람들은 원탁에 둘러앉게 된다.
+한 발이 1의 위치에 있고, 다른 한 발이 3의 위치에 있을 때, 3을 연속으로 눌러야 한다면, 3의 위치에 있는 발로 반복해야 눌러야 한다.
+발을 이동할 때 힘을 사용하게 된다.
+중앙에 있던 발이 다른 지점으로 움직일 때, 2의 힘을 사용하게 된다. 다른 지점에서 인접한 지점으로 움직일 때는 3의 힘을 사용하게 된다. 반대편으로 움직일때는 4의 힘을 사용하게 된다. 같은 지점을 한번 더 누른다면, 그때는 1의 힘을 사용하게 된다. 입력은 지시 사항으로 이루어진다. 각각의 지시 사항은 하나의 수열로 이루어진다.
+각각의 수열은 1, 2, 3, 4의 숫자들로 이루어지고, 이 숫자들은 각각의 방향을 나타낸다.
+입력 파일의 마지막에는 0이 입력된다. 입력되는 수열의 길이는 100,000을 넘지 않는다.
+다이나믹프로그래밍 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-05-20T00:00:00+00:00>2022년 5월 20일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2342 Dance Dance Revolution with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2342-dance-dance-revolution-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 17204 죽음의 게임 with Python</h2></header><div class=entry-content><p>📌 BOJ 17204 죽음의 게임 💡 조건 게임에 참여하는 N명의 사람들은 원탁에 둘러앉게 된다.
 N(3 ≤ N ≤ 150)
 게임을 시작하는 사람은 0번, 그 오른쪽 사람은 1번, 그 오른쪽은 2번, N-1번의 오른쪽 사람은 다시 0번이 된다.
 게임 참여자들간에 지목을 완료한 상태가 주어질때, 보성이가 벌주를 마시기 위해 록 하자.
 영기가 불러야 하는 가장 작은 양의 정수 M을 보성이 몰래 귀띔해 주도록 하자.
-보성이의 번호 K(1 ≤ K ≤ N - 1)...</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-19 00:00:00 +0000 UTC'>May 19, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 17204 죽음의 게임 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-17204-%EC%A3%BD%EC%9D%8C%EC%9D%98-%EA%B2%8C%EC%9E%84-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 20444 색종이와 가위 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 20444 색종이와 가위 💡 조건 색종이를 자를 때는 다음과 같은 규칙을 따른다.
+보성이의 번호 K(1 ≤ K ≤ N - 1)
+김영기는 게임을 제안하였기에 자연스럽게 0번이 된다.
+N줄에 걸쳐 i(0 ≤ i ≤ N - 1)번 사람이 지목하는 사람의 번호 ai(0 ≤ ai ≤ N - 1)가 주어진다.
+자기 자신을 지목하는 경우도 존재할 수 있다.
+영기가 말해야 하는 가장 작은 양의 정수 M을 출력한다. 만약 어떤 방법으로도 보성이가 걸리지 않는다면 -1을 출력한다.
+BFS, 그래프탐색 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-05-19T00:00:00+00:00>2022년 5월 19일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 17204 죽음의 게임 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-17204-%EC%A3%BD%EC%9D%8C%EC%9D%98-%EA%B2%8C%EC%9E%84-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 20444 색종이와 가위 with Python</h2></header><div class=entry-content><p>📌 BOJ 20444 색종이와 가위 💡 조건 색종이를 자를 때는 다음과 같은 규칙을 따른다.
 색종이는 직사각형이며, 색종이를 자를 때는 한 변에 평행하게 자른다. 자르기 시작했으면, 경로 상의 모든 색종이를 자를 때까지 멈추지 않는다. 이미 자른 곳을 또 자를 수 없다. 하나의 색종이를 정확히 n번의 가위질로 k개의 색종이 조각으로 만들 수 있는지 궁금해졌다.
 정수 n, k가 주어진다. (1 ≤ n ≤ 231-1, 1 ≤ k ≤ 263-1)
-n번의 가위질로 k개의 색종이 조각을 만들 수 있다면 YES, 아니라면 NO를 출력한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-18 00:00:00 +0000 UTC'>May 18, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 20444 색종이와 가위 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-20444-%EC%83%89%EC%A2%85%EC%9D%B4%EC%99%80-%EA%B0%80%EC%9C%84-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 22252 정보 상인 호석 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 22252 정보 상인 호석 💡 조건 관찰하면서 얻은 정보는 총 $Q$ 개이다. 각 정보는 다음의 2가지 중 하나이다.
+n번의 가위질로 k개의 색종이 조각을 만들 수 있다면 YES, 아니라면 NO를 출력한다.
+이분 탐색 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-05-18T00:00:00+00:00>2022년 5월 18일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 20444 색종이와 가위 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-20444-%EC%83%89%EC%A2%85%EC%9D%B4%EC%99%80-%EA%B0%80%EC%9C%84-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 22252 정보 상인 호석 with Python</h2></header><div class=entry-content><p>📌 BOJ 22252 정보 상인 호석 💡 조건 관찰하면서 얻은 정보는 총 $Q$ 개이다. 각 정보는 다음의 2가지 중 하나이다.
 1 Name k C_1, C_2, …, C_k : 이름이 [Name]인 고릴라가 k 개의 정보를 얻었으며, 각 가치는 C_1 부터 C_k 이다. 2 Name b : 호석이가 이름이 [Name]인 고릴라에게 b 개의 정보를 구매한다.
-이때 고릴라가 가진 정보들 중 가장 비싼 b 개를 구매하며, 고릴라가 가진 정보가 b개 이하이면 가진 모든 정보를 구매한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-18 00:00:00 +0000 UTC'>May 18, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 22252 정보 상인 호석 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-22252-%EC%A0%95%EB%B3%B4-%EC%83%81%EC%9D%B8-%ED%98%B8%EC%84%9D-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 20436 ZOAC 3 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 20436 ZOAC 3 💡 조건 독수리 타법이란 양 손의 검지손가락만을 이용해 타자를 치는 타법이다.
+이때 고릴라가 가진 정보들 중 가장 비싼 b 개를 구매하며, 고릴라가 가진 정보가 b개 이하이면 가진 모든 정보를 구매한다. 고릴라들이 정보를 얻는 사건과 호석이가 거래하는 정보가 시간순으로 주어진다. 첫 번째 줄에는 쿼리의 개수 Q가 주어진다.
+Q 개의 줄에 걸쳐서 각 줄에 쿼리가 주어진다.
+쿼리는 1이나 2로 시작한다.
+1로 시작하는 경우에는 정보를 얻은 정보 고릴라의 이름과 k가 주어지며 이어서
+k개의 정보 가치 C_1, …, C_k가 자연수로 주어진다.
+모든 C_i는 1 이상 100,000 이하이다.
+2로 시작하는 경우에는 호석이가 거래하려는 정보 고릴라의 이름과 구매하려는 정보의 개수 b가 주어진다.
+제한사항은 아래와 같다.
+1 ≤ Q ≤ 100,000, Q 는 자연수 모든 Name은 알파벳 소문자 혹은 대문자로 이루어져 있고 공백이 없으며 길이는 1 이상 15 이하이다. 1 ≤ k ≤ 100,000, k 는 자연수 1 ≤ C ≤ 100,000, C 는 자연수 1 ≤ b ≤ 100,000, b 는 자연수 모든 쿼리에 대한 k 의 합은 1,000,000 을 넘지 않는다. 자료구조, 우선순위큐, heapq 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-05-18T00:00:00+00:00>2022년 5월 18일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 22252 정보 상인 호석 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-22252-%EC%A0%95%EB%B3%B4-%EC%83%81%EC%9D%B8-%ED%98%B8%EC%84%9D-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 20436 ZOAC 3 with Python</h2></header><div class=entry-content><p>📌 BOJ 20436 ZOAC 3 💡 조건 독수리 타법이란 양 손의 검지손가락만을 이용해 타자를 치는 타법이다.
 성우는 한글 자음 쪽 자판은 왼손 검지손가락으로 입력하고, 한글 모음 쪽 자판은 오른손 검지손가락으로 입력한다. a의 좌표가 (x1, y1)이고, b의 좌표가 (x2, y2)일 때,
-a에 위치한 성우의 손가락이 b로 이동하는 데에는 a와 b의 택시 거리 |x1-x2|&#43;|y1-y2| 만큼의 시간이 걸린다. 각 키를 누르는 데에는 1의 시간이 걸린다. 성우는 두 손을 동시에 움직일 수 없다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-17 00:00:00 +0000 UTC'>May 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 20436 ZOAC 3 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-20436-zoac-3-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 20440 🎵니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마🎵 - 1 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 20440 니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마 - 1 💡 조건 어떤 모기가 방에 언제 입장했고 언제 퇴장했는지를 기록할 수 있다. 방에 출입한 모기의 마릿수 N(1 ≤ N ≤ 1,000,000) N개의 줄에 모기의 입장 시각 TE과 퇴장 시각 TX이 주어진다. (0 ≤ TE &lt; TX ≤ 2,100,000,000)
-모기는 [TE, Tx)동안 존재한다. 첫째 줄에 지동이 방에 모기가 가장 많이 있는 시간대의 모기 마릿수를 출력한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-17 00:00:00 +0000 UTC'>May 17, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 20440 🎵니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마🎵 - 1 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-20440-%EB%8B%88%EA%B0%80-%EC%8B%AB%EC%96%B4-%EC%8B%AB%EC%96%B4-%EB%84%88%EB%AC%B4-%EC%8B%AB%EC%96%B4-%EC%8B%AB%EC%96%B4-%EC%98%A4%EC%A7%80-%EB%A7%88-%EB%82%B4%EA%B2%8C-%EC%B0%9D%EC%A9%8D%EB%8C%80%EC%A7%80%EB%A7%88-1-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 18004 From A to B with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 18004 From A to B 💡 조건 두 개의 정수인 a와 b가 입력된다. 일련의 작업을 수행하여 a를 b로 만들려고 한다. 다음의 두가지 작업만 할 수 있다. 짝수인 경우에만 2로 나누기. 1 더하기 (1 ≤ a , b ≤ 10 9 ) a 를 b 로 변환하는 데 필요한 주어진 연산의 최소 횟수를 출력하는 문제 수학, 그리디 알고리즘, BFS 유형의 문제 🔖 예제 및 실행결과 예제 103 27 실행결과 4 ⌨️ 문제 풀이 a 와 b 정수를 입력받고, a 를 b로 만드는 문제이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-15 00:00:00 +0000 UTC'>May 15, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 18004 From A to B with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-18004-from-a-to-b-with-python/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="prev" href="https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/page/7/">
-      «&nbsp;Prev&nbsp;7/23
-    </a>
-    <a class="next" href="https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/page/9/">Next&nbsp;9/23&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+a에 위치한 성우의 손가락이 b로 이동하는 데에는 a와 b의 택시 거리 |x1-x2|+|y1-y2| 만큼의 시간이 걸린다. 각 키를 누르는 데에는 1의 시간이 걸린다. 성우는 두 손을 동시에 움직일 수 없다.
+성우가 사용하는 키보드는 쿼티식 키보드이며, 아래 그림처럼 생겼다. 첫 번째 줄에는 두 알파벳 소문자 sL, sR이 주어진다. sL, sR은 각각 왼손 검지손가락, 오른손 검지손가락의 처음 위치이다.
+그 다음 줄에는 알파벳 소문자로 구성된 문자열이 주어진다. 문자열의 길이는 최대 100자이다. 빈 문자열은 주어지지 않는다.
+입력으로 주어진 문자열을 출력하는 데에 걸리는 시간의 최솟값을 출력한다. 구현, 시뮬레이션 유형의 문제 성우가 두 손을 동시에 움직이지 못하는 이유는 다음과 같다. 사람은 두 가지 이상의 일을 동시에 할 수 없다. 대학원생은 사람이다. 성우는 대학원생이다. 🔖 예제 및 실행결과 예제 z o zoac 실행결과 8 ⌨️ 문제 풀이 문제에 한글 자음 쪽 자판은 왼손 검지손가락으로 입력하고, 한글 모음 쪽 자판은 오른손 검지손가락으로 입력한다.
+라는 문구가 있다. 이는 자음과 모음을 따로 구분하여 구현을 하는 것이 좋을 것이라는 힌트를 얻을 수 있다. 키보드가 생긴 모양을 따라 keyboard 리스트를 생성하고, 모음을 따로 분리하여 모음 리스트를 생성한다면, 아래와 같이 만들 수 있다. keyboard = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'] mo = 'yuiophjklbnm' 첫번째 줄에 주어진 손이 위치한 알파벳을 입력받아, 손 위치의 좌표를 저장한다. 각 문자마다 누르는 시간은 1만큼 소요되기 때문에, 입력하려고 하는 문자열을 순회하면서 ans + 1을 해준다. 입력하려는 문자 s 가 모음 리스트에 있을 때, 오른손에 해당하는 좌표로부터 누르려는 키까지의 거리를 계산하여 ans에 더해준다. 입력하려는 문자 s 가 모음 리스트에 없을 때, 왼손에 해당하는 좌표로부터 누르려는 키까지의 거리를 계산하여 ans에 더해준다. 🖥 소스 코드 from sys import stdin l, r = map(str, stdin.readline().rstrip().split()) string = stdin.readline().rstrip() keyboard = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'] mo = 'yuiophjklbnm' xl, yl, xr, yr = None, None, None, None for i in range(len(keyboard)): if l in keyboard[i]: xl, yl = i, keyboard[i].index(l) if r in keyboard[i]: xr, yr = i, keyboard[i].index(r) ans = 0 for s in string: ans += 1 if s in mo: for i in range(len(keyboard)): if s in keyboard[i]: nx = i ny = keyboard[i].index(s) ans += abs(xr - nx) + abs(yr - ny) xr, yr = nx, ny break else: for i in range(len(keyboard)): if s in keyboard[i]: nx = i ny = keyboard[i].index(s) ans += abs(xl - nx) + abs(yl - ny) xl, yl = nx, ny break print(ans)</p></div><footer class=entry-footer><span title=2022-05-17T00:00:00+00:00>2022년 5월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 20436 ZOAC 3 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-20436-zoac-3-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 20440 🎵니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마🎵 - 1 with Python</h2></header><div class=entry-content><p>📌 BOJ 20440 니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마 - 1 💡 조건 어떤 모기가 방에 언제 입장했고 언제 퇴장했는지를 기록할 수 있다. 방에 출입한 모기의 마릿수 N(1 ≤ N ≤ 1,000,000) N개의 줄에 모기의 입장 시각 TE과 퇴장 시각 TX이 주어진다. (0 ≤ TE &lt; TX ≤ 2,100,000,000)
+모기는 [TE, Tx)동안 존재한다. 첫째 줄에 지동이 방에 모기가 가장 많이 있는 시간대의 모기 마릿수를 출력한다.
+방에 모기가 가장 많이 있는 시간대의 연속 구간 전체를 [TEm, TXm)이라고 할 때,
+둘째 줄에 TEm, TXm을 공백으로 구분하여 출력한다.
+단, 여러 가지 방법이 있으면 가장 빠른 시작 시각을 기준으로 출력한다. 모기들의 방 입장, 퇴장 시각이 주어졌을 때 모기들이 가장 많이 있는 시간대와 해당 시간대에 모기가 몇 마리가 있는지 구하는 문제 imos, 누적 합, 좌표압축 유형의 문제 🔖 예제 및 실행결과 예제 1 3 2 16 4 6 6 10 실행결과 1 2 4 10 ...</p></div><footer class=entry-footer><span title=2022-05-17T00:00:00+00:00>2022년 5월 17일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 20440 🎵니가 싫어 싫어 너무 싫어 싫어 오지 마 내게 찝쩍대지마🎵 - 1 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-20440-%EB%8B%88%EA%B0%80-%EC%8B%AB%EC%96%B4-%EC%8B%AB%EC%96%B4-%EB%84%88%EB%AC%B4-%EC%8B%AB%EC%96%B4-%EC%8B%AB%EC%96%B4-%EC%98%A4%EC%A7%80-%EB%A7%88-%EB%82%B4%EA%B2%8C-%EC%B0%9D%EC%A9%8D%EB%8C%80%EC%A7%80%EB%A7%88---1-with-python/></a></article><footer class=page-footer><nav class=pagination><a class=prev href=https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/page/7/>«&nbsp;Prev&nbsp;7/22
+</a><a class=next href=https://jxun-h.github.io/tags/%EB%B0%B1%EC%A4%80/page/9/>Next&nbsp;9/22&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

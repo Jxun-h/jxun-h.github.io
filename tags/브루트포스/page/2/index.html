@@ -1,364 +1,55 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>브루트포스 | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="브루트포스" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="브루트포스"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/tags/">Tags</a></div>
-  <h1>
-    브루트포스
-    <a href="/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 9663 N-Queen with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 9663 N-Queen 💡 조건 N-Queen 문제는 크기가 N × N인 체스판 위에 퀸 N개를 서로 공격할 수 없게 놓는 문제. 1 &lt;= N &lt; 15 브루트포스, 백트래킹 알고리즘유형의 문제 🔖 예제 및 실행결과 예제 8 실행결과 92 ⌨️ 문제 풀이 퀸은 각 줄마다 반드시 하나씩 들어가야한다.
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>브루트포스 | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="브루트포스"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="브루트포스"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/tags/>Tags</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>브루트포스
+<a href=/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 9663 N-Queen with Python</h2></header><div class=entry-content><p>📌 BOJ 9663 N-Queen 💡 조건 N-Queen 문제는 크기가 N × N인 체스판 위에 퀸 N개를 서로 공격할 수 없게 놓는 문제. 1 &lt;= N &lt; 15 브루트포스, 백트래킹 알고리즘유형의 문제 🔖 예제 및 실행결과 예제 8 실행결과 92 ⌨️ 문제 풀이 퀸은 각 줄마다 반드시 하나씩 들어가야한다.
 퀸이 있는 자리 기준으로 대각선, 세로선에는 다른 퀸이 존재할 수 없다.
 퀸의 좌표를 하나하나 확인하면서 문제를 해결하려고 하면 시간초과가 난다.
-dfs 함수에서 퀸을 놓은 개수가 n개가 되었으면 res &#43; 1 후 return한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-02-14 00:00:00 +0000 UTC'>February 14, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 9663 N-Queen with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-9663-n-queen-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1759 암호 만들기 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1759 암호 만들기 💡 조건 암호는 서로 다른 L개의 알파벳 소문자들로 구성되며 최소 한 개의 모음(a, e, i, o, u)과
+dfs 함수에서 퀸을 놓은 개수가 n개가 되었으면 res + 1 후 return한다.
+(2)번의 기준에 따라, a는 세로줄, b, c는 대각선을 체크해주는 리스트이다.
+n의 길이만큼 순회하면서 a, b, c 리스트의 인덱스에 해당하는 값이 하나라도 True 일 경우
+퀸을 놓지 못하는 자리이기 때문에 continue
+a, b, c 리스트의 인덱스에 해당하는 값이 모두 False 인 경우, 모두 True 로 갱신한 뒤 dfs(x + 1) 재귀호출
+빠져나온 후에는 백트래킹을 위해 a, b, c 리스트의 인덱스에 해당하는 부부을 False로 갱신
+...</p></div><footer class=entry-footer><span title=2022-02-14T00:00:00+00:00>2022년 2월 14일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 9663 N-Queen with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-9663-n-queen-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1759 암호 만들기 with Python</h2></header><div class=entry-content><p>📌 BOJ 1759 암호 만들기 💡 조건 암호는 서로 다른 L개의 알파벳 소문자들로 구성되며 최소 한 개의 모음(a, e, i, o, u)과
 최소 두 개의 자음으로 구성되어 있다고 알려져 있다. 암호를 이루는 알파벳이 암호에서 증가하는 순서로 배열되었을 것.
 즉, abc는 가능성이 있는 암호이지만 bac는 그렇지 않다. C개의 문자들이 모두 주어졌을 때, 가능성 있는 암호들을 모두 구하는 프로그램을 작성.
-각 줄에 하나씩, 사전식으로 가능성 있는 암호를 모두 출력 두 정수 L, C가 주어진다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-02-13 00:00:00 +0000 UTC'>February 13, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1759 암호 만들기 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1759-%EC%95%94%ED%98%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2422 한윤정이 이탈리아에 가서 아이스크림을 사먹는데 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2422 한윤정이 이탈리아에 가서 아이스크림을 사먹는데 💡 조건 아이스크림 가게에는 N종류의 아이스크림이 있다.
+각 줄에 하나씩, 사전식으로 가능성 있는 암호를 모두 출력 두 정수 L, C가 주어진다. (3 ≤ L ≤ C ≤ 15) 문자들은 알파벳 소문자이며, 중복되는 것은 없다. 브루트포스, 백트래킹 유형의 문제 🔖 예제 및 실행결과 예제 4 6 a t c i s w 실행결과 acis acit aciw acst acsw actw aist aisw aitw astw cist cisw citw istw ⌨️ 문제 풀이 L, C 를 입력받고, C 개의 암호로 사용되었을 법한 문자를 리스트로 입력받는다. C 개의 암호로 사용되었을 법한 문자를 순회하면서, 모음 (a, e, i, o, u) 가 있는지 확인하여
+mo_um 리스트에 저장한다. 결과를 저장할 res 변수를 중복을 방지하기 위해 set() 자료형으로 생성한다. combinations 함수를 사용해 l의 길이로 된 조합을 만든다. set() 으로 감싸서 중복을 제거해준다. length 변수에 l을 저장해주고, 만들어진 조합을 순회한다.(i)
+mo_um을 순회하면서 i에 해당 모음이 있는지 확인하고, 있다면 length - 1 해준다. 암호는 최소 한 개의 모음을 가지고 있고, 두 개 이상의 자음을 가지고 있어야 한다.
+length 가 2보다 작거나 l과 같을 경우 continue 해주고, 아니라면 res에 저장한다. res 를 한줄씩 출력한다. 🖥 소스 코드 from sys import stdin from itertools import combinations mo_um = [] l, c = map(int, stdin.readline().split()) alpha = list(stdin.readline().rstrip().split()) for i in alpha: if i in ("a", "e", "i", "o", "u"): mo_um.append(i) res = set() for i in list(set(combinations(alpha, l))): length = l for k in mo_um: if k in i: length -= 1 if length &lt; 2 or length == l: continue else: res.add(tuple(sorted(list(i)))) for i in list(sorted(res)): print(''.join(i)) 💾 느낀점 약 7회 시도 끝에 정답을 맞췄습니다.
+조건문이 잘못되어 틀렸습니다. length 변수를 만들어 조건을 사용할 생각을 하지 못해서 틀린 경우가 많았습니다. 다른 골드 난이도보다는 조금 쉬운 난이도의 문제였던 것 같습니다. 브루트포스, 백트래킹 문제를 더 많이 풀어보고 경험해봐야할 것 같습니다.</p></div><footer class=entry-footer><span title=2022-02-13T00:00:00+00:00>2022년 2월 13일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1759 암호 만들기 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1759-%EC%95%94%ED%98%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2422 한윤정이 이탈리아에 가서 아이스크림을 사먹는데 with Python</h2></header><div class=entry-content><p>📌 BOJ 2422 한윤정이 이탈리아에 가서 아이스크림을 사먹는데 💡 조건 아이스크림 가게에는 N종류의 아이스크림이 있다.
 모든 아이스크림은 1부터 N까지 번호가 매겨져있다.
 어떤 종류의 아이스크림을 함께먹으면, 맛이 아주 형편없어진다. 정수 N과 M이 주어진다. (1 ≤ N ≤ 200, 0 ≤ M ≤ 10,000)
-N은 아이스크림 종류의 수이고, M은 섞어먹으면 안 되는 조합의 개수이다. 같은 조합은 두 번 이상 나오지 않는다. 브루트포스 알고리즘, 그래프 이론유형의 문제 🔖 예제 및 실행결과 예제 5 3 1 2 3 4 1 3 실행결과 3 ⌨️ 문제 풀이 저는 브루트포스 알고리즘 보다 그래프 이론으로 풀이하는게 쉬웠습니다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-02-13 00:00:00 +0000 UTC'>February 13, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2422 한윤정이 이탈리아에 가서 아이스크림을 사먹는데 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2422-%ED%95%9C%EC%9C%A4%EC%A0%95%EC%9D%B4-%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84%EC%97%90-%EA%B0%80%EC%84%9C-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC%EC%9D%84-%EC%82%AC%EB%A8%B9%EB%8A%94%EB%8D%B0-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 14500 테트로미노 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 14500 테트로미노 💡 조건 크기가 N×M인 종이 위에 테트로미노 하나를 놓으려고 한다. 종이는 1×1 크기의 칸으로 나누어져 있으며, 각각의 칸에는 정수가 하나 쓰여 있다. 테트로미노 하나를 적절히 놓아서 테트로미노가 놓인 칸에 쓰여 있는 수들의 합을 최대로 해야한다. 테트로미노는 반드시 한 정사각형이 정확히 하나의 칸을 포함하도록 놓아야 하며, 회전이나 대칭을 시켜도 된다. 종이의 세로 크기 N과 가로 크기 M이 주어진다. (4 ≤ N, M ≤ 500) N개의 줄에 종이에 쓰여 있는 수가 주어진다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-02-02 00:00:00 +0000 UTC'>February 2, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 14500 테트로미노 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-14500-%ED%85%8C%ED%8A%B8%EB%A1%9C%EB%AF%B8%EB%85%B8-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 14502 연구소 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 14502 연구소 💡 조건 연구소는 크기가 N×M인 직사각형으로 나타낼 수 있으며, 직사각형은 1×1 크기의 정사각형으로 나누어져 있다. 새로 세울 수 있는 벽의 개수는 3개이며, 꼭 3개를 세워야 한다. 벽을 3개 세운 뒤, 바이러스가 퍼질 수 없는 곳을 안전 영역이라고 한다. 지도의 세로 크기 N과 가로 크기 M이 주어진다. (3 ≤ N, M ≤ 8) 0은 빈 칸, 1은 벽, 2는 바이러스가 있는 위치이다. 2의 개수는 2보다 크거나 같고, 10보다 작거나 같은 자연수이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-01-24 00:00:00 +0000 UTC'>January 24, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 14502 연구소 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-14502-%EC%97%B0%EA%B5%AC%EC%86%8C-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 14888 연산자 끼워넣기 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 14888 연산자 끼워넣기 💡 조건 N개의 수로 이루어진 수열 A1, A2, …, AN 수와 수 사이에 끼워넣을 수 있는 N-1개의 연산자
-연산자는 덧셈(&#43;), 뺄셈(-), 곱셈(×), 나눗셈(÷)으로만 이루어져 있다. 수의 개수 N(2 ≤ N ≤ 11)
-A1, A2, …, AN이 주어진다. (1 ≤ Ai ≤ 100) 첫째 줄에 만들 수 있는 식의 결과의 최댓값을, 둘째 줄에는 최솟값을 출력 순열, 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 2 5 6 0 0 1 0 실행결과 30 30 ⌨️ 문제 풀이 permutations 라이브러리 import 연산자를 덧셈(&#43;), 뺄셈(-), 곱셈(×), 나눗셈(÷) 순서대로 담은 gi 리스트 선언....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-01-24 00:00:00 +0000 UTC'>January 24, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 14888 연산자 끼워넣기 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-14888-%EC%97%B0%EC%82%B0%EC%9E%90-%EB%81%BC%EC%9B%8C%EB%84%A3%EA%B8%B0-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 10819 차이를 최대로 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 10819 차이를 최대로 💡 조건 N개의 정수로 이루어진 배열 A N (3 ≤ N ≤ 8) 배열에 들어있는 정수는 -100보다 크거나 같고, 100보다 작거나 같다. 다음 식의 최댓값을 구하는 프로그램을 작성. |A[0] - A[1]| &#43; |A[1] - A[2]| &#43; ... &#43; |A[N-2] - A[N-1]| 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 6 20 1 15 8 4 10 실행결과 62 ⌨️ 문제 풀이 최댓값을 저장할 res 정수 생성 itertools 의 permutaions 함수로 가능한 수를 모두 계산하여 v에 저장하고, res 갱신 🖥 소스 코드 from sys import stdin from itertools import permutations n = int(stdin....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-01-11 00:00:00 +0000 UTC'>January 11, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 10819 차이를 최대로 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-10819-%EC%B0%A8%EC%9D%B4%EB%A5%BC-%EC%B5%9C%EB%8C%80%EB%A1%9C-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1535 안녕 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1535 안녕 💡 조건 첫째 줄에 사람의 수 N(≤ 20). 둘째 줄에 각각의 사람에게 인사를 할 때, 잃는 체력이 1번 사람부터 순서대로 입력. 셋째 줄에는 각각의 사람에게 인사를 할 때, 얻는 기쁨이 1번 사람부터 순서대로 입력. 체력과 기쁨은 100보다 작거나 같은 자연수 또는 0. 세준이가 얻을 수 있는 최대 기쁨을 출력. 브루트포스 알고리즘, 배낭 알고리즘 유형 문제 🔖 예제 및 실행결과 예제 3 1 21 79 20 30 25 실행결과 50 ⌨️ 문제 풀이 브루트포스 알고리즘 혹은 냅색 알고리즘 으로 풀이할 수 있다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-01-10 00:00:00 +0000 UTC'>January 10, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1535 안녕 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1535-%EC%95%88%EB%85%95-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 18511 큰 수 구성하기 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 18511 큰 수 구성하기 💡 조건 N보다 작거나 같은 자연수 중에서, 집합 K의 원소로만 구성된 가장 큰 수를 출력하는 프로그램을 작성.
-(10 ≤ N ≤ 100,000,000, 1 ≤ K의 원소의 개수 ≤ 3) K의 모든 원소는 1부터 9까지의 자연수로만 구성된다. 첫째 줄에 N보다 작거나 같은 자연수 중에서, K의 원소로만 구성된 가장 큰 수를 출력 브루트포스 알고리즘, 재귀함수 유형의 문제 🔖 예제 및 실행결과 예제 657 3 1 5 7 실행결과 577 ⌨️ 문제 풀이 n을 문자열로 바꾸었을 때의 길이를 le 라는 변수에 저장한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-12-18 00:00:00 +0000 UTC'>December 18, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 18511 큰 수 구성하기 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-18511-%ED%81%B0-%EC%88%98-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 14620 꽃길 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 14620 꽃길 💡 조건 꽃밭은 N * N 의 격자 모양이고, 씨앗을 (1, 1) ~ (N, N)의 지점 중 한곳에 심을 수 있다.
+N은 아이스크림 종류의 수이고, M은 섞어먹으면 안 되는 조합의 개수이다. 같은 조합은 두 번 이상 나오지 않는다. 브루트포스 알고리즘, 그래프 이론유형의 문제 🔖 예제 및 실행결과 예제 5 3 1 2 3 4 1 3 실행결과 3 ⌨️ 문제 풀이 저는 브루트포스 알고리즘 보다 그래프 이론으로 풀이하는게 쉬웠습니다. 그래프로 사용할 nope dict 자료형 변수를 생성합니다.
+키 값은 각 아이스크림의 번호이며, value는 set()으로 설정했습니다.
+아이스크림의 번호가 매겨져 있는 ice_cream set() 자료형 변수를 생성합니다. 섞이면 안되는 각 아이스크림의 번호를 입력받아 처리를 해줍니다.
+a 와 b 가 섞이면 안되는 조합이라면, nope[a]에 b를 넣어주고, nope[b]에 a 를 넣어줍니다. 1번부터 N번까지 아이스크림에서 세가지 조합을 찾아야하기에, combinations 함수를 사용하여 조합을 만들어줍니다.
+중복방지를 위해서 set()으로 둘러싸주고 순회를 시작합니다. 조합으로 선택된 세 개의 번호를 가진 아이스크림을 nope 자료구조에 키값으로 넣었을 때, 번호가 해당하는 곳에 없다면
+섞여도 되는 조합이기에 결과를 저장할 res 변수에 +1 을 해줍니다.
+dict 자료형에 섞이면 안되는 조합을 양방향으로 저장해두었기에, nope[x] 에서 x의 값은 소스코드마다 달라질 수 있습니다. res를 출력합니다. 🖥 소스 코드 from sys import stdin from itertools import combinations n, m = map(int, stdin.readline().split()) ice_cream = set(x for x in range(1, n + 1)) nope = {x: set() for x in range(1, n + 1)} for _ in range(m): a, b = map(int, stdin.readline().split()) nope[a].add(b) nope[b].add(a) res = 0 for comb in list(set(combinations(ice_cream, 3))): if comb[1] not in nope[comb[0]] and comb[2] not in nope[comb[0]] and comb[1] not in nope[comb[2]]: res += 1 print(res) 💾 느낀점 해시맵 자료구조(dict) 를 통해서 문제해결을 할 때 기분이 좋습니다. 브루트포스 알고리즘이라고 되어있는데, 사실 그래프 이론 문제로 들어가야하는게 아닌가 싶습니다.</p></div><footer class=entry-footer><span title=2022-02-13T00:00:00+00:00>2022년 2월 13일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2422 한윤정이 이탈리아에 가서 아이스크림을 사먹는데 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2422-%ED%95%9C%EC%9C%A4%EC%A0%95%EC%9D%B4-%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84%EC%97%90-%EA%B0%80%EC%84%9C-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC%EC%9D%84-%EC%82%AC%EB%A8%B9%EB%8A%94%EB%8D%B0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 14500 테트로미노 with Python</h2></header><div class=entry-content><p>📌 BOJ 14500 테트로미노 💡 조건 크기가 N×M인 종이 위에 테트로미노 하나를 놓으려고 한다. 종이는 1×1 크기의 칸으로 나누어져 있으며, 각각의 칸에는 정수가 하나 쓰여 있다. 테트로미노 하나를 적절히 놓아서 테트로미노가 놓인 칸에 쓰여 있는 수들의 합을 최대로 해야한다. 테트로미노는 반드시 한 정사각형이 정확히 하나의 칸을 포함하도록 놓아야 하며, 회전이나 대칭을 시켜도 된다. 종이의 세로 크기 N과 가로 크기 M이 주어진다. (4 ≤ N, M ≤ 500) N개의 줄에 종이에 쓰여 있는 수가 주어진다. i번째 줄의 j번째 수는 위에서부터 i번째 칸, 왼쪽에서부터 j번째 칸에 쓰여 있는 수이다.
+입력으로 주어지는 수는 1,000을 넘지 않는 자연수이다. S의 문제 🔖 예제 및 실행결과 예제 5 5 1 2 3 4 5 5 4 3 2 1 2 3 4 5 6 6 5 4 3 2 1 2 1 2 1 실행결과 19 ⌨️ 문제 풀이 테트로미노가 될 수 있는 모든 경우의 좌표를 tetro 라는 딕셔너리에 저장한다. 종이의 크기와 종이에 써있는 숫자를 입력받아 각 변수 및 리스트에 저장한다. 각 테트로미노가 위치할 수 있는 모양에 대해서 순회하면서, 각 좌표에서 놓을 수 있는 테트로미노 모양이 가질 수 있는 값 중 최댓값을 구한다.
+테트로미노의 좌표는 tetro 라는 변수에서 이미 가지고 있기 때문에, 기준이 되는 좌표 (i, j)에서 놓을 수 있는지 없는지도 구분할 수 있다.
+res 라는 변수가 최종적으로 답을 출력할 변수, value 가 좌표 (i, j) 의 위치에서 놓을 수 있는 테트로미노 모양에서의 값을 의미한다. 각 테트로미노, 좌표값을 순회하고 갱신한 값 중 최댓값을 가지고 있는 res 를 출력한다. 🖥 소스 코드 from sys import stdin tetro = { # ㅁ 0: [[(0, 0), (0, 1), (1, 0), (1, 1)]], # ㄱ,ㄴ 1: [[(0, 0), (0, 1), (0, 2), (-1, 0)], [(0, 0), (0, 1), (0, 2), (1, 0)], [(0, 0), (0, 1), (0, 2), (1, 2)], [(0, 0), (0, 1), (0, 2), (-1, 2)], [(0, 0), (-1, 0), (-2, 0), (0, 1)], [(0, 0), (-1, 0), (-2, 0), (0, -1)], [(0, 0), (1, 0), (2, 0), (0, -1)], [(0, 0), (1, 0), (2, 0), (0, 1)]], # ㅡ, ㅣ 2: [[(0, 0), (0, 1), (0, 2), (0, 3)], [(0, 0), (1, 0), (2, 0), (3, 0)]], # ㅗ, ㅓ 3: [[(0, 0), (1, -1), (1, 0), (1, 1)], [(0, 0), (-1, -1), (-1, 0), (-1, 1)], [(0, 0), (0, 1), (-1, 1), (1, 1)], [(0, 0), (0, -1), (-1, -1), (1, -1)]], # ㄹ - = 4: [[(0, 0), (1, 0), (1, 1), (2, 1)], [(0, 0), (0, 1), (-1, 1), (-1, 2)], [(0, 0), (1, 0), (1, -1), (2, -1)], [(0, 0), (0, 1), (1, 1), (1, 2)]] } n, m = map(int, stdin.readline().split()) board = [] for _ in range(n): board.append(list(map(int, stdin.readline().split()))) def get_value(x, y, blocks): global res for block in blocks: value = 0 for i, j in block: nx, ny = i + x, j + y if -1 &lt; nx &lt; n and -1 &lt; ny &lt; m: value += board[nx][ny] else: break res = max(res, value) res = -int(1e9) for x in range(5): blocks = tetro[x] for i in range(n): for j in range(m): get_value(i, j, blocks) print(res) 💾 느낀점 테트로미노 모양을 일일히 좌표로 정해두고 풀어야한다고 생각하지 못했다. (1)번과 같은 생각을 해야하는 문제가 아닌, 시작점부터 bfs로 테트로미노 모양을 계산해서 풀어야한다고 생각했다가 큰 코 다칠뻔했다. 테트로미노 모양을 좌표로 정해두고 나서는 그리 어려운 문제가 아니었다.</p></div><footer class=entry-footer><span title=2022-02-02T00:00:00+00:00>2022년 2월 2일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 14500 테트로미노 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-14500-%ED%85%8C%ED%8A%B8%EB%A1%9C%EB%AF%B8%EB%85%B8-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 14502 연구소 with Python</h2></header><div class=entry-content><p>📌 BOJ 14502 연구소 💡 조건 연구소는 크기가 N×M인 직사각형으로 나타낼 수 있으며, 직사각형은 1×1 크기의 정사각형으로 나누어져 있다. 새로 세울 수 있는 벽의 개수는 3개이며, 꼭 3개를 세워야 한다. 벽을 3개 세운 뒤, 바이러스가 퍼질 수 없는 곳을 안전 영역이라고 한다. 지도의 세로 크기 N과 가로 크기 M이 주어진다. (3 ≤ N, M ≤ 8) 0은 빈 칸, 1은 벽, 2는 바이러스가 있는 위치이다. 2의 개수는 2보다 크거나 같고, 10보다 작거나 같은 자연수이다. DFS + BFS, 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 7 7 2 0 0 0 1 1 0 0 0 1 0 1 2 0 0 1 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 실행결과 27 ⌨️ 문제 풀이 맵의 정보를 입력받으면서, 바이러스의 위치를 virus_xy 리스트에 저장한다. 안전 영역의 최댓값을 담을 변수 score 를 -int(1e9)로 초기화한다. 이 문제의 풀이를 위해서 사용할 함수는 총 3개이다. get_score(board) : 안전 영역의 크기를 계산하여 최댓값일 경우 score 갱신 insfection(x, y, board) : 벽을 세우고, 바이러스가 이동하며 감염. 보드를 갱신. BFS 알고리즘을 사용. solutions(cnt) : 3개의 벽을 세울 수 있게 cnt를 파라미터로 사용. DFS 알고리즘을 사용. 설치한 벽의 개수가 3개가 될 때까지 DFS 알고리즘을 사용해 맵을 갱신한다.
+벽이 3개가 설치 되었다면, 새로운 보드를 만들고 감염을 시켜준다. 새로운 보드를 감염시킨 후, score 계산을 한다.
+계산한 score 값이 최댓값일 경우, 갱신한다. 🖥 소스 코드 from sys import stdin from collections import deque n, m = map(int, stdin.readline().split()) board = [] virus_xy = [] for i in range(n): data = list(map(int, stdin.readline().split())) board.append(data) for j in range(len(data)): if data[j] == 2: virus_xy.append((i, j)) score = -1e9 dx, dy = [1, 0, 0, -1], [0, 1, -1, 0] def get_score(board): global score cnt = 0 for x in range(n): for y in range(m): if board[x][y] == 0: cnt += 1 score = max(score, cnt) def insfection(x, y, board): q = deque() q.append((x, y)) while q: a, b = q.popleft() for i in range(4): nx, ny = a + dx[i], b + dy[i] if -1 &lt; nx &lt; n and -1 &lt; ny &lt; m: if board[nx][ny] == 0: board[nx][ny] = 2 q.append((nx, ny)) def solutions(cnt): if cnt == 3: new_board = [item[:] for item in board] for x, y in virus_xy: insfection(x, y, new_board) get_score(new_board) else: for x in range(n): for y in range(m): if board[x][y] == 0: board[x][y] = 1 cnt += 1 solutions(cnt) cnt -= 1 board[x][y] = 0 solutions(0) print(score) 💾 느낀점 PyPy3 로 채점하여 통과했다. DFS를 사용하여 벽을 3개 설치한 후, BFS를 사용하여 감염, score 계산하는 로직을 이해하는 것이 처음엔 어려웠다. 문제를 풀고서 매우 뒤늦게 블로그 포스팅을 하는 것인데, 로직을 이해하니 비슷한 유형의 문제를 푸는 것이 확실히 수월해졌다. 여기서 조금 더 응용을 하자면, 벽을 설치했는지 안했는지의 state를 저장할
+dp 배열을 만들면 메모리제이션을 통해 시간복잡도를 줄일 수 있는 유사문제도 있었다.</p></div><footer class=entry-footer><span title=2022-01-24T00:00:00+00:00>2022년 1월 24일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 14502 연구소 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-14502-%EC%97%B0%EA%B5%AC%EC%86%8C-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 14888 연산자 끼워넣기 with Python</h2></header><div class=entry-content><p>📌 BOJ 14888 연산자 끼워넣기 💡 조건 N개의 수로 이루어진 수열 A1, A2, …, AN 수와 수 사이에 끼워넣을 수 있는 N-1개의 연산자
+연산자는 덧셈(+), 뺄셈(-), 곱셈(×), 나눗셈(÷)으로만 이루어져 있다. 수의 개수 N(2 ≤ N ≤ 11)
+A1, A2, …, AN이 주어진다. (1 ≤ Ai ≤ 100) 첫째 줄에 만들 수 있는 식의 결과의 최댓값을, 둘째 줄에는 최솟값을 출력 순열, 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 2 5 6 0 0 1 0 실행결과 30 30 ⌨️ 문제 풀이 permutations 라이브러리 import 연산자를 덧셈(+), 뺄셈(-), 곱셈(×), 나눗셈(÷) 순서대로 담은 gi 리스트 선언. 연산자의 개수 리스트를 입력받아 각 연산자의 개수만큼 곱하여 cg 리스트에 extend 해준다. cg 리스트의 길이는 입력받은 수열의 길이 - 1이다.
+permutaions 함수를 통해 순열을 통해 연산자의 경우를 뽑아 calculation 함수에 넣고 계산한다. calculation 함수에서 zero division 에러를 조심해야한다. calculation 함수에서 계산한 결과값으로 최솟값과 최댓값을 갱신해준다. 🖥 소스 코드 from sys import stdin from itertools import permutations n = int(stdin.readline().rstrip()) num = list(map(int, stdin.readline().split())) cal_ = list(map(int, stdin.readline().split())) gi = ['+', '-', '*', '/'] cg = [] vmax = -1e9 vmin = 1e9 def calculation(sign, num): global vmax, vmin calc_num = num[0] for idx in range(1, len(num)): if sign[idx - 1] == '+': calc_num += num[idx] elif sign[idx - 1] == '-': calc_num -= num[idx] elif sign[idx - 1] == '*': calc_num *= num[idx] elif sign[idx - 1] == '/': if num[idx] &lt; 0 or calc_num &lt; 0: calc_num = abs(calc_num) // abs(num[idx]) * -1 else: calc_num //= num[idx] vmax = max(vmax, calc_num) vmin = min(vmin, calc_num) for i in range(4): cg.extend([gi[i]] * cal_[i]) for sign in list(set(permutations(cg, n - 1))): calculation(sign, num) print(vmax) print(vmin) 💾 느낀점 permutations 함수를 사용하여 간단하게 풀 수 있어 매우 착한 문제였다고 생각합니다. 시간초과가 안나게 하기 위해서 permutations 함수 결과를 set() 으로 둘러싸서 중복을 제거했습니다.</p></div><footer class=entry-footer><span title=2022-01-24T00:00:00+00:00>2022년 1월 24일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 14888 연산자 끼워넣기 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-14888-%EC%97%B0%EC%82%B0%EC%9E%90-%EB%81%BC%EC%9B%8C%EB%84%A3%EA%B8%B0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 10819 차이를 최대로 with Python</h2></header><div class=entry-content><p>📌 BOJ 10819 차이를 최대로 💡 조건 N개의 정수로 이루어진 배열 A N (3 ≤ N ≤ 8) 배열에 들어있는 정수는 -100보다 크거나 같고, 100보다 작거나 같다. 다음 식의 최댓값을 구하는 프로그램을 작성. |A[0] - A[1]| + |A[1] - A[2]| + ... + |A[N-2] - A[N-1]| 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 6 20 1 15 8 4 10 실행결과 62 ⌨️ 문제 풀이 최댓값을 저장할 res 정수 생성 itertools 의 permutaions 함수로 가능한 수를 모두 계산하여 v에 저장하고, res 갱신 🖥 소스 코드 from sys import stdin from itertools import permutations n = int(stdin.readline()) arr = list(map(int, stdin.readline().split())) res = -int(1e9) for arr2 in permutations(arr, n): v = 0 for i in range(n-1): v += abs(arr2[i] - arr2[i + 1]) res = max(res, v) print(res) 💾 느낀점 배열의 크기가 최대 8개 밖에 안되기에 permutaions를 썼다. 만약 배열의 크기가 컸다면?</p></div><footer class=entry-footer><span title=2022-01-11T00:00:00+00:00>2022년 1월 11일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 10819 차이를 최대로 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-10819-%EC%B0%A8%EC%9D%B4%EB%A5%BC-%EC%B5%9C%EB%8C%80%EB%A1%9C-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1535 안녕 with Python</h2></header><div class=entry-content><p>📌 BOJ 1535 안녕 💡 조건 첫째 줄에 사람의 수 N(≤ 20). 둘째 줄에 각각의 사람에게 인사를 할 때, 잃는 체력이 1번 사람부터 순서대로 입력. 셋째 줄에는 각각의 사람에게 인사를 할 때, 얻는 기쁨이 1번 사람부터 순서대로 입력. 체력과 기쁨은 100보다 작거나 같은 자연수 또는 0. 세준이가 얻을 수 있는 최대 기쁨을 출력. 브루트포스 알고리즘, 배낭 알고리즘 유형 문제 🔖 예제 및 실행결과 예제 3 1 21 79 20 30 25 실행결과 50 ⌨️ 문제 풀이 브루트포스 알고리즘 혹은 냅색 알고리즘 으로 풀이할 수 있다.
+나는 냅색 알고리즘을 사용했다. 인사를 할 때 사용하는 스테미너 소모하는 리스트를 stamina_consum 에 [0]에 연결하여 저장한다.
+인사를 할 때 얻을 수 있는 기쁨 리스트를 get_pleasure 에 [0]에 연결하여 저장한다. dp 배열을 만든다. 1명부터 n명까지 인사를 했을 때, 얻을 수 있는 최대의 기쁨의 값을 저장할 배열. i번째 사람에게 인사를 하고, 스테미너 소모량보다 체력 j가 클 때 인사를 해서 얻을 수 있는 기쁨의 양을 계산하여 dp에 저장한다. 체력이 1이 기준이며, 출력할 때 dp[n][100]을 출력하면 세준이가 인사를 하다 죽어버린 경우이니 오답이다. dp[n][99]를 출력한다. 만약 stamina[i] 보다 체력 j 가 적을 경우, dp[i][j] 는 dp[i-1][j]의 값을 가져다 넣는다. 그렇지 않은 경우에는 dp[i-1][j] 와 dp[i-1][j - stamina_consum[i]] 에 get_pleasure[i] 값 중 큰 걸 집어 넣는다. 🖥 소스 코드 from sys import stdin n = int(stdin.readline()) stamina_consum = [0] + list(map(int, stdin.readline().split())) get_pleasure = [0] + list(map(int, stdin.readline().split())) dp = [[0] * 101 for _ in range(n + 1)] for i in range(1, n + 1): for j in range(1, 101): if stamina_consum[i] &lt;= j: dp[i][j] = max(dp[i-1][j], dp[i-1][j - stamina_consum[i]] + get_pleasure[i]) else: dp[i][j] = dp[i-1][j] print(dp[n][99]) 💾 느낀점 냅색 알고리즘은 풀어도 풀어도 헷갈린다. 알고리즘을 알고서 풀어도 어렵고, 까먹으면 답도 없는 것 같다. 냅색 알고리즘 문제를 정리해서 풀어봐야할 것 같다. 문제 풀이 해설을 쓰면서도 헷갈려서 다시 인터넷을 보고 찾아서 이해하고 문제를 해석해서 썼다.</p></div><footer class=entry-footer><span title=2022-01-10T00:00:00+00:00>2022년 1월 10일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1535 안녕 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1535-%EC%95%88%EB%85%95-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 18511 큰 수 구성하기 with Python</h2></header><div class=entry-content><p>📌 BOJ 18511 큰 수 구성하기 💡 조건 N보다 작거나 같은 자연수 중에서, 집합 K의 원소로만 구성된 가장 큰 수를 출력하는 프로그램을 작성.
+(10 ≤ N ≤ 100,000,000, 1 ≤ K의 원소의 개수 ≤ 3) K의 모든 원소는 1부터 9까지의 자연수로만 구성된다. 첫째 줄에 N보다 작거나 같은 자연수 중에서, K의 원소로만 구성된 가장 큰 수를 출력 브루트포스 알고리즘, 재귀함수 유형의 문제 🔖 예제 및 실행결과 예제 657 3 1 5 7 실행결과 577 ⌨️ 문제 풀이 n을 문자열로 바꾸었을 때의 길이를 le 라는 변수에 저장한다. n보다 같거나 작은 자연수 중에 주어진 수열 arr로 만들 수 있는
+최댓값을 만들기 위해서 solve() 함수 안에서 수행해야할 로직은 다음과 같다. itertools의 product() 함수를 사용하여 수열 arr로 만들 있는 모든 경우의 k자리의 수를 모두 구해 변수 temp에 저장한다. temp의 원소들을 하나씩 순회하면서, 각 원소에 해당하는 t가 n보다 작거나 같은지 확인한다 위의 조건이 만족될 경우, 결과값 res보다 t가 클 경우 res를 갱신한다. 만약 temp를 모두 순회했지만 res가 갱신이 안되어 -int(1e9) 일 경우, le - 1
+갱신이 되었다면 res반환하고 출력 🖥 소스 코드 from sys import stdin from itertools import product n, k = map(str, stdin.readline().split()) arr = list(map(int, stdin.readline().split())) arr.sort(reverse=True) le = len(n) res = -int(1e9) def solve(le): global res while 1: temp = list(product(arr, repeat=le)) for i in temp: t = int(''.join(map(str, i))) if int(t) &lt;= int(n): res = max(res, t) if res == -int(1e9): le -= 1 else: return res solve(le) print(res) 💾 느낀점 temp를 모두 순회했을 때 res가 갱신이 안된 경우를 처리하지 못해 골치아팠다.</p></div><footer class=entry-footer><span title=2021-12-18T00:00:00+00:00>2021년 12월 18일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 18511 큰 수 구성하기 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-18511-%ED%81%B0-%EC%88%98-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 14620 꽃길 with Python</h2></header><div class=entry-content><p>📌 BOJ 14620 꽃길 💡 조건 꽃밭은 N * N 의 격자 모양이고, 씨앗을 (1, 1) ~ (N, N)의 지점 중 한곳에 심을 수 있다.
 1년 후 상하좌우로 꽃잎이 펼쳐진다. 어떤 씨앗이 꽃이 핀 뒤, 다른 꽃잎 혹은 꽃술과 닿게 될 경우 꽃이 둘 다 죽어버린다. 서로 다른 세 씨앗을 모두 꽃이 피게하면서 가장 싼 가격에 화단을 대여하려고 한다.
-진아가 꽃을 심을 수 있는 최소비용을 구하는 문제이다. 한 변의 길이 N(6 ≤ N ≤ 10) 화단의 지점당 가격(0 ≤ G ≤ 200) 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 6 1 0 2 3 3 4 1 1 1 1 1 1 0 0 1 1 1 1 3 9 9 0 1 99 9 11 3 1 0 3 12 3 0 0 0 1 실행결과 12 🖥 소스 코드 from sys import stdin, setrecursionlimit setrecursionlimit(10 ** 9) n = int(stdin....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-12-13 00:00:00 +0000 UTC'>December 13, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 14620 꽃길 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-14620-%EA%BD%83%EA%B8%B8-with-python/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="prev" href="https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/">
-      «&nbsp;Prev&nbsp;1/3
-    </a>
-    <a class="next" href="https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/page/3/">Next&nbsp;3/3&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+진아가 꽃을 심을 수 있는 최소비용을 구하는 문제이다. 한 변의 길이 N(6 ≤ N ≤ 10) 화단의 지점당 가격(0 ≤ G ≤ 200) 브루트포스 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 6 1 0 2 3 3 4 1 1 1 1 1 1 0 0 1 1 1 1 3 9 9 0 1 99 9 11 3 1 0 3 12 3 0 0 0 1 실행결과 12 🖥 소스 코드 from sys import stdin, setrecursionlimit setrecursionlimit(10 ** 9) n = int(stdin.readline()) arr = [] res = [int(1e9)] visited = set() dx, dy = [1, 0, 0, -1], [0, 1, -1, 0] for _ in range(n): arr.append(list(map(int, stdin.readline().split()))) def solve(cnt, cost, v): if cnt == 3: res[0] = min(res[0], cost) else: for i in range(1, n - 1): for j in range(1, n - 1): temp_visit = set() temp_visit.add((i, j)) tf = 1 temp = arr[i][j] for k in range(4): nx, ny = i + dx[k], j + dy[k] if -1 &lt; nx &lt; n and -1 &lt; ny &lt; n: if (nx, ny) not in v: temp += arr[nx][ny] temp_visit.add((nx, ny)) else: tf = 0 break else: tf = 0 break if tf and temp_visit: v.update(temp_visit) solve(cnt + 1, cost + temp, v) v -= temp_visit solve(0, 0, visited) print(*res) ⌨️ 문제 풀이 DFS 알고리즘을 사용했다. 심은 씨앗이 3개가 되지 않으면, 계속 씨앗을 심어준다.
+전체 좌표를 순회하면서 작업을 한다. 씨앗을 심은 부분을 기준으로 상하좌우의 좌표를 visited 집합 자료형에 넣어주어서,
+visited의 좌표들에도 씨앗을 심을 수 없게 한다. solve(심은 씨앗의 갯수, 화단을 빌리는 비용, 꽃잎이 피어 심을 수 없는 구역들) 에 심은 씨앗의 개수를 하나씩 늘려준다. 심은 씨앗이 3개가 된다면 최소비용인지 확인하여 res 값에 저장한다. 💾 느낀점</p></div><footer class=entry-footer><span title=2021-12-13T00:00:00+00:00>2021년 12월 13일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 14620 꽃길 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-14620-%EA%BD%83%EA%B8%B8-with-python/></a></article><footer class=page-footer><nav class=pagination><a class=prev href=https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/>«&nbsp;Prev&nbsp;1/3
+</a><a class=next href=https://jxun-h.github.io/tags/%EB%B8%8C%EB%A3%A8%ED%8A%B8%ED%8F%AC%EC%8A%A4/page/3/>Next&nbsp;3/3&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

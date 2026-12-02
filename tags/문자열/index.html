@@ -1,363 +1,42 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>문자열 | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="문자열" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="문자열"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/tags/">Tags</a></div>
-  <h1>
-    문자열
-    <a href="/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 11383 뚊 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 11383 뚊 💡 조건 정우는 “뚊&#34;과 “돌돔&#34;을 의미하는 두 이미지를 받았다. 과연 두 그림이 같은지 검사해보자. 즉 N× M 크기의 이미지와 N ×2 M 크기의 이미지가 주어질 때
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>문자열 | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="문자열"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="문자열"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/tags/>Tags</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>문자열
+<a href=/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 11383 뚊 with Python</h2></header><div class=entry-content><p>📌 BOJ 11383 뚊 💡 조건 정우는 “뚊"과 “돌돔"을 의미하는 두 이미지를 받았다. 과연 두 그림이 같은지 검사해보자. 즉 N× M 크기의 이미지와 N ×2 M 크기의 이미지가 주어질 때
 첫 번째 이미지를 가로로 두 배로 늘이면 두 번째 이미지가 되는지 검사하는 프로그램을 작성하는 문제. 입력의 첫 번째 줄에 N, M (1 ≤ N, M ≤ 10)이 주어진다.
-다음 N개의 줄의 각 줄에는 M개의 문자가 주어진다. 다음 N개의 줄의 각 줄에는 2M개의 문자가 주어진다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2023-04-13 15:08:00 +0000 UTC'>April 13, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 11383 뚊 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-11383-%EB%9A%8A-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 12871 무한 문자열 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 12871 무한 문자열 💡 조건 문자열 s가 있을 때, f(s)는 s를 무한번 붙인 문자열로 정의한다.
+다음 N개의 줄의 각 줄에는 M개의 문자가 주어진다. 다음 N개의 줄의 각 줄에는 2M개의 문자가 주어진다. 모든 문자는 영문 알파벳 대문자 혹은 소문자이다. 첫 번째로 주어진 이미지를 가로로 두 배로 늘렸을 때 두 번째 이미지가 된다면 “Eyfa"을 출력, 되지 않는다면 “Not Eyfa"을 출력 문자열, 구현 유형의 문제 🔖 예제 및 실행결과 예제 1 1 5 ABCDE AABBCCDDEE 실행결과 1 Eyfa 예제 2 ABCDE AABBCCDDEF 실행결과 2 Not Eyfa 예제 3 2 2 AB CD AABB CCDD 실행결과 3 Eyfa ⌨️ 문제 풀이 입력을 받은 문자열을 관리할 리스트를 생성해, n개 만큼 입력을 받는다. 입력을 받은 문자열을 관리할 리스트에 넣기 전, 순회를 하면서 각 문자를 2개씩 이어붙인다. (1)~(2) 번에서 제작한 문자열과 이후에 입력 받은 비교할 문자열을 비교해, 하나라도 틀렸을 시, Not Eyfa 를 출력한다. 함수를 하나 만들어 결과를 return 해주면 코드가 더 쉽다. 🖥 소스 코드 from sys import stdin inp = stdin.readline n, m = map(int, inp().split()) be, af = [], [] for i in range(n): res = '' s = stdin.readline().rstrip() for i in s: res += i * 2 be.append(res) for i in range(n): af.append(stdin.readline().rstrip()) def get_res(): for i in range(n): if be[i] != af[i]: return 0 return 1 print('Eyfa' if get_res() else 'Not Eyfa')</p></div><footer class=entry-footer><span title=2023-04-13T15:08:00+00:00>2023년 4월 13일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 11383 뚊 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-11383-%EB%9A%8A-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 12871 무한 문자열 with Python</h2></header><div class=entry-content><p>📌 BOJ 12871 무한 문자열 💡 조건 문자열 s가 있을 때, f(s)는 s를 무한번 붙인 문자열로 정의한다.
 예를 들어, s = “abc” 인 경우에 f(s) = “abcabcabcabc…“가 된다. 다른 문자열 s와 t가 있을 때, f(s)와 f(t)가 같은 문자열인 경우가 있다.
-예를 들어서, s = “abc”, t = “abcabc&#34;인 경우에 f(s)와 f(t)는 같은 문자열을 만든다. s와 t가 주어졌을 때, f(s)와 f(t)가 같은 문자열을 만드는지 아닌지 구하는 문제. 첫째 줄에 s, 둘째 줄에 t가 주어진다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2023-04-13 11:42:00 +0000 UTC'>April 13, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 12871 무한 문자열 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-12871-%EB%AC%B4%ED%95%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 5363 요다 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 5363 요다 💡 조건 어린 제다이들은 요다와 대화하는 법을 배워야 한다. 요다는 모든 문장에서 가장 앞 단어 두 개를 제일 마지막에 말한다. 어떤 문장이 주어졌을 때, 요다의 말로 바꿔 출력하는 문제. 첫째 줄에 문장의 수 N이 주어진다. 둘째 줄부터 N개의 줄에는 각 문장이 주어진다. 문장의 길이는 100글자 이내이다. 단어의 개수는 3개 이상이다. 문자열, 구현 문제 🔖 예제 및 실행결과 예제 1 4 I will go now to find the Wookiee Solo found the death star near planet Kessel I&#39;ll fight Darth Maul here and now Vader will find Luke before he can escape 실행결과 1 go now to find the Wookiee I will the death star near planet Kessel Solo found Darth Maul here and now I&#39;ll fight find Luke before he can escape Vader will ⌨️ 문제 풀이 [:2]에 해당하는 문자를 [2:] 에 해당하는 문자열 뒤에 붙여주면 된다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2023-04-13 11:30:00 +0000 UTC'>April 13, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 5363 요다 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-5363-%EC%9A%94%EB%8B%A4-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 7600 문자가 몇갤까 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 7600 문자가 몇갤까 💡 조건 각 케이스마다 문장에서 공백, 숫자, 특수 문자를 제외하고 얼마나 다양한 알파벳이 나왔는지를 구하는 문제. 대소문자는 하나의 문자로 처리한다. ex) ‘A’ == ‘a’ 입력은 250자를 넘지 않는 문장이 주어진다. 각 문장은 적어도 하나의 공백이 아닌 문자를 포함한다. (알파벳이 아닐 수 있다)
-마지막 줄에는 ‘#‘이 주어진다. 문자열, 구현 유형의 문제 🔖 예제 및 실행결과 예제 1 The quick brown fox jumped over the lazy dogs....</p>
-  </div>
-  <footer class="entry-footer"><span title='2023-04-11 15:11:00 +0000 UTC'>April 11, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 7600 문자가 몇갤까 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-7600-%EB%AC%B8%EC%9E%90%EA%B0%80-%EB%AA%87%EA%B0%A4%EA%B9%8C-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1652 누울 자리를 찾아라 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1652 누울 자리를 찾아라 💡 조건 코레스코 콘도에 있는 방은 NxN의 정사각형모양으로 생겼다.
+예를 들어서, s = “abc”, t = “abcabc"인 경우에 f(s)와 f(t)는 같은 문자열을 만든다. s와 t가 주어졌을 때, f(s)와 f(t)가 같은 문자열을 만드는지 아닌지 구하는 문제. 첫째 줄에 s, 둘째 줄에 t가 주어진다.
+두 문자열 s와 t의 길이는 50보다 작거나 같은 자연수이고, 알파벳 소문자로만 이루어져 있다. 첫째 줄에 f(s)와 f(t)가 같으면 1을, 다르면 0을 출력한다. 문자열, 구현 유형의 문제 🔖 예제 및 실행결과 예제 1 ab abab 실행결과 1 1 예제 2 abc bca 실행결과 2 0 ⌨️ 문제 풀이 각 문자의 길이를 구하고, 그 길이들의 최소 공배수를 구했다. 최소공배수만큼 문자열의 길이를 늘리고 비교했다. 🖥 소스 코드 from sys import stdin from math import lcm a = stdin.readline().rstrip() b = stdin.readline().rstrip() al, bl = len(a), len(b) length = lcm(al, bl) print(1 if a * (length // al) == b * (length // bl) else 0)</p></div><footer class=entry-footer><span title=2023-04-13T11:42:00+00:00>2023년 4월 13일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 12871 무한 문자열 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-12871-%EB%AC%B4%ED%95%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 5363 요다 with Python</h2></header><div class=entry-content><p>📌 BOJ 5363 요다 💡 조건 어린 제다이들은 요다와 대화하는 법을 배워야 한다. 요다는 모든 문장에서 가장 앞 단어 두 개를 제일 마지막에 말한다. 어떤 문장이 주어졌을 때, 요다의 말로 바꿔 출력하는 문제. 첫째 줄에 문장의 수 N이 주어진다. 둘째 줄부터 N개의 줄에는 각 문장이 주어진다. 문장의 길이는 100글자 이내이다. 단어의 개수는 3개 이상이다. 문자열, 구현 문제 🔖 예제 및 실행결과 예제 1 4 I will go now to find the Wookiee Solo found the death star near planet Kessel I'll fight Darth Maul here and now Vader will find Luke before he can escape 실행결과 1 go now to find the Wookiee I will the death star near planet Kessel Solo found Darth Maul here and now I'll fight find Luke before he can escape Vader will ⌨️ 문제 풀이 [:2]에 해당하는 문자를 [2:] 에 해당하는 문자열 뒤에 붙여주면 된다. 🖥 소스 코드 from sys import stdin for _ in range(int(stdin.readline())): a = list(stdin.readline().rstrip().split()) print(*(a[2:] + a[:2]))</p></div><footer class=entry-footer><span title=2023-04-13T11:30:00+00:00>2023년 4월 13일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 5363 요다 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-5363-%EC%9A%94%EB%8B%A4-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 7600 문자가 몇갤까 with Python</h2></header><div class=entry-content><p>📌 BOJ 7600 문자가 몇갤까 💡 조건 각 케이스마다 문장에서 공백, 숫자, 특수 문자를 제외하고 얼마나 다양한 알파벳이 나왔는지를 구하는 문제. 대소문자는 하나의 문자로 처리한다. ex) ‘A’ == ‘a’ 입력은 250자를 넘지 않는 문장이 주어진다. 각 문장은 적어도 하나의 공백이 아닌 문자를 포함한다. (알파벳이 아닐 수 있다)
+마지막 줄에는 ‘#‘이 주어진다. 문자열, 구현 유형의 문제 🔖 예제 및 실행결과 예제 1 The quick brown fox jumped over the lazy dogs. 2 + 2 = 4 New Zealand Programming Contest. # 실행결과 1 26 0 16 ⌨️ 문제 풀이 입력받은 문장을 모두 소문자로 변환한 뒤 계산하면 편하다. 알파벳이 나왔는지 체크할 방문처리 배열을 만들고, 문자열을 순회하면서 체크한다. 체크를 1로 해두고 문자열 순회가 끝난 뒤 방문처리 배열을 sum() 한 결과값을 출력한다. 🖥 소스 코드 from sys import stdin while 1: s = stdin.readline().rstrip().lower() a = [0 for _ in range(26)] if s == '#': break for i in s: n = ord(i) if 97 &lt;= n &lt;= 122: if a[n - 97] == 0: a[n - 97] = 1 print(sum(a))</p></div><footer class=entry-footer><span title=2023-04-11T15:11:00+00:00>2023년 4월 11일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 7600 문자가 몇갤까 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-7600-%EB%AC%B8%EC%9E%90%EA%B0%80-%EB%AA%87%EA%B0%A4%EA%B9%8C-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1652 누울 자리를 찾아라 with Python</h2></header><div class=entry-content><p>📌 BOJ 1652 누울 자리를 찾아라 💡 조건 코레스코 콘도에 있는 방은 NxN의 정사각형모양으로 생겼다.
 방 안에는 옮길 수 없는 짐들이 이것저것 많이 있어서 영식이의 누울 자리를 차지하고 있었다. 영식이가 누울 수 있는 자리에는 조건이 있다.
 똑바로 연속해서 2칸 이상의 빈 칸이 존재하면 그 곳에 몸을 양 옆으로 쭉 뻗으면서 누울 수 있다.
-가로로 누울 수도 있고 세로로 누울 수도 있다. 누울 때는 무조건 몸을 쭉 뻗기 때문에 반드시 벽이나 짐에 닿게 된다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2023-04-03 16:40:00 +0000 UTC'>April 3, 2023</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1652 누울 자리를 찾아라 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1652-%EB%88%84%EC%9A%B8-%EC%9E%90%EB%A6%AC%EB%A5%BC-%EC%B0%BE%EC%95%84%EB%9D%BC-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 4740 거울, 오! 거울 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 4740 거울, 오! 거울 💡 조건 문장을 입력하면 입력한 문장의 개별 단어들을 역순으로 배치하여
-거꾸로 바뀐 문장을 출력하는 프로그램을 만들어 ‘거울 읽기’ 연습을 하려고 마음먹었다. 하나 또는 그 이상의 줄에 각각 ASCII 글자로 나타낼 수 있는 단어들(알파벳, 숫자, 공백, 구두점 등)로 구성된 문장을 입력한다. 각 문장은 최소 1글자에서 최대 80글자로 이루어져 있으며, ***을 입력하면 프로그램이 종료된다. 한 문장의 입력이 끝난 뒤 바로 입력한 문장의 글자들이 역순으로 바뀌어 배치된 문장을 출력한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2023-04-03 13:25:00 +0000 UTC'>April 3, 2023</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 4740 거울, 오! 거울 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-4740-%EA%B1%B0%EC%9A%B8-%EC%98%A4-%EA%B1%B0%EC%9A%B8-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 9996 한국이 그리울 땐 서버에 접속하지 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 9996 한국이 그리울 땐 서버에 접속하지 💡 조건 선영이는 한국에 두고온 서버에 접속해서 디렉토리 안에 들어있는 파일 이름을 보면서 그리움을 잊기로 했다.
+가로로 누울 수도 있고 세로로 누울 수도 있다. 누울 때는 무조건 몸을 쭉 뻗기 때문에 반드시 벽이나 짐에 닿게 된다. (중간에 어정쩡하게 눕는 경우가 없다.) 방의 크기 N과 방의 구조가 주어졌을 때, 가로로 누울 수 있는 자리와 세로로 누울 수 있는 자리의 수를 구하는 문제 N은 1이상 100이하의 정수이다. ‘.‘은 아무것도 없는 곳을 의미하고, ‘X’는 짐이 있는 곳을 의미한다. 구현, 문자열 유형의 문제 🔖 예제 및 실행결과 예제 1 5 ....X ..XX. ..... .XX.. X.... 실행결과 1 5 4 ⌨️ 문제 풀이 가로, 세로로 누울 수 있는 자리에 대한 좌표값을 방문처리 리스트에 체크하여 여러번 카운팅 하지 않게 했다. 이 문제에서 중요하게 생각해야할 점은, 누울 때는 무조건 몸을 쭉 뻗기 때문에 반드시 벽이나 짐에 닿게 된다.
+이다. 누울 수 있는 자리를 방문처리 리스트에 체크할 때, 짐이 등장한다면 거기서 방문처리를 멈춰야한다. (3)번이 지켜지지 않을 경우, 극초반 테스트 케이스에서 틀렸습니다 가 나올 것이다. 🖥 소스 코드 from sys import stdin n = int(stdin.readline()) board = [] for _ in range(n): board.append(list(stdin.readline().rstrip())) g_v = [[1] * n for _ in range(n)] s_v = [[1] * n for _ in range(n)] g, s = 0, 0 def check(x, y, mode): global g, s if mode == 1: if board[x][y] == board[x][y + 1] and (g_v[x][y] == 1 and g_v[x][y + 1] == 1): g += 1 for j in range(y, n): if board[x][j] == 'X': break g_v[x][j] = 0 for j in range(y, -1, -1): if board[x][j] == 'X': break g_v[x][j] = 0 elif mode == 2: if board[x][y] == board[x + 1][y] and (s_v[x][y] == 1 and s_v[x + 1][y] == 1): s += 1 for i in range(x, n): if board[i][y] == 'X': break s_v[i][y] = 0 for i in range(x, -1, -1): if board[i][y] == 'X': break s_v[i][y] = 0 for i in range(n): for j in range(n): if board[i][j] == '.': if j + 1 &lt; n: check(i, j, 1) if i + 1 &lt; n: check(i, j, 2) print(g, s)</p></div><footer class=entry-footer><span title=2023-04-03T16:40:00+00:00>2023년 4월 3일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1652 누울 자리를 찾아라 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1652-%EB%88%84%EC%9A%B8-%EC%9E%90%EB%A6%AC%EB%A5%BC-%EC%B0%BE%EC%95%84%EB%9D%BC-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 4740 거울, 오! 거울 with Python</h2></header><div class=entry-content><p>📌 BOJ 4740 거울, 오! 거울 💡 조건 문장을 입력하면 입력한 문장의 개별 단어들을 역순으로 배치하여
+거꾸로 바뀐 문장을 출력하는 프로그램을 만들어 ‘거울 읽기’ 연습을 하려고 마음먹었다. 하나 또는 그 이상의 줄에 각각 ASCII 글자로 나타낼 수 있는 단어들(알파벳, 숫자, 공백, 구두점 등)로 구성된 문장을 입력한다. 각 문장은 최소 1글자에서 최대 80글자로 이루어져 있으며, ***을 입력하면 프로그램이 종료된다. 한 문장의 입력이 끝난 뒤 바로 입력한 문장의 글자들이 역순으로 바뀌어 배치된 문장을 출력한다. 문자열, 구현 유형의 문제 🔖 예제 및 실행결과 예제 1 AMBULANCE Evian madam, i'm adam *** 실행결과 1 ECNALUBMA naivE mada m'i ,madam ⌨️ 문제 풀이 rstrip() 으로 문자열을 받으면 공백까지 지워지는 현상이 있다. 그러니, rstrip(’n’)으로 받자. reverse() 함수를 쓸 필요가 없다.
+[::-1] 로 역순 출력이 가능하다. 🖥 소스 코드 from sys import stdin while 1: s = stdin.readline().rstrip('n') if s == '***': break print(s[::-1])</p></div><footer class=entry-footer><span title=2023-04-03T13:25:00+00:00>2023년 4월 3일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 4740 거울, 오! 거울 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-4740-%EA%B1%B0%EC%9A%B8-%EC%98%A4-%EA%B1%B0%EC%9A%B8-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 9996 한국이 그리울 땐 서버에 접속하지 with Python</h2></header><div class=entry-content><p>📌 BOJ 9996 한국이 그리울 땐 서버에 접속하지 💡 조건 선영이는 한국에 두고온 서버에 접속해서 디렉토리 안에 들어있는 파일 이름을 보면서 그리움을 잊기로 했다.
 매일 밤, 파일 이름을 보면서 파일 하나하나에 얽힌 사연을 기억하면서 한국을 생각하고 있었다.
 한국에 있는 서버가 망가졌고, 그 결과 특정 패턴과 일치하는 파일 이름을 적절히 출력하지 못하는 버그가 생겼다.
 패턴은 알파벳 소문자 여러 개와 별표(*) 하나로 이루어진 문자열이다.
-파일 이름이 패턴에 일치하려면, 패턴에 있는 별표를 알파벳 소문자로 이루어진 임의의 문자열로 변환해 파일 이름과 같게 만들 수 있어야 한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-06-29 00:00:00 +0000 UTC'>June 29, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 9996 한국이 그리울 땐 서버에 접속하지 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-9996-%ED%95%9C%EA%B5%AD%EC%9D%B4-%EA%B7%B8%EB%A6%AC%EC%9A%B8-%EB%95%90-%EC%84%9C%EB%B2%84%EC%97%90-%EC%A0%91%EC%86%8D%ED%95%98%EC%A7%80-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 20114 미아 노트 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 20114 미아 노트 💡 조건 노트에 적힌 문자열이 번진 패턴은 일정했는데, 가령 “abc” 문자가 세로로 3글자씩, 가로로 2글자씩 번진 경우는 다음과 같았다. 아쉽게도 번진 문자열의 일부는 지워진 상태였다.
+파일 이름이 패턴에 일치하려면, 패턴에 있는 별표를 알파벳 소문자로 이루어진 임의의 문자열로 변환해 파일 이름과 같게 만들 수 있어야 한다.
+별표는 빈 문자열로 바꿀 수도 있다.
+예를 들어, “abcd”, “ad”, “anestonestod"는 모두 패턴 “a*d"와 일치한다. 하지만, “bcd"는 일치하지 않는다.
+패턴과 파일 이름이 모두 주어졌을 때, 각각의 파일 이름이 패턴과 일치하는지 아닌지를 구하는 문제
+첫째 줄에 파일의 개수 N이 주어진다. (1 ≤ N ≤ 100)
+문자열의 길이는 100을 넘지 않으며, 별표는 문자열의 시작과 끝에 있지 않다.
+다음 N개 줄에는 파일 이름이 주어진다.
+총 N개의 줄에 걸쳐서, 입력으로 주어진 i번째 파일 이름이 패턴과 일치하면 “DA”, 일치하지 않으면 “NE"를 출력한다.
+구현, 문자열, 브루트포스 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-06-29T00:00:00+00:00>2022년 6월 29일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 9996 한국이 그리울 땐 서버에 접속하지 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-9996-%ED%95%9C%EA%B5%AD%EC%9D%B4-%EA%B7%B8%EB%A6%AC%EC%9A%B8-%EB%95%90-%EC%84%9C%EB%B2%84%EC%97%90-%EC%A0%91%EC%86%8D%ED%95%98%EC%A7%80-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 20114 미아 노트 with Python</h2></header><div class=entry-content><p>📌 BOJ 20114 미아 노트 💡 조건 노트에 적힌 문자열이 번진 패턴은 일정했는데, 가령 “abc” 문자가 세로로 3글자씩, 가로로 2글자씩 번진 경우는 다음과 같았다. 아쉽게도 번진 문자열의 일부는 지워진 상태였다.
 너무 많이 지워져버려서 해당 자리의 문자를 유추할 수 없는 경우, 완전히 문자열을 복원하지 못할 수도 있다. 첫째 줄에 원래 문자열의 길이 N, 세로로 번진 글자의 개수 H, 가로로 번진 글자의 개수 W가 주어진다.
-(1 ≤ N ≤ 100, 1 ≤ H ≤ 10, 1 ≤ W ≤ 10) H개의 줄에 걸쳐 N × W 길이의 문자열이 주어진다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-05-15 00:00:00 +0000 UTC'>May 15, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 20114 미아 노트 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-20114-%EB%AF%B8%EC%95%84-%EB%85%B8%ED%8A%B8-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1343 폴리오미노 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1343 폴리오미노 💡 조건 AAAA와 BB 폴리오미노 2개를 무한개만큼 가지고 있다. ‘.‘와 ‘X’로 이루어진 보드판이 주어졌을 때, 민식이는 겹침없이 ‘X’를 모두 폴리오미노로 덮으려고 한다.
-‘.‘는 폴리오미노로 덮으면 안 된다. 폴리오미노로 모두 덮은 보드판을 출력하는 문제 보드판의 크기는 최대 50이다. 문자열 유형의 문제 🔖 예제 및 실행결과 예제 XXXXXX 실행결과 AAAABB ⌨️ 문제 풀이 AAAA 네개가 들어갈 수 있다면 먼저 XXXX를 AAAA로 변경해준다. 그 후 XX를 BB로 변경해준다. 변경 후에도 X가 남아있다면 -1 출력...</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-03-29 00:00:00 +0000 UTC'>March 29, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1343 폴리오미노 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1343-%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%AF%B8%EB%85%B8-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 11899 괄호 끼워넣기 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 11899 괄호 끼워넣기 💡 조건 올바르지 않은 괄호열이 주어질 때, 올바른 괄호열으로 만들기 위해 앞과 뒤에 붙여야 할 괄호의 최소 개수를 구하는 문제. S의 길이는 1 이상 50 이하이며 불가능한 경우는 주어지지 않는다. 괄호열이란 여는 괄호 ‘(’와 닫는 괄호 ‘)’로만 구성된 문자열을 말합니다. 올바른 괄호열은 아래와 같이 정의할 수 있다. “()“는 올바른 괄호열입니다. A가 올바른 괄호열이라면 “(A)” 역시 올바른 괄호열입니다. A와 B가 모두 올바른 괄호열이라면 “AB” 역시 올바른 괄호열입니다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-03-16 00:00:00 +0000 UTC'>March 16, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 11899 괄호 끼워넣기 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-11899-%EA%B4%84%ED%98%B8-%EB%81%BC%EC%9B%8C%EB%84%A3%EA%B8%B0-with-python/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="next" href="https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/page/2/">Next&nbsp;2/2&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+(1 ≤ N ≤ 100, 1 ≤ H ≤ 10, 1 ≤ W ≤ 10) H개의 줄에 걸쳐 N × W 길이의 문자열이 주어진다.
+문자열은 알파벳 소문자 또는 ‘?‘로만 이루어져 있다.
+‘?‘는 해당 자리의 문자가 지워진 경우를 뜻한다. 문자가 번진 자리에 두 개 이상의 문자가 있는 등 모순되는 경우는 입력으로 주어지지 않는다. 문자열, 구현 유형의 문제 🔖 예제 및 실행결과 예제 6 2 3 ???rrruuu???ttt??? f?f?rruuu?????t??? 실행결과 fru?t? ⌨️ 문제 풀이 원래의 문자열의 길이를 복원하는 문제이다. 원래의 문자열의 길이만큼 반복하면서 해당 문자열의 위치(변수 x) 부터 번진만큼 반복문을 통해 원래 문자를 찾는다. 원래 문자열의 위치 x부터 가로로 번진만큼 반복하고, 세로로 번진만큼 또 반복을 하면서 원래 문자열을 지금 찾을 수 있는지 알아본다. ans에 문자열을 찾을 수 있다면 찾은 해당 문자열을 넣고, 아니라면 ? 를 넣는다. 🖥 소스 코드 from sys import stdin n, h, w = map(int, stdin.readline().split()) arr = [list(stdin.readline().rstrip()) for _ in range(h)] def solve(x): global ans for i in range(x * w, (x + 1) * w): for j in range(h): if arr[j][i] != '?': ans += arr[j][i] return ans += '?' return ans = '' for i in range(n): solve(i) print(ans)</p></div><footer class=entry-footer><span title=2022-05-15T00:00:00+00:00>2022년 5월 15일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 20114 미아 노트 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-20114-%EB%AF%B8%EC%95%84-%EB%85%B8%ED%8A%B8-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1343 폴리오미노 with Python</h2></header><div class=entry-content><p>📌 BOJ 1343 폴리오미노 💡 조건 AAAA와 BB 폴리오미노 2개를 무한개만큼 가지고 있다. ‘.‘와 ‘X’로 이루어진 보드판이 주어졌을 때, 민식이는 겹침없이 ‘X’를 모두 폴리오미노로 덮으려고 한다.
+‘.‘는 폴리오미노로 덮으면 안 된다. 폴리오미노로 모두 덮은 보드판을 출력하는 문제 보드판의 크기는 최대 50이다. 문자열 유형의 문제 🔖 예제 및 실행결과 예제 XXXXXX 실행결과 AAAABB ⌨️ 문제 풀이 AAAA 네개가 들어갈 수 있다면 먼저 XXXX를 AAAA로 변경해준다. 그 후 XX를 BB로 변경해준다. 변경 후에도 X가 남아있다면 -1 출력
+없다면 변경된 문자를 출력 🖥 소스 코드 from sys import stdin p = stdin.readline().rstrip() p = p.replace('XXXX', 'AAAA') p = p.replace('XX', 'BB') if 'X' in p: print(-1) else: print(p) 💾 느낀점</p></div><footer class=entry-footer><span title=2022-03-29T00:00:00+00:00>2022년 3월 29일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1343 폴리오미노 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1343-%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%AF%B8%EB%85%B8-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 11899 괄호 끼워넣기 with Python</h2></header><div class=entry-content><p>📌 BOJ 11899 괄호 끼워넣기 💡 조건 올바르지 않은 괄호열이 주어질 때, 올바른 괄호열으로 만들기 위해 앞과 뒤에 붙여야 할 괄호의 최소 개수를 구하는 문제. S의 길이는 1 이상 50 이하이며 불가능한 경우는 주어지지 않는다. 괄호열이란 여는 괄호 ‘(’와 닫는 괄호 ‘)’로만 구성된 문자열을 말합니다. 올바른 괄호열은 아래와 같이 정의할 수 있다. “()“는 올바른 괄호열입니다. A가 올바른 괄호열이라면 “(A)” 역시 올바른 괄호열입니다. A와 B가 모두 올바른 괄호열이라면 “AB” 역시 올바른 괄호열입니다. 문자열, 스택, 자료구조 유형의 문제 🔖 예제 및 실행결과 예제 ))()(( 실행결과 4 ⌨️ 문제 풀이 문자열을 입력받아 solve() 함수를 거쳐 cnt에 저장된 값을 출력한다. solve() 는 문자열을 역순회하며 닫는 괄호의 수를 세며 temp 에 저장한다. 만약 순회하는 중, 닫는 괄호가 아닐 경우 또한 temp가 0일 경우, cnt + 1 만약 순회하는 중, 닫는 괄호가 아닐 경우 또한 temp가 0이 아닐 경우, temp - 1 순회가 끝난 후에 temp 가 0이 아니라면 cnt 에 temp를 더해준다. cnt 출력 🖥 소스 코드 from sys import stdin g = stdin.readline().rstrip() cnt = 0 def solve(s): global cnt temp = 0 for i in range(len(s) - 1, -1, -1): if s[i] == ')': temp += 1 else: if temp - 1 &lt; 0: cnt += 1 else: temp -= 1 if temp != 0: cnt += temp solve(g) print(cnt) 💾 느낀점 프로그래머스에서 괄호 변환 등의 문제를 풀면서 고생을 해서 그런지, 감각은 확실이 깨어 있는 듯하다.</p></div><footer class=entry-footer><span title=2022-03-16T00:00:00+00:00>2022년 3월 16일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 11899 괄호 끼워넣기 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-11899-%EA%B4%84%ED%98%B8-%EB%81%BC%EC%9B%8C%EB%84%A3%EA%B8%B0-with-python/></a></article><footer class=page-footer><nav class=pagination><a class=next href=https://jxun-h.github.io/tags/%EB%AC%B8%EC%9E%90%EC%97%B4/page/2/>Next&nbsp;2/2&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

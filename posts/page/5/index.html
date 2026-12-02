@@ -1,397 +1,119 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>Posts | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="Posts - Jxun-h Dev Log">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/posts/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/posts/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="Posts" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/posts/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="Posts"/>
-<meta name="twitter:description" content=""/>
-
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position":  1 ,
-      "name": "Posts",
-      "item": "https://jxun-h.github.io/posts/"
-    }
-  ]
-}
-</script>
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a></div>
-  <h1>
-    Posts
-    <a href="/posts/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1081 합 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1081 합 💡 조건 L보다 크거나 같고, U보다 작거나 같은 모든 정수의 각 자리의 합을 구하는 문제.
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>Posts | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content="Posts - Jxun-h Dev Log"><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/posts/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/posts/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/posts/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/posts/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="Posts"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="Posts"><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Posts","item":"https://jxun-h.github.io/posts/"}]}</script></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span class=active>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>Posts
+<a href=/posts/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1081 합 with Python</h2></header><div class=entry-content><p>📌 BOJ 1081 합 💡 조건 L보다 크거나 같고, U보다 작거나 같은 모든 정수의 각 자리의 합을 구하는 문제.
 0 ≤ L ≤ U ≤ 2,000,000,000
 수학 유형의 문제
 🔖 예제 및 실행결과 예제 24660 308357171 실행결과 11379854844 ⌨️ 문제 풀이 가장 먼저 문제를 보며 주목해야할 부분은 L과 U의 범위이다.
 L과 U의 범위는 최대 20억까지로, 일일히 검사했을 때 최악의 경우에는 0부터 20억까지의 모든 수를 검사해야하기 때문에
-문제에서 주어진 2초라는 시간 안에 절대 해결할 수가 없다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-22 20:06:00 +0000 UTC'>July 22, 2022</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1081 합 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1081-%ED%95%A9-with-python/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1005 ACM Craft with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1005 ACM Craft 💡 조건 서기 2012년! 드디어 2년간 수많은 국민들을 기다리게 한 게임 ACM Craft (Association of Construction Manager Craft)가 발매되었다.
+문제에서 주어진 2초라는 시간 안에 절대 해결할 수가 없다.
+(1)번에서 정리한대로, 우리는 L과 U의 범위를 입력받아 일일히 숫자 하나씩 검사하는 방법을 피해 각 숫자의 자릿수를 더해 답을 출력해야 한다.
+L, U 를 입력받아 L보다 크거나 같고, U보다 작거나 같은 모든 정수의 각 자리의 합을 구하는 것은 어느 일정 구간에 대한 합을 구하는 것과 같다.
+구간합의 개념으로 생각을 해보자.
+L - 1 까지 등장한 0~9의 개수를 K, U까지 등장한 0-9 의 개수를 P 라고 했을 때,
+(P - K) 는 L 부터 U 의 범위에 해당하는 0-9의 개수라는 것을 의미한다.
+L = 1000, U = 1234 라고 가정했을 때, 접근 방법은 두가지가 있다.
+1의 자리에서부터 0~9까지의 등장 횟수를 count 할 것인가? 가장 높은 자리에서부터 0-9까지의 등장 횟수를 count 할 것인가?
+일단 본인의 풀이는 1의 자리에서부터 0~9까지의 숫자를 count 했다. 먼저, 1의 자리에 어떤 숫자가 몇 번 등장하는지에 대해서 살펴보자. 먼저 0부터 살펴보자.
+10 ~ 90 : 10
+100 ~ 190, 200 ~ 290, … ,900~990 : 90
+1000 ~ 1090, 1100 ~ 1190 : 20
+1200 ~ 1230 : 4
+총 124 회
+1의 자리에서 5가 몇번 등장할까?
+15 ~ 95 : 10
+105 ~ 195, 205 ~ 295, … ,905 ~ 995 : 90
+1005 ~ 1095, 1105 ~ 1195 : 20
+1205 ~ 1225 : 3
+총 123 회
+10의 자리에서 4는 몇 번 등장할까?
+40 ~ 49 : 10
+140 ~ 149, 240 ~ 249, …, 940 ~ 949 : 90
+1040 ~ 1049, 1140 ~ 1149 : 20
+총 120 회.
+여기서 알 수 있는 것은, 우리는 이렇게 숫자의 자릿수 별로 각 숫자가 몇번씩 등장하는지 계산할 수 있다는 것이다.
+또한, 10의 자리에서 4가 몇 번 등장하는지를 셀 때에는 1234를 넘을 수 없기 때문에 1149까지 세어 120회가 나왔다.
+이제 소스코드 로직을 따라서 이해하면 쉽다.
+n_arr 은 입력받은 n - 1 까지 0 부터 9의 등장횟수를 저장한다.
+m_arr 은 입력받은 m까지 0 부터 9의 등장횟수를 저장한다.
+가장 먼저 1의 자리수에서 0~9까지의 등장횟수를 저장할 것이기 때문에 point 를 1로,
+n을 -1 해준뒤 n이 0이 아닐 때까지 while 반복을 한다.
+n % 10 이 9가 아닌 경우, n 의 각 자릿수의 숫자에 해당하는 n1081 합_arr 원소값에 point를 더해준다.
+예를 들면, 입력받은 n이 1234 부터 시작하여 1233, 1232, 1231, 1230 까지 각 자릿수에 해당하는 숫자를 point 만큼 올려준다.
+n &lt; 10 인 경우는 오른쪽 끝 부터 확인하여 n //= 10 을 반복해 한자리수가 남았을 때 처리해주는 로직이다. 이 경우는 거의 마지막에 해당하는 로직이니 이후에 알아볼 것이다.
+n >= 10 인 경우는 만약 1234 라면 1의 자리를 볼 때, 4 이하는 124번이 등장하며, 5 이상은 123번이 등장한다. 이는 (n // 10 + 1) * point 로 표현할 수 있다.
+다시 n &lt; 10 인 경우를 보자면, 0부터 n까지의 각 자리에 대해서 point 만큼씩 더해주고, 0인 경우는 point 를 빼준다. 다른 숫자는 약 130회 등장하는 경우, 0은 120회 등장한다. 직접 계산해보자.
+0부터 n - 1 까지 09까지의 등장횟수를 n1081 합_arr에 저장했다면, 이제 0부터 m까지 09 등장횟수를 m1081 합_arr 에 같은 로직으로 저장한다.
+이후는 각자리의 합을 더하는 작업이다.
+n1081 합_arr, m1081 합_arr 을 순회하면서 각 등장횟수 (m1081 합_arr1081 합[i1081 합] - n1081 합_arr1081 합[i1081 합]) 에 i 를 곱해 ans 에 더해준다.
+이는 각 자리수를 더해주는 것과 같다.
+...</p></div><footer class=entry-footer><span title=2022-07-22T20:06:00+00:00>2022년 7월 22일</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1081 합 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1081-%ED%95%A9-with-python/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1005 ACM Craft with Python</h2></header><div class=entry-content><p>📌 BOJ 1005 ACM Craft 💡 조건 서기 2012년! 드디어 2년간 수많은 국민들을 기다리게 한 게임 ACM Craft (Association of Construction Manager Craft)가 발매되었다.
 이 게임은 지금까지 나온 게임들과는 다르게 ACM크래프트는 다이나믹한 게임 진행을 위해 건물을 짓는 순서가 정해져 있지 않다.
 즉, 첫 번째 게임과 두 번째 게임이 건물을 짓는 순서가 다를 수도 있다.
-매 게임시작 시 건물을 짓는 순서가 주어진다. 또한 모든 건물은 각각 건설을 시작하여 완성이 될 때까지 Delay가 존재한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 22:33:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1005 ACM Craft with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1005-acm-craft-with-python/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 17086 아기 상어 2 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 17086 아기 상어 2 💡 조건 N×M 크기의 공간에 아기 상어 여러 마리가 있다. 공간은 1×1 크기의 정사각형 칸으로 나누어져 있다. 한 칸에는 아기 상어가 최대 1마리 존재한다.
+매 게임시작 시 건물을 짓는 순서가 주어진다. 또한 모든 건물은 각각 건설을 시작하여 완성이 될 때까지 Delay가 존재한다.
+...</p></div><footer class=entry-footer><span title=2022-07-17T22:33:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1005 ACM Craft with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1005-acm-craft-with-python/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 17086 아기 상어 2 with Python</h2></header><div class=entry-content><p>📌 BOJ 17086 아기 상어 2 💡 조건 N×M 크기의 공간에 아기 상어 여러 마리가 있다. 공간은 1×1 크기의 정사각형 칸으로 나누어져 있다. 한 칸에는 아기 상어가 최대 1마리 존재한다.
 N과 M(2 ≤ N, M ≤ 50)
 어떤 칸의 안전 거리는 그 칸과 가장 거리가 가까운 아기 상어와의 거리이다.
 두 칸의 거리는 하나의 칸에서 다른 칸으로 가기 위해서 지나야 하는 칸의 수이고, 이동은 인접한 8방향(대각선 포함)이 가능하다.
-0은 빈 칸, 1은 아기 상어가 있는 칸이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 22:03:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 17086 아기 상어 2 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-17086-%EC%95%84%EA%B8%B0-%EC%83%81%EC%96%B4-2-with-python/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 17.그래프의 개념과 표현
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 그래프의 개념과 표현 💡 그래프 소개 그래프(Graph)란? 연결되어 있는 객체 간의 관계를 표현하는 자료구조 지하철 노선도, SNS 친구 관계, 컴퓨터 네트워크 💡 그래프 데이터 타입 그래프 G의 두가지 구성요소
+0은 빈 칸, 1은 아기 상어가 있는 칸이다.
+빈 칸과 상어의 수가 각각 한 개 이상인 입력만 주어진다.
+안전 거리가 가장 큰 칸을 구하는 문제.
+heapq, 우선순위 큐 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-07-17T22:03:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 17086 아기 상어 2 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-17086-%EC%95%84%EA%B8%B0-%EC%83%81%EC%96%B4-2-with-python/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[CS] 17.그래프의 개념과 표현</h2></header><div class=entry-content><p>📌 그래프의 개념과 표현 💡 그래프 소개 그래프(Graph)란? 연결되어 있는 객체 간의 관계를 표현하는 자료구조 지하철 노선도, SNS 친구 관계, 컴퓨터 네트워크 💡 그래프 데이터 타입 그래프 G의 두가지 구성요소
 V(G) : G에 포함된 Vertex(정점)들의 집합 E(G) : G에 포함된 Edge(간선)들의 집합 무방향성 그래프(Undirected Graph)
 Vertex 의 쌍을 나타내는 Edge가 방향성이 없다. (u, v), (v, u) 는 동일한 Edge 를 표현하는 것이다.
 EX) 지하철 노선도 방향성 그래프(Directed Graph)
-각 Edge에 방향성이 존재하는 그래프 (u, v) : v -&gt; v 인 Edge를 표현하는 것이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 18:51:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 17.그래프의 개념과 표현" href="https://jxun-h.github.io/posts/data-structure/cs-17.%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%91%9C%ED%98%84/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 16.이진 검색 트리
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 이진 검색 트리 💡 이진 검색 트리(Binary Search Trees) 히프의 문제점
+각 Edge에 방향성이 존재하는 그래프 (u, v) : v -> v 인 Edge를 표현하는 것이다.
+u : Tail
+v : Head 💡 그래프에서 사용되는 용어들 - 1 완전 그래프(Complete Graph)
+Edge의 수가 최대인 그래프 Vertex 의 개수가 N개 일 때, 최대 엣지 수는 N(N - 1)/2 개이다.
+각 정점마다 나머지 모든 노드들에 대해 방향성 엣지를 가질 수 있다. 부분 그래프(Sub Graph)
+V(G’) &lt;= V(G) and E(G’) &lt;= E(G) 일 경우,
+G’ 은 G의 부분그래프이다. Vertex u 에서 v 까지의 경로(Path)
+path : Edge를 몇 개나 거쳐갔는가? 그래프의 Edge를 통해 두 정점을 연결하는 경로이다.
+1에서 3으로 가는 경로는 다음과 같다.
+(1,3), (1,0,3), (1,0,2,3) … ...</p></div><footer class=entry-footer><span title=2022-07-17T18:51:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 17.그래프의 개념과 표현" href=https://jxun-h.github.io/posts/data-structure/cs-17.%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%91%9C%ED%98%84/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[CS] 16.이진 검색 트리</h2></header><div class=entry-content><p>📌 이진 검색 트리 💡 이진 검색 트리(Binary Search Trees) 히프의 문제점
 임의의 데이터를 갖는 노드를 삭제할 경우의 시간 복잡도 : O(N) 트리에서 특정 데이터를 갖는 노드를 검색하는 시간 복잡도 : O(N) 이진 검색 트리란?
 트리 내에서 특정 데이터(Key 값) 을 갖는 노드를 효율적으로 검색 O(Log N), 하지만 정렬된 상태를 유지해야한다. 이진 검색 트리의 정의
-모든 노드는 유일한 키 값을 가지고 있다. 왼쪽 서브 트리에 저장된 키 값 &lt; 루트 노드의 키 값 오른쪽 서브 트리에 저장된 키 값 &gt; 루트 노드의 키 값 양쪽 서브 트리도 이진 검색 트리이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 16:46:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 16.이진 검색 트리" href="https://jxun-h.github.io/posts/data-structure/cs-16.%EC%9D%B4%EC%A7%84-%EA%B2%80%EC%83%89-%ED%8A%B8%EB%A6%AC/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 15.히프의 개념과 응용
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 히프의 개념과 응용 💡 히프(Heap)의 정의 최대 트리와 최대 히프
+모든 노드는 유일한 키 값을 가지고 있다. 왼쪽 서브 트리에 저장된 키 값 &lt; 루트 노드의 키 값 오른쪽 서브 트리에 저장된 키 값 > 루트 노드의 키 값 양쪽 서브 트리도 이진 검색 트리이다. 💡 검색 연산 기본 개념 if(key == root -> data) return if(key &lt; root -> data) search(root -> left_child) if(key > root -> data) search(root -> right_child) 순환 알고리즘 혹은 반복문을 이용하여 구현한다. 시간 복잡도는 O(트리의 Depth) 💡 이진 검색 트리에 노드 추가 기본 개념
+추가할 키 값이 이미 트리에 존재하는지 확인한다.
+- 트리의 유일성을 보장한다. 검색 알고리즘 수행 후, 알고리즘이 종료되는 곳에 새로운 노드를 추가한다. modified_search(root, key)
+key 가 존재할 경우, return NULL 검색 알고리즘에서 방문한 마지막 노드에 대한 Pointer return 검색 성능은 O(Log N) 이 보장되는 것이 장점이다. ...</p></div><footer class=entry-footer><span title=2022-07-17T16:46:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 16.이진 검색 트리" href=https://jxun-h.github.io/posts/data-structure/cs-16.%EC%9D%B4%EC%A7%84-%EA%B2%80%EC%83%89-%ED%8A%B8%EB%A6%AC/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[CS] 15.히프의 개념과 응용</h2></header><div class=entry-content><p>📌 히프의 개념과 응용 💡 히프(Heap)의 정의 최대 트리와 최대 히프
 최대 트리(Max Tree) 트리의 모든 노드에 대해서 노드의 데이터 값이 자식 노드의 데이터 값보다 크거나 같은 트리 최대 히프(Max Heap) 최대트리 이면서, 완전 이진트리. 최소 트리와 최소 히프
-최소 트리(Min Tree) 트리의 모든 노드에 대해서 노드의 데이터 값이 자식 노드의 데이터 값다 작거나 같은 트리 최소 히프(Min Heap) 최소트리 이면서, 완전 이진트리. 최대 히프의 root 노드는 항상 모든 노드들보다 큰 값을 가지고 있다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 03:18:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 15.히프의 개념과 응용" href="https://jxun-h.github.io/posts/data-structure/cs-15.%ED%9E%88%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%9D%91%EC%9A%A9/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 14.스레드 이진트리
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 스레드 이진트리 💡 스레드 이진트리(Threaded Binary Tree) 스레드 이진트리의 기본 개념 n개의 노드를 갖는 이진 트리에는 2n 개의 링크가 존재한다. 2n 개의 링크 중에 n&#43;1 개의 링크 값은 null이다. null 링크를 다른 노드에 대한 pointer 로 대체한다. (= Threads) 니는 루트를 제외한 모든 노드는 부모 노드가 있기 때문에 트리의 링크 수는 n-1 개이다. 스레드의 이용 ptr -&gt; left_child = NULL 일 경우, ptr -&gt; left_child 를 ptr의 중위행선자를 가리키도록 변경한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 02:41:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 14.스레드 이진트리" href="https://jxun-h.github.io/posts/data-structure/cs-14.%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 14495 피보나치 비스무리한 수열 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 14495 피보나치 비스무리한 수열 💡 조건 피보나치 비스무리한 수열은 f(n) = f(n-1) &#43; f(n-3)인 수열이다.
+최소 트리(Min Tree) 트리의 모든 노드에 대해서 노드의 데이터 값이 자식 노드의 데이터 값다 작거나 같은 트리 최소 히프(Min Heap) 최소트리 이면서, 완전 이진트리. 최대 히프의 root 노드는 항상 모든 노드들보다 큰 값을 가지고 있다. 최소 히프의 root 노드는 항상 모든 노드들보다 작은 값을 가지고 있다. 이는 가장 큰 값과 가장 작은 값을 찾기 쉬운 자료구조이다. 💡 우선 순위 큐(Priority Queue) 우선 순위 큐의 특징 일반적인 큐의 특징인 선입 선출 방식이 아닌, 우선 순위의 순서대로 처리되는 큐이다. 비행기 탑승 대기, OS의 작업스케쥴링 등 우선 순위 큐의 구현 방법 비교 💡 최대 히프에 노드를 추가 시간복잡도 : O(Log N)
+최대 히프를 배열로 구현하는 이유
+배열의 끝에 노드를 추가한다. 추가된 위치의 부모노드부터 루트노드까지 기존 노드들의 데이터와 비교하면서 최대 히프를 재구성한다. [i]에 저장된 노드의 부모노드의 위치 : i // 2 Depth 가 중요하게 된다. Depth 가 K 인 트리에서 노드 수는 2 ** K - 1개 이다. ...</p></div><footer class=entry-footer><span title=2022-07-17T03:18:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 15.히프의 개념과 응용" href=https://jxun-h.github.io/posts/data-structure/cs-15.%ED%9E%88%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%9D%91%EC%9A%A9/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[CS] 14.스레드 이진트리</h2></header><div class=entry-content><p>📌 스레드 이진트리 💡 스레드 이진트리(Threaded Binary Tree) 스레드 이진트리의 기본 개념 n개의 노드를 갖는 이진 트리에는 2n 개의 링크가 존재한다. 2n 개의 링크 중에 n+1 개의 링크 값은 null이다. null 링크를 다른 노드에 대한 pointer 로 대체한다. (= Threads) 니는 루트를 제외한 모든 노드는 부모 노드가 있기 때문에 트리의 링크 수는 n-1 개이다. 스레드의 이용 ptr -> left_child = NULL 일 경우, ptr -> left_child 를 ptr의 중위행선자를 가리키도록 변경한다. 중위행선자(inorder predecessor) : 중위 순회에서 현재 노드 바로 앞에 나오는 노드 ptr -> right_child = NULL 일 경우, ptr -> right_child 를 ptr의 중위후속자를 가리키도록 변경한다. 중위후속자(inorder successor) : 중위 순회에서 현재 노드 바로 뒤에 나오는 노드 노드의 구조 struct thread_tree{ short int left_thread; # True or False struct thread_tree *left_child; # left_child = true : 스레드 # left_child = false : 왼쪽 자식 노드 char data; struct thread_tree *right_child; # right_thread 에 따라 결정된다. short int right_thread; # true or false } 💡 헤드노드(Head Node) 헤드노드의 역할 가장 왼쪽 노드의 Inorder predecessor 가장 오른쪽 노드의 Inorder successor 💡 스레드를 이용한 중위순회 ptr이 현재 노드를 가리킨다고 가정한다. # 중위순회에서 ptr 다음 노드 = ptr -> right_child if ptr -> right_thread == TRUE otherwise # ptr 의 right_child 로 이동한 후, left_child 를 따라 내려간다. # >> left_thread == TRUE 인 노드를 만날 때까지 내려간다. 중위 후속자 발견 알고리즘(insucc) struct thread_tree *insucc(struct thread_tree *ptr){ # 스레드 이진 트리에서 ptr이 가리키는 노드의 inorder success를 반환 struct thread_tree *temp = ptr -> right_child; # right_child 가 자식 노드 if (!ptr -> right_child){ # 왼쪽 끝에 도달할 때까지 반복한다. while(!temp -> left_child){ temp = temp -> left_child; } } return temp; } 💡 중위 순회 알고리즘(tinorder) void tinorder(struct thread_tree *tree){ // 스레드 이진트리를 중위순회, 헤드 노드부터 시작한다. struct thread_tree *temp = tree; for(;;){ temp = insucc(temp); if(temp==tree){ break; } printf("%3c", temp -> data); } } 💡 스레드 이진트리에서 노드를 추가 문제 정의 새로운 노드를 parent 노드의 right_child 로 추가한다. parent -> right_thread 의 값이 true 인 경우 parent -> right_thread 의 값이 false 인 경우</p></div><footer class=entry-footer><span title=2022-07-17T02:41:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 14.스레드 이진트리" href=https://jxun-h.github.io/posts/data-structure/cs-14.%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 14495 피보나치 비스무리한 수열 with Python</h2></header><div class=entry-content><p>📌 BOJ 14495 피보나치 비스무리한 수열 💡 조건 피보나치 비스무리한 수열은 f(n) = f(n-1) + f(n-3)인 수열이다.
 f(1) = f(2) = f(3) = 1이며 피보나치 비스무리한 수열을 나열하면 다음과 같다.
 자연수 n을 입력받아 n번째 피보나치 비스무리한 수열을 구하는 문제.
 자연수 n의 범위는 (1 ≤ n ≤ 116) 이다.
 DP 유형의 문제
-🔖 예제 및 실행결과 예제 10 실행결과 19 ⌨️ 문제 풀이 문제에 점화식이 주어졌다. 🖥 소스 코드 from sys import stdin dp = [0 for _ in range(120)] dp[0:3] = [1, 1, 1, 2] for x in range(4, 117): dp[x] = (dp[x - 3] &#43; dp[x - 1]) print(dp[int(stdin....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 01:39:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 14495 피보나치 비스무리한 수열 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-14495-%ED%94%BC%EB%B3%B4%EB%82%98%EC%B9%98-%EB%B9%84%EC%8A%A4%EB%AC%B4%EB%A6%AC%ED%95%9C-%EC%88%98%EC%97%B4-with-python/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 10159 저울 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 10159 저울 💡 조건 무게가 서로 다른 N 개의 물건이 있다. 각 물건은 1부터 N 까지 번호가 매겨져 있다.
+🔖 예제 및 실행결과 예제 10 실행결과 19 ⌨️ 문제 풀이 문제에 점화식이 주어졌다. 🖥 소스 코드 from sys import stdin dp = [0 for _ in range(120)] dp[0:3] = [1, 1, 1, 2] for x in range(4, 117): dp[x] = (dp[x - 3] + dp[x - 1]) print(dp[int(stdin.readline()) - 1])</p></div><footer class=entry-footer><span title=2022-07-17T01:39:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 14495 피보나치 비스무리한 수열 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-14495-%ED%94%BC%EB%B3%B4%EB%82%98%EC%B9%98-%EB%B9%84%EC%8A%A4%EB%AC%B4%EB%A6%AC%ED%95%9C-%EC%88%98%EC%97%B4-with-python/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 10159 저울 with Python</h2></header><div class=entry-content><p>📌 BOJ 10159 저울 💡 조건 무게가 서로 다른 N 개의 물건이 있다. 각 물건은 1부터 N 까지 번호가 매겨져 있다.
 우리는 일부 물건 쌍에 대해서 양팔 저울로 어떤 것이 무거운 것인지를 측정한 결과표를 가지고 있다.
 이 결과표로부터 직접 측정하지 않은 물건 쌍의 비교 결과를 알아낼 수도 있고 알아내지 못할 수도 있다.
-예를 들어, 총 6개의 물건이 있고, 다음 5개의 비교 결과가 주어졌다고 가정하자. ([1]은 1번 물건의 무게를 의미한다.)...</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 01:25:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 10159 저울 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-10159-%EC%A0%80%EC%9A%B8-with-python/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 13.이진트리의 추가 연산
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 이진트리의 추가 연산 💡 이진트리의 추가 연산 추가 연산의 종류
+예를 들어, 총 6개의 물건이 있고, 다음 5개의 비교 결과가 주어졌다고 가정하자. ([1]은 1번 물건의 무게를 의미한다.)
+[1]>[2], [2]>[3], [3]>[4], [5]>[4], [6]>[5]
+우리는 [2]>[3], [3]>[4]로부터 [2]>[4]라는 것을 알 수 있다.
+하지만, 물건 2와 물건 6을 비교하는 경우, 앞서의 결과만으로는 어느 것이 무거운지 알 수 없다.
+이와 같이, 물건 2는 물건 1, 3, 4와의 비교 결과는 알 수 있지만, 물건 5, 6과의 비교 결과는 알 수 없다.
+물건 4는 모든 다른 물건과의 비교 결과를 알 수 있다.
+비교 결과가 모순되는 입력은 없다고 가정한다. 위 예제의 기존 측정 결과에 [3]>[1]이 추가되었다고 가정하자.
+이 경우 [1]>[2], [2]>[3]이므로 우리는 [1]>[3]이라는 것을 예측할 수 있는데,
+이는 기존에 측정된 결과 [3]>[1]과 서로 모순이므로 이러한 입력은 가능하지 않다.
+첫 줄에는 물건의 개수 N 이 주어지고, 둘째 줄에는 미리 측정된 물건 쌍의 개수 M이 주어진다.
+단, 5 ≤ N ≤ 100 이고, 0 ≤ M ≤ 2,000이다. 다음 M개의 줄에 미리 측정된 비교 결과가 한 줄에 하나씩 주어진다.
+각 줄에는 측정된 물건 번호를 나타내는 두 개의 정수가 공백을 사이에 두고 주어지며, 앞의 물건이 뒤의 물건보다 더 무겁다.
+물건의 개수 N 과 일부 물건 쌍의 비교 결과가 주어졌을 때,
+각 물건에 대해서 그 물건과의 비교 결과를 알 수 없는 물건의 개수를 출력하는 문제
+플로이드 와샬 알고리즘 유형의 문제
+...</p></div><footer class=entry-footer><span title=2022-07-17T01:25:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 10159 저울 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-10159-%EC%A0%80%EC%9A%B8-with-python/></a></article><article class=post-entry><header class=entry-header><h2 class=entry-hint-parent>[CS] 13.이진트리의 추가 연산</h2></header><div class=entry-content><p>📌 이진트리의 추가 연산 💡 이진트리의 추가 연산 추가 연산의 종류
 이진트리의 복사 이진트리가 동일한지 검사 이진트리의 노드 수 계산 이진트리의 단말 노드 수 계산 이진트리의 모든 노드들을 모두 한번씩 다 방문해야 한다.
 트리의 모든 노드들을 방문할 필요성
-이진트리의 순회 알고리즘 등을 응용한다. 💡 이진트리의 복사 문제 설명 입력 이진트리의 노드 구조와 동일한 새로운 이진트리를 생성하고 루트 노드의 주소 반환 후위순회 알고리즘을 사용한다. 💡 이진트리의 복사 알고리즘 struct node *copy(struct node *original){ # original 트리를 복사한 새로운 이진트리를 반환한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-15 00:57:00 +0000 UTC'>July 15, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 13.이진트리의 추가 연산" href="https://jxun-h.github.io/posts/data-structure/cs-13.%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%B6%94%EA%B0%80-%EC%97%B0%EC%82%B0/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="prev" href="https://jxun-h.github.io/posts/page/4/">
-      «&nbsp;Prev&nbsp;4/25
-    </a>
-    <a class="next" href="https://jxun-h.github.io/posts/page/6/">Next&nbsp;6/25&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+이진트리의 순회 알고리즘 등을 응용한다. 💡 이진트리의 복사 문제 설명 입력 이진트리의 노드 구조와 동일한 새로운 이진트리를 생성하고 루트 노드의 주소 반환 후위순회 알고리즘을 사용한다. 💡 이진트리의 복사 알고리즘 struct node *copy(struct node *original){ # original 트리를 복사한 새로운 이진트리를 반환한다. struct node *temp; if(original != NULL){ temp = (struct node *) malloc(sizeof(struct node)); temp -> left_child = copy(original -> left_child); temp -> right_child = copy(original -> right_child); temp -> data = original -> data; return temp; } return NULL; } 💡 이진 트리의 동일성 검사 문제 설명 두 개의 이진 트리가 동일한 데이터와 동일한 구조를 갖는지 검사한다. 여기서 구조란 부모-자식, 형제 노드 등을 말한다. 전위 순회 알고리즘을 응용한다. 💡 이진 트리의 동일성 검사 알고리즘 int queal(struct node *first, struct node *second){ # first 와 second 트리가 다를 경우 False, 트리가 동일할 경우 True 를 반환한다. return ( (!first && !second) # 1 || (first && second && (first -> data == second -> first) # 2 && equal(first -> left_child, second -> left_child) && qeual(first -> right_child, second -> right_child))); # 3 } #1 : first 와 second가 둘 다 NULL 일 경우 True #2 : first 와 second가 둘 다 NULL 이 아니고, 각 노드의 데이터가 같다면? #3 : 노드의 왼쪽 자식, 오른쪽 자식이 같다면 재귀 호출 💡 이진트리의 노드 수 계산 접근 방법 루트 노드가 NULL dlaus 0 반환
+NULL 이 아니면 1 + 왼쪽 서브트리의 노드 수 + 오른쪽 서브트리의 노드 수 를 반환
+서브트리의 노드 수 는 순환 알고리즘으로 구할 수 있다. int get_node_cnt(struct node *ptr){ int cnt = 0; if(ptr != NULL){ cnt = 1 + get_node_cnt(ptr -> left_child) + get_node_cnt(ptr -> right_child); } return cnt } ...</p></div><footer class=entry-footer><span title=2022-07-15T00:57:00+00:00>2022년 7월 15일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 13.이진트리의 추가 연산" href=https://jxun-h.github.io/posts/data-structure/cs-13.%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%B6%94%EA%B0%80-%EC%97%B0%EC%82%B0/></a></article><footer class=page-footer><nav class=pagination><a class=prev href=https://jxun-h.github.io/posts/page/4/>«&nbsp;Prev&nbsp;4/25
+</a><a class=next href=https://jxun-h.github.io/posts/page/6/>Next&nbsp;6/25&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

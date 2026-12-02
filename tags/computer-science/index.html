@@ -1,372 +1,65 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>Computer Science | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/tags/computer-science/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/tags/computer-science/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="Computer Science" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/tags/computer-science/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="Computer Science"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/tags/">Tags</a></div>
-  <h1>
-    Computer Science
-    <a href="/tags/computer-science/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 19.최소 비용 신장트리
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌최소 비용 신장트리 💡최소 비용 신장트리 정의
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>Computer Science | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/tags/computer-science/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/tags/computer-science/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/tags/computer-science/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/tags/computer-science/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="Computer Science"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="Computer Science"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/tags/>Tags</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>Computer Science
+<a href=/tags/computer-science/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 19.최소 비용 신장트리</h2></header><div class=entry-content><p>📌최소 비용 신장트리 💡최소 비용 신장트리 정의
 가중치가 부여된 무방향 그래프에서 신장 트리의 비용
 가중치 : 두 vertex 사이의 거리 혹은 연결하는 비용
 = 신장트리를 구성하는 에지들의 비용의 합 최소 비용 신장트리 : 가장 비용이 적은 신장 트리 응용 분야
 도로 건설 : 도시를 모두 연결하면서 도로의 길이가 최소가 되도록 하는 문제
 ex) 통신, 배관 최소 비용 신장트리 알고리즘
-최소 비용 신장트리 알고리즘 그래프 내에 존재하는 Edge들만 사용한다. 정점의 개수가 n일 때, n - 1개의 Edge들만 사용한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-08-09 18:41:00 +0000 UTC'>August 9, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 19.최소 비용 신장트리" href="https://jxun-h.github.io/posts/data-structure/cs-19.%EC%B5%9C%EC%86%8C-%EB%B9%84%EC%9A%A9-%EC%8B%A0%EC%9E%A5%ED%8A%B8%EB%A6%AC/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 18.기초적인 그래프 연산들
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 기초적인 그래프 연산들 💡깊이 우선 탐색(Depth First Search) DFS 알고리즘 출발 정점, v의 인접리스트부터 방문한다. v에 인접하면서 아직 방문하지 않은 정점 w를 선택한다. w를 시작점으로 하여 다시 DFS를 시작한다. 순환 알고리즘을 이용하여 구현한다.(재귀) 💡너비 우선 탐색(Breath First Search) BFS 알고리즘 출발 정점, v의 인접 리스트부터 방문한다. v에 인접한 모든 vertex부터 방문한다. 그 다음, v에 인접한 첫번째 vertex에 인접한 vertex 중에서
-아직 방문하지 않은 vertex 들을 차례대로 다시 방문한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-08-09 18:18:00 +0000 UTC'>August 9, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 18.기초적인 그래프 연산들" href="https://jxun-h.github.io/posts/data-structure/cs-18.%EA%B8%B0%EC%B4%88%EC%A0%81%EC%9D%B8-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%97%B0%EC%82%B0%EB%93%A4/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 17.그래프의 개념과 표현
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 그래프의 개념과 표현 💡 그래프 소개 그래프(Graph)란? 연결되어 있는 객체 간의 관계를 표현하는 자료구조 지하철 노선도, SNS 친구 관계, 컴퓨터 네트워크 💡 그래프 데이터 타입 그래프 G의 두가지 구성요소
+최소 비용 신장트리 알고리즘 그래프 내에 존재하는 Edge들만 사용한다. 정점의 개수가 n일 때, n - 1개의 Edge들만 사용한다. 사이클을 형성하는 edge는 사용불가하다. 최소 비용 신장트리를 구하기 위한 알고리즘들 크루스칼 프림 솔린 💡크루스칼 알고리즘(Kruskal Algorithm) E log E 의 시간 복잡도를 가진다.
+Heap 을 이용하여 구현하는 것이 필요하다. 알고리즘의 개요 Edge들을 비용의 오름차순으로 정렬한다. 가장 비용이 적은 Edge부터 하나씩 선택한다. 선택된 Edge는 기존에 선택된 Edge들과 사이클을 형성하지 않을 경우에만 신장트리 T에 포함된다. 그래프 G가 연결되어 있으며, N(> 0)개의 정점이 존재하는 경우, 정확히 N-1개의 Edge가 선택된다. 💡프림 알고리즘(Prim Algorithm) 이미 선택된 것에서 나머지로 가는 것만 체크한다.
+Prim 알고리즘에서는 사이클 검사가 따로 필요하지 않는다. 알고리즘의 개요 하나의 정점만 갖는 트리 T에서 시작한다. T에 포함된 정점과 포함되지 않는 정점을 연결하는 Edge들 중에서 비용이 최소인 Edge를 T에 추가한다. 추가된 Edge의 vertex를 T에 포함한다.
+O(n * n) 희소 그래프 = 크루스칼 = 정점이 몇 개 없다면 사용
+완전 그래프 = 프림 = 정점이 많다면 사용
+...</p></div><footer class=entry-footer><span title=2022-08-09T18:41:00+00:00>2022년 8월 9일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 19.최소 비용 신장트리" href=https://jxun-h.github.io/posts/data-structure/cs-19.%EC%B5%9C%EC%86%8C-%EB%B9%84%EC%9A%A9-%EC%8B%A0%EC%9E%A5%ED%8A%B8%EB%A6%AC/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 18.기초적인 그래프 연산들</h2></header><div class=entry-content><p>📌 기초적인 그래프 연산들 💡깊이 우선 탐색(Depth First Search) DFS 알고리즘 출발 정점, v의 인접리스트부터 방문한다. v에 인접하면서 아직 방문하지 않은 정점 w를 선택한다. w를 시작점으로 하여 다시 DFS를 시작한다. 순환 알고리즘을 이용하여 구현한다.(재귀) 💡너비 우선 탐색(Breath First Search) BFS 알고리즘 출발 정점, v의 인접 리스트부터 방문한다. v에 인접한 모든 vertex부터 방문한다. 그 다음, v에 인접한 첫번째 vertex에 인접한 vertex 중에서
+아직 방문하지 않은 vertex 들을 차례대로 다시 방문한다.
+-> Queue 자료구조를 사용하여 구현 💡연결요소(Connected Component) 무방향성 그래프가 연결되어 있는지 검사한다. DFS, BFS를 호출하여 방문하지 않은 정점이 있는지 검사한다. 💡신장트리(Spanning Tree) 신장트리 : 그래프 G에 포함된 예시들로 구성되며, G의 모든 정점을 포함한 트리이다.
+싸이클 제외, 정점 N개 -> 엣지 (N - 1)개 DFS or BFS로 신장트리를 구성한다.
+DFST(깊이 우선 신장 트리) BFST(너비 우선 신장 트리) ...</p></div><footer class=entry-footer><span title=2022-08-09T18:18:00+00:00>2022년 8월 9일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 18.기초적인 그래프 연산들" href=https://jxun-h.github.io/posts/data-structure/cs-18.%EA%B8%B0%EC%B4%88%EC%A0%81%EC%9D%B8-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%97%B0%EC%82%B0%EB%93%A4/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 17.그래프의 개념과 표현</h2></header><div class=entry-content><p>📌 그래프의 개념과 표현 💡 그래프 소개 그래프(Graph)란? 연결되어 있는 객체 간의 관계를 표현하는 자료구조 지하철 노선도, SNS 친구 관계, 컴퓨터 네트워크 💡 그래프 데이터 타입 그래프 G의 두가지 구성요소
 V(G) : G에 포함된 Vertex(정점)들의 집합 E(G) : G에 포함된 Edge(간선)들의 집합 무방향성 그래프(Undirected Graph)
 Vertex 의 쌍을 나타내는 Edge가 방향성이 없다. (u, v), (v, u) 는 동일한 Edge 를 표현하는 것이다.
 EX) 지하철 노선도 방향성 그래프(Directed Graph)
-각 Edge에 방향성이 존재하는 그래프 (u, v) : v -&gt; v 인 Edge를 표현하는 것이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 18:51:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 17.그래프의 개념과 표현" href="https://jxun-h.github.io/posts/data-structure/cs-17.%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%91%9C%ED%98%84/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 16.이진 검색 트리
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 이진 검색 트리 💡 이진 검색 트리(Binary Search Trees) 히프의 문제점
+각 Edge에 방향성이 존재하는 그래프 (u, v) : v -> v 인 Edge를 표현하는 것이다.
+u : Tail
+v : Head 💡 그래프에서 사용되는 용어들 - 1 완전 그래프(Complete Graph)
+Edge의 수가 최대인 그래프 Vertex 의 개수가 N개 일 때, 최대 엣지 수는 N(N - 1)/2 개이다.
+각 정점마다 나머지 모든 노드들에 대해 방향성 엣지를 가질 수 있다. 부분 그래프(Sub Graph)
+V(G’) &lt;= V(G) and E(G’) &lt;= E(G) 일 경우,
+G’ 은 G의 부분그래프이다. Vertex u 에서 v 까지의 경로(Path)
+path : Edge를 몇 개나 거쳐갔는가? 그래프의 Edge를 통해 두 정점을 연결하는 경로이다.
+1에서 3으로 가는 경로는 다음과 같다.
+(1,3), (1,0,3), (1,0,2,3) … ...</p></div><footer class=entry-footer><span title=2022-07-17T18:51:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 17.그래프의 개념과 표현" href=https://jxun-h.github.io/posts/data-structure/cs-17.%EA%B7%B8%EB%9E%98%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%91%9C%ED%98%84/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 16.이진 검색 트리</h2></header><div class=entry-content><p>📌 이진 검색 트리 💡 이진 검색 트리(Binary Search Trees) 히프의 문제점
 임의의 데이터를 갖는 노드를 삭제할 경우의 시간 복잡도 : O(N) 트리에서 특정 데이터를 갖는 노드를 검색하는 시간 복잡도 : O(N) 이진 검색 트리란?
 트리 내에서 특정 데이터(Key 값) 을 갖는 노드를 효율적으로 검색 O(Log N), 하지만 정렬된 상태를 유지해야한다. 이진 검색 트리의 정의
-모든 노드는 유일한 키 값을 가지고 있다. 왼쪽 서브 트리에 저장된 키 값 &lt; 루트 노드의 키 값 오른쪽 서브 트리에 저장된 키 값 &gt; 루트 노드의 키 값 양쪽 서브 트리도 이진 검색 트리이다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 16:46:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 16.이진 검색 트리" href="https://jxun-h.github.io/posts/data-structure/cs-16.%EC%9D%B4%EC%A7%84-%EA%B2%80%EC%83%89-%ED%8A%B8%EB%A6%AC/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 15.히프의 개념과 응용
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 히프의 개념과 응용 💡 히프(Heap)의 정의 최대 트리와 최대 히프
+모든 노드는 유일한 키 값을 가지고 있다. 왼쪽 서브 트리에 저장된 키 값 &lt; 루트 노드의 키 값 오른쪽 서브 트리에 저장된 키 값 > 루트 노드의 키 값 양쪽 서브 트리도 이진 검색 트리이다. 💡 검색 연산 기본 개념 if(key == root -> data) return if(key &lt; root -> data) search(root -> left_child) if(key > root -> data) search(root -> right_child) 순환 알고리즘 혹은 반복문을 이용하여 구현한다. 시간 복잡도는 O(트리의 Depth) 💡 이진 검색 트리에 노드 추가 기본 개념
+추가할 키 값이 이미 트리에 존재하는지 확인한다.
+- 트리의 유일성을 보장한다. 검색 알고리즘 수행 후, 알고리즘이 종료되는 곳에 새로운 노드를 추가한다. modified_search(root, key)
+key 가 존재할 경우, return NULL 검색 알고리즘에서 방문한 마지막 노드에 대한 Pointer return 검색 성능은 O(Log N) 이 보장되는 것이 장점이다. ...</p></div><footer class=entry-footer><span title=2022-07-17T16:46:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 16.이진 검색 트리" href=https://jxun-h.github.io/posts/data-structure/cs-16.%EC%9D%B4%EC%A7%84-%EA%B2%80%EC%83%89-%ED%8A%B8%EB%A6%AC/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 15.히프의 개념과 응용</h2></header><div class=entry-content><p>📌 히프의 개념과 응용 💡 히프(Heap)의 정의 최대 트리와 최대 히프
 최대 트리(Max Tree) 트리의 모든 노드에 대해서 노드의 데이터 값이 자식 노드의 데이터 값보다 크거나 같은 트리 최대 히프(Max Heap) 최대트리 이면서, 완전 이진트리. 최소 트리와 최소 히프
-최소 트리(Min Tree) 트리의 모든 노드에 대해서 노드의 데이터 값이 자식 노드의 데이터 값다 작거나 같은 트리 최소 히프(Min Heap) 최소트리 이면서, 완전 이진트리. 최대 히프의 root 노드는 항상 모든 노드들보다 큰 값을 가지고 있다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 03:18:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 15.히프의 개념과 응용" href="https://jxun-h.github.io/posts/data-structure/cs-15.%ED%9E%88%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%9D%91%EC%9A%A9/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 14.스레드 이진트리
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 스레드 이진트리 💡 스레드 이진트리(Threaded Binary Tree) 스레드 이진트리의 기본 개념 n개의 노드를 갖는 이진 트리에는 2n 개의 링크가 존재한다. 2n 개의 링크 중에 n&#43;1 개의 링크 값은 null이다. null 링크를 다른 노드에 대한 pointer 로 대체한다. (= Threads) 니는 루트를 제외한 모든 노드는 부모 노드가 있기 때문에 트리의 링크 수는 n-1 개이다. 스레드의 이용 ptr -&gt; left_child = NULL 일 경우, ptr -&gt; left_child 를 ptr의 중위행선자를 가리키도록 변경한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-17 02:41:00 +0000 UTC'>July 17, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 14.스레드 이진트리" href="https://jxun-h.github.io/posts/data-structure/cs-14.%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 13.이진트리의 추가 연산
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 이진트리의 추가 연산 💡 이진트리의 추가 연산 추가 연산의 종류
+최소 트리(Min Tree) 트리의 모든 노드에 대해서 노드의 데이터 값이 자식 노드의 데이터 값다 작거나 같은 트리 최소 히프(Min Heap) 최소트리 이면서, 완전 이진트리. 최대 히프의 root 노드는 항상 모든 노드들보다 큰 값을 가지고 있다. 최소 히프의 root 노드는 항상 모든 노드들보다 작은 값을 가지고 있다. 이는 가장 큰 값과 가장 작은 값을 찾기 쉬운 자료구조이다. 💡 우선 순위 큐(Priority Queue) 우선 순위 큐의 특징 일반적인 큐의 특징인 선입 선출 방식이 아닌, 우선 순위의 순서대로 처리되는 큐이다. 비행기 탑승 대기, OS의 작업스케쥴링 등 우선 순위 큐의 구현 방법 비교 💡 최대 히프에 노드를 추가 시간복잡도 : O(Log N)
+최대 히프를 배열로 구현하는 이유
+배열의 끝에 노드를 추가한다. 추가된 위치의 부모노드부터 루트노드까지 기존 노드들의 데이터와 비교하면서 최대 히프를 재구성한다. [i]에 저장된 노드의 부모노드의 위치 : i // 2 Depth 가 중요하게 된다. Depth 가 K 인 트리에서 노드 수는 2 ** K - 1개 이다. ...</p></div><footer class=entry-footer><span title=2022-07-17T03:18:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 15.히프의 개념과 응용" href=https://jxun-h.github.io/posts/data-structure/cs-15.%ED%9E%88%ED%94%84%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%9D%91%EC%9A%A9/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 14.스레드 이진트리</h2></header><div class=entry-content><p>📌 스레드 이진트리 💡 스레드 이진트리(Threaded Binary Tree) 스레드 이진트리의 기본 개념 n개의 노드를 갖는 이진 트리에는 2n 개의 링크가 존재한다. 2n 개의 링크 중에 n+1 개의 링크 값은 null이다. null 링크를 다른 노드에 대한 pointer 로 대체한다. (= Threads) 니는 루트를 제외한 모든 노드는 부모 노드가 있기 때문에 트리의 링크 수는 n-1 개이다. 스레드의 이용 ptr -> left_child = NULL 일 경우, ptr -> left_child 를 ptr의 중위행선자를 가리키도록 변경한다. 중위행선자(inorder predecessor) : 중위 순회에서 현재 노드 바로 앞에 나오는 노드 ptr -> right_child = NULL 일 경우, ptr -> right_child 를 ptr의 중위후속자를 가리키도록 변경한다. 중위후속자(inorder successor) : 중위 순회에서 현재 노드 바로 뒤에 나오는 노드 노드의 구조 struct thread_tree{ short int left_thread; # True or False struct thread_tree *left_child; # left_child = true : 스레드 # left_child = false : 왼쪽 자식 노드 char data; struct thread_tree *right_child; # right_thread 에 따라 결정된다. short int right_thread; # true or false } 💡 헤드노드(Head Node) 헤드노드의 역할 가장 왼쪽 노드의 Inorder predecessor 가장 오른쪽 노드의 Inorder successor 💡 스레드를 이용한 중위순회 ptr이 현재 노드를 가리킨다고 가정한다. # 중위순회에서 ptr 다음 노드 = ptr -> right_child if ptr -> right_thread == TRUE otherwise # ptr 의 right_child 로 이동한 후, left_child 를 따라 내려간다. # >> left_thread == TRUE 인 노드를 만날 때까지 내려간다. 중위 후속자 발견 알고리즘(insucc) struct thread_tree *insucc(struct thread_tree *ptr){ # 스레드 이진 트리에서 ptr이 가리키는 노드의 inorder success를 반환 struct thread_tree *temp = ptr -> right_child; # right_child 가 자식 노드 if (!ptr -> right_child){ # 왼쪽 끝에 도달할 때까지 반복한다. while(!temp -> left_child){ temp = temp -> left_child; } } return temp; } 💡 중위 순회 알고리즘(tinorder) void tinorder(struct thread_tree *tree){ // 스레드 이진트리를 중위순회, 헤드 노드부터 시작한다. struct thread_tree *temp = tree; for(;;){ temp = insucc(temp); if(temp==tree){ break; } printf("%3c", temp -> data); } } 💡 스레드 이진트리에서 노드를 추가 문제 정의 새로운 노드를 parent 노드의 right_child 로 추가한다. parent -> right_thread 의 값이 true 인 경우 parent -> right_thread 의 값이 false 인 경우</p></div><footer class=entry-footer><span title=2022-07-17T02:41:00+00:00>2022년 7월 17일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 14.스레드 이진트리" href=https://jxun-h.github.io/posts/data-structure/cs-14.%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 13.이진트리의 추가 연산</h2></header><div class=entry-content><p>📌 이진트리의 추가 연산 💡 이진트리의 추가 연산 추가 연산의 종류
 이진트리의 복사 이진트리가 동일한지 검사 이진트리의 노드 수 계산 이진트리의 단말 노드 수 계산 이진트리의 모든 노드들을 모두 한번씩 다 방문해야 한다.
 트리의 모든 노드들을 방문할 필요성
-이진트리의 순회 알고리즘 등을 응용한다. 💡 이진트리의 복사 문제 설명 입력 이진트리의 노드 구조와 동일한 새로운 이진트리를 생성하고 루트 노드의 주소 반환 후위순회 알고리즘을 사용한다. 💡 이진트리의 복사 알고리즘 struct node *copy(struct node *original){ # original 트리를 복사한 새로운 이진트리를 반환한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-15 00:57:00 +0000 UTC'>July 15, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 13.이진트리의 추가 연산" href="https://jxun-h.github.io/posts/data-structure/cs-13.%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%B6%94%EA%B0%80-%EC%97%B0%EC%82%B0/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 12.이진트리의 순회
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 이진트리의 순회 💡 이진트리순회(Binary Tree Traversal) 문제 정의
+이진트리의 순회 알고리즘 등을 응용한다. 💡 이진트리의 복사 문제 설명 입력 이진트리의 노드 구조와 동일한 새로운 이진트리를 생성하고 루트 노드의 주소 반환 후위순회 알고리즘을 사용한다. 💡 이진트리의 복사 알고리즘 struct node *copy(struct node *original){ # original 트리를 복사한 새로운 이진트리를 반환한다. struct node *temp; if(original != NULL){ temp = (struct node *) malloc(sizeof(struct node)); temp -> left_child = copy(original -> left_child); temp -> right_child = copy(original -> right_child); temp -> data = original -> data; return temp; } return NULL; } 💡 이진 트리의 동일성 검사 문제 설명 두 개의 이진 트리가 동일한 데이터와 동일한 구조를 갖는지 검사한다. 여기서 구조란 부모-자식, 형제 노드 등을 말한다. 전위 순회 알고리즘을 응용한다. 💡 이진 트리의 동일성 검사 알고리즘 int queal(struct node *first, struct node *second){ # first 와 second 트리가 다를 경우 False, 트리가 동일할 경우 True 를 반환한다. return ( (!first && !second) # 1 || (first && second && (first -> data == second -> first) # 2 && equal(first -> left_child, second -> left_child) && qeual(first -> right_child, second -> right_child))); # 3 } #1 : first 와 second가 둘 다 NULL 일 경우 True #2 : first 와 second가 둘 다 NULL 이 아니고, 각 노드의 데이터가 같다면? #3 : 노드의 왼쪽 자식, 오른쪽 자식이 같다면 재귀 호출 💡 이진트리의 노드 수 계산 접근 방법 루트 노드가 NULL dlaus 0 반환
+NULL 이 아니면 1 + 왼쪽 서브트리의 노드 수 + 오른쪽 서브트리의 노드 수 를 반환
+서브트리의 노드 수 는 순환 알고리즘으로 구할 수 있다. int get_node_cnt(struct node *ptr){ int cnt = 0; if(ptr != NULL){ cnt = 1 + get_node_cnt(ptr -> left_child) + get_node_cnt(ptr -> right_child); } return cnt } ...</p></div><footer class=entry-footer><span title=2022-07-15T00:57:00+00:00>2022년 7월 15일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 13.이진트리의 추가 연산" href=https://jxun-h.github.io/posts/data-structure/cs-13.%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%B6%94%EA%B0%80-%EC%97%B0%EC%82%B0/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 12.이진트리의 순회</h2></header><div class=entry-content><p>📌 이진트리의 순회 💡 이진트리순회(Binary Tree Traversal) 문제 정의
 이진 트리의 모든 노드를 한번씩 방문한다. 트리에 있는 노드의 순서를 결정한다. 순회방법
-중위순회(L-V-R) 전위순회(V-L-R) 후위순회(L-R-V) 💡 중위순회 void inorder(struct link *ptr){ if(ptr){ inorder(ptr -&gt; left_child); printf(&#34;%d&#34;, ptr -&gt; data); inorder(ptr -&gt; right_child); } } 💡 전위순회 void preorder(struct link *ptr){ if(ptr){ printf(&#34;%d&#34;, ptr -&gt; data); preorder(ptr -&gt; left_child); preorder(ptr -&gt; right_child); } } 💡 후위순회 void postorder(struct link *ptr){ if(ptr){ postorder(ptr -&gt; left_child); postorder(ptr -&gt; right_child); printf(&#34;%d&#34;, prt -&gt; data); } } 💡 이진트리 순회의 예 💡 이진트리 그리기 순회 순서를 이용하여 이진트리를 계산하여 그리기....</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-12 14:37:00 +0000 UTC'>July 12, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 12.이진트리의 순회" href="https://jxun-h.github.io/posts/data-structure/cs-12.%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%88%9C%ED%9A%8C/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 11. 트리와 이진트리의 개념
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 트리와 이진트리의 개념 💡 트리의 개념 트리란?
+중위순회(L-V-R) 전위순회(V-L-R) 후위순회(L-R-V) 💡 중위순회 void inorder(struct link *ptr){ if(ptr){ inorder(ptr -> left_child); printf("%d", ptr -> data); inorder(ptr -> right_child); } } 💡 전위순회 void preorder(struct link *ptr){ if(ptr){ printf("%d", ptr -> data); preorder(ptr -> left_child); preorder(ptr -> right_child); } } 💡 후위순회 void postorder(struct link *ptr){ if(ptr){ postorder(ptr -> left_child); postorder(ptr -> right_child); printf("%d", prt -> data); } } 💡 이진트리 순회의 예 💡 이진트리 그리기 순회 순서를 이용하여 이진트리를 계산하여 그리기. 중위순회 + 전위(후위) 순회 결과를 이용하는 방법 중위 순회 : 왼쪽 및 오른쪽 자식을 구분 전위(후위) 순회 : 부모 자식을 구분</p></div><footer class=entry-footer><span title=2022-07-12T14:37:00+00:00>2022년 7월 12일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 12.이진트리의 순회" href=https://jxun-h.github.io/posts/data-structure/cs-12.%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EC%88%9C%ED%9A%8C/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 11. 트리와 이진트리의 개념</h2></header><div class=entry-content><p>📌 트리와 이진트리의 개념 💡 트리의 개념 트리란?
 계층적 구조의 자료를 표현할 때 사용 ex) 가계도, 회사의 조직도, 폴더 구조 등 트리의 정의
-하나 이상의 노드로 이루어진 유한 집합 Root(루트) 라고 하는 노드가 하나 존재한다. 나머지 노드들은 n(n &gt;= 0) 개의 집합 T[1], … ,T[n]으로 분할 이처럼 분할된 트리를 루트의 서브트리라고 한다. 💡 트리에 관련된 용어들 Level 1 : 노드의 차수(Degree), 트리의 차(Degree) Level 2 : 단일노드(Leaf node or Terminal node) Level 3 : 부모노드, 자식노드, 형제노드 Level 4 : 조상노드, 자손노드, level, 트리의 높이 or 깊이 💡 이진트리의 개념 이진트리(Binary Tree)란?...</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-12 14:21:00 +0000 UTC'>July 12, 2022</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 11. 트리와 이진트리의 개념" href="https://jxun-h.github.io/posts/data-structure/cs-11.-%ED%8A%B8%EB%A6%AC%EC%99%80-%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EA%B0%9C%EB%85%90/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[CS] 10.이중 연결 리스트
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 이중 연결 리스트 💡 이중 연결 리스트의 개념 이중 연결 리스트(Double Linked List)란?
+하나 이상의 노드로 이루어진 유한 집합 Root(루트) 라고 하는 노드가 하나 존재한다. 나머지 노드들은 n(n >= 0) 개의 집합 T[1], … ,T[n]으로 분할 이처럼 분할된 트리를 루트의 서브트리라고 한다. 💡 트리에 관련된 용어들 Level 1 : 노드의 차수(Degree), 트리의 차(Degree) Level 2 : 단일노드(Leaf node or Terminal node) Level 3 : 부모노드, 자식노드, 형제노드 Level 4 : 조상노드, 자손노드, level, 트리의 높이 or 깊이 💡 이진트리의 개념 이진트리(Binary Tree)란? 모든 노드의 차수가 2를 넘지 않는 트리 = 일반 트리에 비해 구현이 쉽다. 왼쪽 서브트리와 오른쪽 서브트리가 구분된다. 이진트리의 정의
+유한한 개수의 노드들이 집합으로서 노드 수는 0이 될 수 있다. 하나의 루트노드와 왼쪽 서브트리, 그리고 오른쪽 서브트리로 구성되어있다. 각 서브트리는 다시 이진트리이다. 트리를 이진트리로 변환하는 방법
+Left child - Right sibling 표현 노드 A의 제일 왼쪽 노드 : A의 왼쪽 자식 노드 A의 나머지 자식 노드들 : 자식 노드의 오른쪽 노드 ...</p></div><footer class=entry-footer><span title=2022-07-12T14:21:00+00:00>2022년 7월 12일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 11. 트리와 이진트리의 개념" href=https://jxun-h.github.io/posts/data-structure/cs-11.-%ED%8A%B8%EB%A6%AC%EC%99%80-%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC%EC%9D%98-%EA%B0%9C%EB%85%90/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[CS] 10.이중 연결 리스트</h2></header><div class=entry-content><p>📌 이중 연결 리스트 💡 이중 연결 리스트의 개념 이중 연결 리스트(Double Linked List)란?
 한 노드에 두 개의 Link 가 저장 이중 연결 리스트는 양방향으로 이동가능 단일 연결 리스트의 경우, 한 방향으로만 이동이 가능. struct node{ struct node *llink; // 이전 노드 포인트 int data; struct node *rlink; // 다음 노드 포인트 💡 이중 연결 리스트의 종류 체인
-처음 노드의 llink와 마지막 노드의 rlink는 NULL ptr = ptr -&gt; llink -&gt; rlink = ptr -&gt; rlink -&gt; llink 원형 이중 연결 리스트...</p>
-  </div>
-  <footer class="entry-footer"><span title='2022-07-12 13:50:00 +0000 UTC'>July 12, 2022</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [CS] 10.이중 연결 리스트" href="https://jxun-h.github.io/posts/data-structure/cs-10.%EC%9D%B4%EC%A4%91-%EC%97%B0%EA%B2%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="next" href="https://jxun-h.github.io/tags/computer-science/page/2/">Next&nbsp;2/2&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+처음 노드의 llink와 마지막 노드의 rlink는 NULL ptr = ptr -> llink -> rlink = ptr -> rlink -> llink 원형 이중 연결 리스트
+원형 이중 연결리스트에 노드를 추가하는 방법
+새로 추가되는 링크의 노드를 먼저 바꾸는 것이 좋다. void dinsert(struct node *node, struct node *newnode){ # newnode를 node의 오른쪽에 추가 newnode -> llink = node; newnode -> rlink = node -> rlink; node -> rlink -> llink = newnode; node -> rlink = newnode; } 원형 이중 연결 리스트에서 노드 삭제
+void ddelete(struct node *deleted){ deleted -> llink -> rlink = delete -> rlink; deleted -> rlink -> llink = delete -> llink; free(delete); }</p></div><footer class=entry-footer><span title=2022-07-12T13:50:00+00:00>2022년 7월 12일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [CS] 10.이중 연결 리스트" href=https://jxun-h.github.io/posts/data-structure/cs-10.%EC%9D%B4%EC%A4%91-%EC%97%B0%EA%B2%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8/></a></article><footer class=page-footer><nav class=pagination><a class=next href=https://jxun-h.github.io/tags/computer-science/page/2/>Next&nbsp;2/2&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

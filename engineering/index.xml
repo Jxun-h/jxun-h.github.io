@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Engineering on Jxun-h Dev Log</title>
+    <link>https://jxun-h.github.io/engineering/</link>
+    <description>Recent content in Engineering on Jxun-h Dev Log</description>
+    <image>
+      <title>Jxun-h Dev Log</title>
+      <url>https://jxun-h.github.io/images/papermod-cover.png</url>
+      <link>https://jxun-h.github.io/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Wed, 02 Dec 2026 11:00:00 +0900</lastBuildDate>
+    <atom:link href="https://jxun-h.github.io/engineering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>같은 번호가 두 건에 찍히는 이유</title>
+      <link>https://jxun-h.github.io/engineering/03-serial-number-contention/</link>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/03-serial-number-contention/</guid>
+      <description>유일해야 하는 값은 애플리케이션이 아니라 DB 가 보장한다.</description>
+    </item>
+    <item>
+      <title>엑셀 한 번 내보내려다 서버가 죽는다</title>
+      <link>https://jxun-h.github.io/engineering/02-streaming-excel-export/</link>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/02-streaming-excel-export/</guid>
+      <description>메모리를 잡는 곳이 세 겹이다. 하나만 고치면 임계만 밀린다.</description>
+    </item>
+    <item>
+      <title>멱등성 없는 재시도가 재고를 두 번 깎는다</title>
+      <link>https://jxun-h.github.io/engineering/01-idempotent-retry/</link>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/01-idempotent-retry/</guid>
+      <description>느려진 처리가 재시도를 부르고, 애플리케이션 조건문은 그 재시도를 막지 못한다.</description>
+    </item>
+  </channel>
+</rss>

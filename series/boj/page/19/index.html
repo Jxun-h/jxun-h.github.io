@@ -1,375 +1,104 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>BOJ | Jxun-h Dev Log</title>
-<meta name="keywords" content="">
-<meta name="description" content="">
-<meta name="author" content="Jxun-h">
-<link rel="canonical" href="https://jxun-h.github.io/series/boj/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://jxun-h.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://jxun-h.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://jxun-h.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://jxun-h.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://jxun-h.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://jxun-h.github.io/series/boj/index.xml">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><meta property="og:title" content="BOJ" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://jxun-h.github.io/series/boj/" /><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://jxun-h.github.io/images/papermod-cover.png"/>
-
-<meta name="twitter:title" content="BOJ"/>
-<meta name="twitter:description" content=""/>
-
-</head>
-
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://jxun-h.github.io/" accesskey="h" title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://jxun-h.github.io/about/" title="About">
-                    <span>About</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/archives/" title="Archive">
-                    <span>Archive</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://jxun-h.github.io/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<header class="page-header"><div class="breadcrumbs"><a href="https://jxun-h.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://jxun-h.github.io/series/">Series</a></div>
-  <h1>
-    BOJ
-    <a href="/series/boj/index.xml" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-  </h1>
-</header>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2841 외계인의 기타 연주 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2841 외계인의 기타 연주 💡 조건 멜로디는 음의 연속이고, 각 음은 줄에서 해당하는 프렛을 누르고 줄을 튕기면 연주할 수 있다. 어떤 줄의 프렛을 여러 개 누르고 있다면, 가장 높은 프렛의 음이 발생. 멜로디에 포함되어 있는 음의 수 N과 한 줄에 있는 프렛의 수 P가 주어진다. (N ≤ 500,000, 2 ≤ P ≤ 300,000) 2번 프렛의 음을 연주하려고 한다면, 5번과 7번을 누르던 손가락을 뗀 다음에 2번 프렛을 누르고 연주해야 한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-12-01 00:00:00 +0000 UTC'>December 1, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2841 외계인의 기타 연주 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2841-%EC%99%B8%EA%B3%84%EC%9D%B8%EC%9D%98-%EA%B8%B0%ED%83%80-%EC%97%B0%EC%A3%BC-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 6118 숨바꼭질 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 6118 숨바꼭질 💡 조건 헛간의 개수 (2 &lt;= N &lt;= 20,000), 1부터 세아린다. 모든 헛간은 (1&lt;= M &lt;= 50,000)개의 양방향 길로 이어져 있다. 냄새는 1번 헛간에서의 거리가 멀어질수록 감소한다.
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>BOJ | Jxun-h Dev Log</title><meta name=keywords content><meta name=description content><meta name=author content="Jxun-h"><link rel=canonical href=https://jxun-h.github.io/series/boj/><link crossorigin=anonymous href=/assets/css/stylesheet.b5fe519ca49e8fc67a37c24e16367e31746cd89603f520a6e612a2c56efc1d72.css integrity="sha256-tf5RnKSej8Z6N8JOFjZ+MXRs2JYD9SCm5hKixW78HXI=" rel="preload stylesheet" as=style><link rel=icon href=https://jxun-h.github.io/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://jxun-h.github.io/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://jxun-h.github.io/favicon-32x32.png><link rel=apple-touch-icon href=https://jxun-h.github.io/apple-touch-icon.png><link rel=mask-icon href=https://jxun-h.github.io/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate type=application/rss+xml href=https://jxun-h.github.io/series/boj/index.xml title=rss><link rel=alternate hreflang=en href=https://jxun-h.github.io/series/boj/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29,30,32);--entry:rgb(46,46,51);--primary:rgb(218,218,219);--secondary:rgb(155,156,157);--tertiary:rgb(65,66,68);--content:rgb(196,196,197);--code-block-bg:rgb(46,46,51);--code-bg:rgb(55,56,62);--border:rgb(51,51,51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://jxun-h.github.io/series/boj/"><meta property="og:site_name" content="Jxun-h Dev Log"><meta property="og:title" content="BOJ"><meta property="og:locale" content="ko_kr"><meta property="og:type" content="website"><meta property="og:image" content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://jxun-h.github.io/images/papermod-cover.png"><meta name=twitter:title content="BOJ"></head><body class=list id=top><header class=header><nav class=header-nav><div class=logo><a href=https://jxun-h.github.io/ accesskey=h title="Jxun-h Dev Log (Alt + H)">Jxun-h Dev Log</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://jxun-h.github.io/engineering/ title=Engineering><span>Engineering</span></a></li><li><a href=https://jxun-h.github.io/about/ title=About><span>About</span></a></li><li><a href=https://jxun-h.github.io/posts/ title=Posts><span>Posts</span></a></li><li><a href=https://jxun-h.github.io/archives/ title=Archive><span>Archive</span></a></li><li><a href=https://jxun-h.github.io/search/ title="Search (Alt + /)" accesskey=/><span>Search</span></a></li><li><a href=https://jxun-h.github.io/tags/ title=Tags><span>Tags</span></a></li></ul></nav></header><main class=main><header class=page-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/series/>Series</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1>BOJ
+<a href=/series/boj/index.xml title=RSS aria-label=RSS><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="23"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1"/></svg></a></h1></header><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 11497 통나무 건너뛰기 with Python</h2></header><div class=entry-content><p>📌 BOJ 11497 통나무 건너뛰기 💡 조건 첫 줄에 통나무의 개수를 나타내는 정수 (5 ≤ N ≤ 10,000)
+둘째 줄에 각 통나무의 높이를 나타내는 정수 (1 ≤ Li ≤ 100,000) 통나무 건너뛰기의 난이도는 인접한 두 통나무 간의 높이의 차의 최댓값으로 결정된다.
+가장 첫 통나무와 가장 마지막 통나무 역시 인접해 있다. 그리디 알고리즘유형의 문제 🔖 예제 및 실행결과 예제 3 7 13 10 12 11 10 11 12 5 2 4 5 7 9 8 6 6 6 6 6 6 6 6 실행결과 1 4 0 ⌨️ 문제 풀이 단순히 정렬을 해도 되지만, 첫 통나무와 마지막 통나무가 인접해있다는 조건이 있다. 1번에서 말한 조건 때문에, 가장 큰 값을 기준으로 양쪽에 점점 작게 배치를 하면
+크기의 차이를 가장 많이 줄일 수 있다. 즉, 인덱스 값이 2씩 차이나는 값들 중 가장 큰 값이 최대 높이 차가 된다. 🖥 소스 코드 from sys import stdin for _ in range(int(stdin.readline())): n = int(stdin.readline()) arr = list(map(int, stdin.readline().split())) arr.sort() res = 0 for i in range(2, n): res = max(res, abs(arr[i] - arr[i-2])) print(res) 💾 느낀점 문제 풀이에서 2번과 3번에 대해서 이해하지 못해서 힘이 들었다. 이해하고 다시 풀어보기를 반복해야할 문제이다. 2021/12/06 다시 풀어보았는데 또 틀렸다. 해설을 보니 기억이 나긴하는데 또 이해가 안된다.</p></div><footer class=entry-footer><span title=2021-12-06T00:00:00+00:00>2021년 12월 6일</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 11497 통나무 건너뛰기 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-11497-%ED%86%B5%EB%82%98%EB%AC%B4-%EA%B1%B4%EB%84%88%EB%9B%B0%EA%B8%B0-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2841 외계인의 기타 연주 with Python</h2></header><div class=entry-content><p>📌 BOJ 2841 외계인의 기타 연주 💡 조건 멜로디는 음의 연속이고, 각 음은 줄에서 해당하는 프렛을 누르고 줄을 튕기면 연주할 수 있다. 어떤 줄의 프렛을 여러 개 누르고 있다면, 가장 높은 프렛의 음이 발생. 멜로디에 포함되어 있는 음의 수 N과 한 줄에 있는 프렛의 수 P가 주어진다. (N ≤ 500,000, 2 ≤ P ≤ 300,000) 2번 프렛의 음을 연주하려고 한다면, 5번과 7번을 누르던 손가락을 뗀 다음에 2번 프렛을 누르고 연주해야 한다. 손가락의 가장 적게 움직이는 회수를 구하는 프로그램을 작성. Stack, 자료구조 유형의 문제 🔖 예제 및 실행결과 예제 7 15 1 5 2 3 2 5 2 7 2 4 1 5 1 3 실행결과 9 ⌨️ 문제 풀이 기타의 줄을 의미하는 stack 2차원 리스트를 생성한다.
+스택의 각 원소에 해당하는 리스트에는 누르고 있는 프렛 숫자 데이터가 저장된다. 입력을 받으면서, 프렛 숫자를 각 줄에 해당하는 리스트에 저장한다. 입력받은 줄에 해당하는 리스트에 이미 누르고 있는 프렛에 해당하는 데이터가 있다면,
+입력받은 프렛 번호가 이미 누르고 있는 프렛의 번호보다 작아질 때까지 pop()을 해주면서 res += 1을 해준다.
+만약 pop() 을 할 필요가 없다면 바로 추가해준다. 프렛의 번호가 겹치면 더 해당 줄에 프렛 번호를 추가하지 않고, 겹치지 않는다면 추가하고, res += 1을 해준다. n만큼 반복했다면, res 를 출력한다. 🖥 소스 코드 from sys import stdin import heapq n, p = map(int, stdin.readline().split()) stack = [[] for _ in range(7)] res = 0 for _ in range(n): j, f = map(int, stdin.readline().split()) if not stack[j]: heapq.heappush(stack[j], f) res += 1 elif stack[j][-1] &lt; f: heapq.heappush(stack[j], f) res += 1 elif stack[j][-1] > f: while 1: if not stack[j]: res += 1 stack[j].append(f) break if stack[j][-1] &lt;= f: if stack[j][-1] &lt; f: heapq.heappush(stack[j], f) res += 1 break stack[j].pop() res += 1 print(res) 💾 느낀점 stack 자료구조를 활요하는 문제였다. 아이디어를 떠올리기까지 시간이 꽤 걸린 문제였다. stack 의 개념을 알면, 이를 다양한 방면으로 활용할 수 있다는 것을 알게 해주었다. 자료구조 문제는 좋은 아이디어를 떠올릴 수 있게 많이 풀어봐야겠다.</p></div><footer class=entry-footer><span title=2021-12-01T00:00:00+00:00>2021년 12월 1일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2841 외계인의 기타 연주 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2841-%EC%99%B8%EA%B3%84%EC%9D%B8%EC%9D%98-%EA%B8%B0%ED%83%80-%EC%97%B0%EC%A3%BC-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 6118 숨바꼭질 with Python</h2></header><div class=entry-content><p>📌 BOJ 6118 숨바꼭질 💡 조건 헛간의 개수 (2 &lt;= N &lt;= 20,000), 1부터 세아린다. 모든 헛간은 (1&lt;= M &lt;= 50,000)개의 양방향 길로 이어져 있다. 냄새는 1번 헛간에서의 거리가 멀어질수록 감소한다.
 거리 = 지나야 하는 길의 최소 개수. 숨어야 하는 가장 거리가 먼 헛간 번호, 가장 거리가 먼 헛간까지의 거리, 가장 거리가 먼 헛간과 같은 거리를 가지는 헛간의 수
-를 차례대로 출력하며, 가장 거리가 먼 헛간 번호가 여러개라면 가장 작은 수를 출력한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-12-01 00:00:00 +0000 UTC'>December 1, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 6118 숨바꼭질 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-6118-%EC%88%A8%EB%B0%94%EA%BC%AD%EC%A7%88-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2304 창고 다각형 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2304 창고 다각형 💡 조건 기둥의 개수를 나타내는 정수 (1 &lt;= N &lt;= 1000)
+를 차례대로 출력하며, 가장 거리가 먼 헛간 번호가 여러개라면 가장 작은 수를 출력한다. **너비 우선 탐색(BFS)**유형의 문제 🔖 예제 및 실행결과 예제 6 7 3 6 4 3 3 2 1 3 1 2 2 4 5 2 실행결과 4 2 3 ⌨️ 문제 풀이 양방향으로 움직일 수 있는 노드들을 연결하기 위해 2차원 리스트인 arr을 생성한 후 데이터를 입력한다. 결과 값을 저장하고, 헛간의 번호를 의미하는 res 2차원 리스트를 생성한다.
+가장 먼 헛간의 거리를 저장할 max_dist 변수도 생성한다. 너비 우선 탐색 알고리즘을 호출하는데, 큐에는 (거리, 노드번호)를 넣어준다.
+큐가 빌 때까지 반복하면서, 해당 헛간과 연결되어 있는 헛간을 순차적으로 방문한다.
+큐에서 데이터를 pop() 하여 나온 거리 데이터가 현재 max_dist 보다 크다면 갱신한다. 방문한 헛간은 이미 방문했던 헛간이라는 정보를 저장하기 위해 visited 집합 자료형에 노드번호를 저장한다. 헛간의 거리는 모두 1씩이기에, 큐에 (현재 헛간과의 거리 + 1, 노드번호) 를 저장한다. res 리스트에 거리 + 1에 해당하는 리스트에 노드 번호를 저장한다.
+res 리스트에는 가장 먼 거리에 해당하는 원소 리스트에 같은 거리를 가진 헛간의 번호들이 저장된다. 문제에서 요구한 것들을 출력한다.
+숨어야 하는 헛간의 번호 = min(res[max_dist])
+숨어야 하는 헛간까지의 거리 = max_dist
+숨어야 하는 헛간까지의 거리와 같은 거리를 가진 헛간들 = len(res[max_dist]) 🖥 소스 코드 from sys import stdin from collections import deque n, m = map(int, stdin.readline().split()) arr = [[] for _ in range(n + 1)] for _ in range(m): a, b = map(int, stdin.readline().split()) arr[a].append(b) arr[b].append(a) res = [[] for _ in range(20001)] max_dist = -1e9 def bfs(n): global max_dist q = deque() q.append((0, n)) visited = set() visited.add(n) while q: dist, now = q.popleft() max_dist = max(max_dist, dist) for node in arr[now]: if node not in visited: visited.add(node) q.append((dist + 1, node)) res[dist + 1].append(node) bfs(1) print(min(res[max_dist]), max_dist, len(res[max_dist])) 💾 느낀점 BFS 응용 문제이기 때문에 풀이를 하는데에는 오래 걸리지 않았다. 그래프 이론 및 BFS 문제는 조금씩 더 풀어서 내것으로 만들어도 더 좋을 것 같다.</p></div><footer class=entry-footer><span title=2021-12-01T00:00:00+00:00>2021년 12월 1일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 6118 숨바꼭질 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-6118-%EC%88%A8%EB%B0%94%EA%BC%AD%EC%A7%88-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2304 창고 다각형 with Python</h2></header><div class=entry-content><p>📌 BOJ 2304 창고 다각형 💡 조건 기둥의 개수를 나타내는 정수 (1 &lt;= N &lt;= 1000)
 각 기둥의 왼쪽 면의 위치를 나타내는 정수 (1 &lt;= L &lt;= 1000)
 각 기둥의 높이를 나타내는 정수 (1 &lt;= H &lt;= 1000)
 창고 다각형의 면적을 구하는 문제
 모든 기둥이 들어가는 창고를 지으려고 할 때, 지붕이 될 수 있는 조건은 아래와 같다.
-지붕은 수평 부분과 수직 부분으로 구성되며, 모두 연결되어야 한다. 지붕의 수평 부분은 반드시 어떤 기둥의 윗면과 닿아야 한다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-11-29 00:00:00 +0000 UTC'>November 29, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2304 창고 다각형 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2304-%EC%B0%BD%EA%B3%A0-%EB%8B%A4%EA%B0%81%ED%98%95-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 14725 개미굴 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 14725 개미굴 💡 조건 첫 번째 줄은 로봇 개미가 각 층을 따라 내려오면서 알게 된 먹이의 정보 개수 N » (1 ≤ N ≤ 1000)
-두 번째 줄부터 N&#43;1 번째 줄까지, 각 줄의 시작은 로봇 개미 한마리가 보내준 먹이 정보 개수 K » (1 ≤ K ≤ 15)
-다음 K개의 입력은 로봇 개미가 왼쪽부터 순서대로 각 층마다 지나온 방에 있는 먹이 정보이며 먹이 이름 길이 t » (1 ≤ t ≤ 15) 트라이(Trie) 자료구조를 사용하는 문제....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-11-21 00:00:00 +0000 UTC'>November 21, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 14725 개미굴 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-14725-%EA%B0%9C%EB%AF%B8%EA%B5%B4-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 12100 2048(easy) with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 12100 2048(easy) 💡 조건 보드의 크기는 N * N (1 ≤ N ≤ 20)
+지붕은 수평 부분과 수직 부분으로 구성되며, 모두 연결되어야 한다. 지붕의 수평 부분은 반드시 어떤 기둥의 윗면과 닿아야 한다. 지붕의 수직 부분은 반드시 어떤 기둥의 옆면과 닿아야 한다. 지붕의 가장자리는 땅에 닿아야 한다. 비가 올 때 물이 고이지 않도록 지붕의 어떤 부분도 오목하게 들어간 부분이 없어야 한다. 자료구조, 브루트포스 알고리즘유형의 문제
+...</p></div><footer class=entry-footer><span title=2021-11-29T00:00:00+00:00>2021년 11월 29일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2304 창고 다각형 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2304-%EC%B0%BD%EA%B3%A0-%EB%8B%A4%EA%B0%81%ED%98%95-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 14725 개미굴 with Python</h2></header><div class=entry-content><p>📌 BOJ 14725 개미굴 💡 조건 첫 번째 줄은 로봇 개미가 각 층을 따라 내려오면서 알게 된 먹이의 정보 개수 N » (1 ≤ N ≤ 1000)
+두 번째 줄부터 N+1 번째 줄까지, 각 줄의 시작은 로봇 개미 한마리가 보내준 먹이 정보 개수 K » (1 ≤ K ≤ 15)
+다음 K개의 입력은 로봇 개미가 왼쪽부터 순서대로 각 층마다 지나온 방에 있는 먹이 정보이며 먹이 이름 길이 t » (1 ≤ t ≤ 15) 트라이(Trie) 자료구조를 사용하는 문제. 🔖 예제 및 실행결과 예제 4 2 KIWI BANANA 2 KIWI APPLE 2 APPLE APPLE 3 APPLE BANANA KIWI 실행결과 APPLE --APPLE --BANANA ----KIWI KIWI --APPLE --BANANA ⌨️ 문제 풀이 trie 클래스를 생성하고, 로봇 개미가 보내준 데이터를 Trie 에 담는다.
+클래스 내 insert 함수에서 데이터를 차례대로 넣는다.
+cur_node 변수를 root로 주고, 데이터가 존재한다면 cur_node를 갱신,
+데이터가 존재 하지 않는다면, 추가해준다.
+입력 작업 반복문이 끝이 났다면, 노드의 마지막을 '*' 로 저장해준다.
+마지막 라인에서 클래스 내 출력 함수인, print_trie 를 0 을 넣어 실행해준다.
+l 이 0이라면, cur_node 를 root로 설정해준다.
+cur_node의 키 값을 정렬한 뒤, 반복문을 통해 출력해준다
+여기서 노드의 키 값이 '*' 이라면 출력을 하지 않고, print_trie 함수를 재귀 호출해준다.
+이때, l의 값은 + 1, cur_node는 c노드를 기준으로 넣어준다.
+만약 cur_node 의 키 값이 '*' 이 아니라면 '--' 문자열을 l 만큼 출력한 뒤, 노드를 출력한다
+...</p></div><footer class=entry-footer><span title=2021-11-21T00:00:00+00:00>2021년 11월 21일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 14725 개미굴 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-14725-%EA%B0%9C%EB%AF%B8%EA%B5%B4-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 12100 2048(easy) with Python</h2></header><div class=entry-content><p>📌 BOJ 12100 2048(easy) 💡 조건 보드의 크기는 N * N (1 ≤ N ≤ 20)
 0 은 빈칸, 이외의 값은 블록의 값들을 나타낸다.
 블록에 쓰여 있는 수는 2보다 크거나 같고, 1024보다 작거나 같은 2의 제곱꼴이다.
-블록은 적어도 하나 주어진다. 같은 값을 갖는 두 블록이 충돌하면 두 블록은 하나로 합쳐지게 된다. 한 번의 이동에서 이미 합쳐진 블록은 또 다른 블록과 다시 합쳐질 수 없다. 최대 다섯번 이동 시켜서 얻을 수 있는 가장 큰 블록의 값을 출력....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-25 00:00:00 +0000 UTC'>October 25, 2021</span>&nbsp;·&nbsp;4 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 12100 2048(easy) with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-12100-2048easy-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 13334 철로 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 13334 철로 💡 조건 사람 수를 나타내는 양의 정수 n (1 ≤ n ≤ 100,000)
+블록은 적어도 하나 주어진다. 같은 값을 갖는 두 블록이 충돌하면 두 블록은 하나로 합쳐지게 된다. 한 번의 이동에서 이미 합쳐진 블록은 또 다른 블록과 다시 합쳐질 수 없다. 최대 다섯번 이동 시켜서 얻을 수 있는 가장 큰 블록의 값을 출력. 백트래킹 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 3 2 2 2 4 4 4 8 8 8 실행결과 16 ⌨️ 문제 풀이 백트래킹은 재귀가 가장 핵심.
+백트래킹을 수행하며 재귀를 진행할 recursive함수에 파라미터를 cnt 로 주고, 첫 실행시에는 0을 주고 실행시킨다.
+N의 크기가 작기 때문에 deep copy를 이용한 배열복사가 가능하다.
+이를 통해 방향을 바꾸기 전, 이전 보드의 상태를 기억하기 위한 소스코드를 작성한다.
+움직이기 전 보드의 상황을 기억해두지 않으면, 백트래킹이 수행될 수 없다.
+b = [x[:] for x in arr] 네 방향으로 블록을 움직일 수 있으니, 반복문을 통해 네 방향으로 움직여준다.
+move() 함수에서 k 의 값에 따라 네 방향으로 움직여 준다.
+def move(k): # arr[i][j] if k == 0: # 위로 이동, 블락들이 위로 모두 이동하면 row index는 0 for j in range(n): for i in range(n): get(i, j) merge(0, j, 1, 0) # row index 1씩 증가하면서 아래쪽 블락들을 합쳐감 elif k == 1: # 아래로 이동, 블락들이 아래로 모두 이동하면 row index는 n-1 for j in range(n): for i in range(n - 1, -1, -1): get(i, j) merge(n - 1, j, -1, 0) # row 인덱스 1씩 감소하면서 위쪽들을 합쳐감 elif k == 2: # 오른쪽으로 이동, column index는 0 for i in range(n): for j in range(n): get(i, j) merge(i, 0, 0, 1) # column 인덱스 증가 오른쪽으로 이동 else: # 왼쪽으로 이동, column index는 n-1 for i in range(n): for j in range(n - 1, -1, -1): get(i, j) merge(i, n - 1, 0, -1) # column 인덱스 감소 왼쪽으로 이동 get() 함수에서 움직일 보드들의 상태를 확인하면서 순차적으로 순회해주고,
+순회하면서 배열 원소의 값이 0이 아닌 경우, 원소의 값을 큐에 넣어준다.
+배열에 넣은 값이 있던 해당 자리는 0으로 바꿔준다.
+def get(i, j): if arr[i][j]: # 0이 아닌 값이라면 q.append(arr[i][j]) # queue에 arr의 값을 넣는다. arr[i][j] = 0 # 처리가 된 빈 자리는 0으로 값 업데이트 merge() 함수에서 각 이동하려는 방향에 알맞게 인덱스를 조절하며 큐가 빌때까지 반복하며 합쳐준다.
+움직이려는 값의 블록을 큐에서 꺼내온 후, 놓을 곳의 블럭의 값이 0이라면 그냥 두고,
+값이 일치한다면 2의 제곱 꼴이기에 2배를 해준다.
+값이 일치 하지 않는다면 그 자리에 그대로 둔다.
+def merge(i, j, di, dj): # row index, column index, y방향, x방향 while q: x = q.popleft() # 움직이려는 블록 값을 가져온다. FIFO if not arr[i][j]: # 0이라면 그대로 놓는다. arr[i][j] = x elif arr[i][j] == x: # 값이 일치한다면 arr[i][j] = x * 2 # 합쳐지므로 2배로 증가 i, j = i + di, j + dj else: # 값이 일치하지 않으면 i, j = i + di, j + dj arr[i][j] = x move() 함수의 처리가 끝났다면, cnt + 1 을 파라미터로 주고, recursive 함수를 재귀호출 해준다.
+3번부터 다시 반복하면서, cnt 값이 5, 즉 다섯번 움직였을 때, 보드판을 순회한다.
+각 배열의 최댓값과 정답으로 출력할 ans 값을 비교하여 갱신한다.
+...</p></div><footer class=entry-footer><span title=2021-10-25T00:00:00+00:00>2021년 10월 25일</span>&nbsp;·&nbsp;<span>4 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 12100 2048(easy) with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-12100-2048easy-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 13334 철로 with Python</h2></header><div class=entry-content><p>📌 BOJ 13334 철로 💡 조건 사람 수를 나타내는 양의 정수 n (1 ≤ n ≤ 100,000)
 n개의 각 줄에 정수 쌍 (hi, oi)가 주어진다.
 −100,000,000 ≤ hi ≤ 100,000,000
 −100,000,000 ≤ oi ≤ 100,000,000
 oi != hi
-철로의 길이를 나타내는 정수 d (1 ≤ d ≤ 200,000,000) 집과 사무실 모두가 철로 길이 안에 들어갈 수 있는 최대의 개수를 구하는 문제. 우선순위 큐, 즉 자료구조를 활용하는 문제. 🔖 예제 및 실행결과 예제 8 5 40 35 25 10 20 10 25 30 50 50 60 30 25 80 100 30 실행결과 4 ⌨️ 문제 풀이 가장 먼저 집과 사무실의 위치를 입력받는데, 그 위치가 정렬이 된 데이터가 아니기에 계산을 용이하도록 하기 위해...</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-25 00:00:00 +0000 UTC'>October 25, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 13334 철로 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-13334-%EC%B2%A0%EB%A1%9C-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1043 거짓말 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1043 거짓말 💡 조건 N, M은 50 이하의 자연수 각각 사람의 수, 파티의 수
+철로의 길이를 나타내는 정수 d (1 ≤ d ≤ 200,000,000) 집과 사무실 모두가 철로 길이 안에 들어갈 수 있는 최대의 개수를 구하는 문제. 우선순위 큐, 즉 자료구조를 활용하는 문제. 🔖 예제 및 실행결과 예제 8 5 40 35 25 10 20 10 25 30 50 50 60 30 25 80 100 30 실행결과 4 ⌨️ 문제 풀이 가장 먼저 집과 사무실의 위치를 입력받는데, 그 위치가 정렬이 된 데이터가 아니기에 계산을 용이하도록 하기 위해
+데이터를 전처리를 해준 후, data 리스트에 넣는다.
+철로의 길이를 입력받는다.
+data를 순회하면서, 집과 사무실의 거리가 철로의 길이보다 짧을 경우에만 roads 리스트에 넣어준다.
+모든 곳에서의 선분 d(철로의 길이) 안에 집과 사무실이 모두 안에 들어가야 하기 때문이다.
+3번을 수행시켜 얻은 roads 리스트를 정렬시킨다.
+정렬시킨 roads 배열을 다시 순회하면서, heapq 를 만들어 큐가 비어있을 경우 정렬된 데이터를 넣는다.
+큐의 시작점 위치가 (현재 지정된 road의 끝나는 지점 - 철로 길이) 보다 짧으면 큐에서 데이터를 뺀다.
+큐에 들어가 있는 집과 사무실 좌표 순서쌍의 개수가 정답이기 때문에
+철로의 길이 범위 밖으로 좌표가 나가는 애들은 과함하게 잘라준다.
+...</p></div><footer class=entry-footer><span title=2021-10-25T00:00:00+00:00>2021년 10월 25일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 13334 철로 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-13334-%EC%B2%A0%EB%A1%9C-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 1043 거짓말 with Python</h2></header><div class=entry-content><p>📌 BOJ 1043 거짓말 💡 조건 N, M은 50 이하의 자연수 각각 사람의 수, 파티의 수
 진실을 아는 사람의 수는 0 이상 50 이하의 정수
 각 파티마다 오는 사람의 수는 1 이상 50 이하의 정수 지민이는 모든 파티에 참가해야한다.
 지민이는 이야기를 과장되게 한다. 또한 지민이는 거짓말쟁이가 되기 싫다.
-이야기의 진실을 아는 사람이 파티에 있으면 과장해서 말할 수 없다. 과장된 이야기를 할 수 있는 파티 개수의 최댓값을 구하는 문제. 자료구조의 활용을 요구하는 유형의 문제 🔖 예제 및 실행결과 예제 4 5 1 1 1 1 1 2 1 3 1 4 2 4 1 실행결과 2 ⌨️ 문제 풀이 cnt라는 리스트에 파티의 수만큼 원소를 만들어주고, 각 값을 1로 둔다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-20 00:00:00 +0000 UTC'>October 20, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1043 거짓말 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1043-%EA%B1%B0%EC%A7%93%EB%A7%90-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 2343 기타 레슨 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 2343 기타 레슨 💡 조건 강의의 수 N (1 ≤ N ≤ 100,000)
-블루레이의 수 M (1 ≤ M ≤ N) 블루레이를 녹화할 때, 강의의 순서가 바뀌면 안 된다. 각 강의의 길이가 분 단위(자연수)로 주어진다. 가능한 블루레이의 크기 중 최소를 구하는 문제. 이분탐색 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 9 3 1 2 3 4 5 6 7 8 9 실행결과 17 ⌨️ 문제 풀이 이분탐색을 위해 left, right, mid 변수를 초기화 해줍니다....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-19 00:00:00 +0000 UTC'>October 19, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 2343 기타 레슨 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-2343-%EA%B8%B0%ED%83%80-%EB%A0%88%EC%8A%A8-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 3184 양 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 3184 양 💡 조건 R과 C가 주어지며(3 ≤ R, C ≤ 250), 각 수는 마당의 행과 열의 수를 의미한다.
-R개의 줄은 C개의 글자를 가진다. 이들은 마당의 구조(울타리, 양, 늑대의 위치)를 의미한다. 글자 &#39;.&#39; (점)은 빈 필드를 의미하며, 글자 &#39;#&#39;는 울타리를, &#39;o&#39;는 양, &#39;v&#39;는 늑대를 의미한다. 한 칸에서 수평, 수직만으로 이동할수 있다.
-영역 안의 양의 수가 늑대의 수보다 많다면 이기고, 늑대가 많으면 양은 사라진다. 넓이 우선 탐색(BFS) 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 6 6 ....</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-19 00:00:00 +0000 UTC'>October 19, 2021</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 3184 양 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-3184-%EC%96%91-with-python/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">[BOJ] 1713 후보 추천하기 with Python
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>📌 BOJ 1713 후보 추천하기 💡 조건 사진틀의 개수 N이 주어진다. (1 ≤ N ≤ 20)
-총 추천 횟수는 1,000번 이하이며 학생을 나타내는 번호는 1부터 100까지의 자연수 사진틀의 개수와 전체 학생의 추천 결과가 추천받은 순서대로 주어졌을 때, 최종 후보가 누구인지 결정 구현 &amp; 시뮬레이션 유형의 문제 🔖 예제 및 실행결과 예제 3 9 2 1 4 3 5 6 2 7 2 실행결과 2 6 7 ⌨️ 문제 풀이 추천받은 순서대로 주어진 리스트를 순회하며 student (dict) 에 없으면 새로 추가하고,...</p>
-  </div>
-  <footer class="entry-footer"><span title='2021-10-18 00:00:00 +0000 UTC'>October 18, 2021</span>&nbsp;·&nbsp;1 min&nbsp;·&nbsp;Jxun-h</footer>
-  <a class="entry-link" aria-label="post link to [BOJ] 1713 후보 추천하기 with Python" href="https://jxun-h.github.io/posts/problem-solving/boj-1713-%ED%9B%84%EB%B3%B4-%EC%B6%94%EC%B2%9C%ED%95%98%EA%B8%B0-with-python/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="prev" href="https://jxun-h.github.io/series/boj/page/18/">
-      «&nbsp;Prev&nbsp;18/22
-    </a>
-    <a class="next" href="https://jxun-h.github.io/series/boj/page/20/">Next&nbsp;20/22&nbsp;»
-    </a>
-  </nav>
-</footer>
-    </main>
-    
-<footer class="footer">
-    <span>&copy; 2024 <a href="https://jxun-h.github.io/">Jxun-h Dev Log</a></span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
+이야기의 진실을 아는 사람이 파티에 있으면 과장해서 말할 수 없다. 과장된 이야기를 할 수 있는 파티 개수의 최댓값을 구하는 문제. 자료구조의 활용을 요구하는 유형의 문제 🔖 예제 및 실행결과 예제 4 5 1 1 1 1 1 2 1 3 1 4 2 4 1 실행결과 2 ⌨️ 문제 풀이 cnt라는 리스트에 파티의 수만큼 원소를 만들어주고, 각 값을 1로 둔다.
+이는 파티에서 과장되게 말을 할 수 있다는 가정하에 1로 둔 것.
+또한 각 파티의 구성원을 party 리스트에 각각 집어넣어준다. 파티의 수만큼 다시 순회하면서 각 party의 번호와 구성원을 뽑아 반복문을 돌리기 위해 enumerate 를 사용해준다.
+enumerate 함수는 리스트를 순회하면서 리스트의 각 원소의 인덱스와 원소를 반환한다. 파티의 구성원과 진실을 아는 사람들간에 교집합이 존재한다면, cnt 리스트의 해당 번호에 해당하는 값을 0으로 변경한다.
+그 파티는 진실만을 말할 수 있는 파티라는 것이다.
+그 후, 파티원을 진실을 알고 있는 사람들이 저장되어 있는 set() 자료형에 update 시켜준다.
+update 와 |= 이 둘은 같은 효과를 볼 수 있다. cnt 리스트의 합을 구해 출력한다. 🖥 소스 코드 from sys import stdin n, m = map(int, stdin.readline().split()) trues = set(list(map(int, stdin.readline().split()))[1:]) party = [] cnt = [] for _ in range(m): data = set(map(int, stdin.readline().split()[1:])) if data: party.append(data) cnt.append(1) for _ in range(m): for i, p in enumerate(party): if trues & p: cnt[i] = 0 trues |= p print(sum(cnt)) 💾 느낀점 set 집합자료형의 강력함을 알 수 있는 문제였다. 문제를 잘 읽고 자료구조를 활용하면 풀 수 있는 문제였다. 이 문제를 한번에 풀지 못했다. 아직 활용이 부족한 것 같다.</p></div><footer class=entry-footer><span title=2021-10-20T00:00:00+00:00>2021년 10월 20일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 1043 거짓말 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-1043-%EA%B1%B0%EC%A7%93%EB%A7%90-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 2343 기타 레슨 with Python</h2></header><div class=entry-content><p>📌 BOJ 2343 기타 레슨 💡 조건 강의의 수 N (1 ≤ N ≤ 100,000)
+블루레이의 수 M (1 ≤ M ≤ N) 블루레이를 녹화할 때, 강의의 순서가 바뀌면 안 된다. 각 강의의 길이가 분 단위(자연수)로 주어진다. 가능한 블루레이의 크기 중 최소를 구하는 문제. 이분탐색 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 9 3 1 2 3 4 5 6 7 8 9 실행결과 17 ⌨️ 문제 풀이 이분탐색을 위해 left, right, mid 변수를 초기화 해줍니다.
+left는 입력받은 강의 시간 배열의 가장 큰 값 right는 입력받은 강의 시간 배열의 합 mid = (left + right) // 2 블루레이의 크기에 몇개의 강의가 들어가는지 검사하여 반환하는 함수를 만들어줍니다.
+여기서 블루레이의 크기는 mid를 기준으로 검사를 해준다.
+def get_cnt(): count = 0 temp = 0 for i in range(n): if temp + arr[i] > mid: count += 1 temp = 0 temp += arr[i] if temp: count += 1 return count
+left변수가 right 변수보다 크거나 같을 때까지 반복하여 진행한 뒤, left, right, mid 중 가장 큰 값을 출력한다.
+블루레이의 크기가 모두 같아야하기 때문에 최댓값을 출력하는 것이다.
+...</p></div><footer class=entry-footer><span title=2021-10-19T00:00:00+00:00>2021년 10월 19일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 2343 기타 레슨 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-2343-%EA%B8%B0%ED%83%80-%EB%A0%88%EC%8A%A8-with-python/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>[BOJ] 3184 양 with Python</h2></header><div class=entry-content><p>📌 BOJ 3184 양 💡 조건 R과 C가 주어지며(3 ≤ R, C ≤ 250), 각 수는 마당의 행과 열의 수를 의미한다.
+R개의 줄은 C개의 글자를 가진다. 이들은 마당의 구조(울타리, 양, 늑대의 위치)를 의미한다. 글자 '.' (점)은 빈 필드를 의미하며, 글자 '#'는 울타리를, 'o'는 양, 'v'는 늑대를 의미한다. 한 칸에서 수평, 수직만으로 이동할수 있다.
+영역 안의 양의 수가 늑대의 수보다 많다면 이기고, 늑대가 많으면 양은 사라진다. 넓이 우선 탐색(BFS) 알고리즘 유형의 문제 🔖 예제 및 실행결과 예제 6 6 ...#.. .##v#. #v.#.# #.o#.# .###.# ...### 실행결과 0 2 ⌨️ 문제 풀이 양과 늑대의 수를 담을 answer 리스트를 각각의 원소를 0으로 초기화하여 생성한다.
+이미 방문했던 곳의 좌표를 담을 set 자료형 visited를 생성한다. 이중 반복문으로 필드를 순회하면서, 다음 두가지에 해당하면 BFS를 수행한다. (i, j) 가 visited 에 방문하지 않았을 때 (i, j) 에 해당하는 필드 값이 v 혹은 o 일 때 bfs 함수에서 vo라는 set()이 두개 담긴 리스트를 생성해준다.
+큐에는 bfs 를 수행하기 위해 받아온 x, y 값을 넣어주고, 큐가 빌 때까지 수행한다. 큐에서 뽑아낸 x, y 좌표가 필드에서 양인지 늑대인지 구문하여 vo[1] 혹은 v[0] 에 저장해준다.
+현재 좌표에서 상하좌우를 순회하며 방문하지 않았고, #이 아닌 필드의 좌표를 큐와 visited 에 넣어준다. 큐가 비어 while 반복문이 종료되면, 양의 수와 늑대의 수를 비교하여
+수가 더 작은 쪽은 0으로, 큰 쪽은 숫자 그대로 반환한다. bfs 함수에서 반환받은 값을 answer 원소에 각각 더해준다. 🖥 소스 코드 from sys import stdin from collections import deque n, m = map(int, stdin.readline().split()) board = [] for n in range(n): board.append(list(stdin.readline().rstrip())) dx, dy = [1, -1, 0, 0], [0, 0, -1, 1] visited = set() def bfs(x, y): vo = [set(), set()] q = deque() q.append((x, y)) visited.add((x, y)) while q: x, y = q.popleft() if board[x][y] == 'o': vo[1].add((x, y)) elif board[x][y] == 'v': vo[0].add((x, y)) for i in range(4): nx, ny = dx[i] + x, dy[i] + y if -1 &lt; nx &lt; n and -1 &lt; ny &lt; m: if board[nx][ny] != '#' and (nx, ny) not in visited: q.append((nx, ny)) visited.add((nx, ny)) if len(vo[0]) &lt; len(vo[1]): return 0, len(vo[1]) else: return len(vo[0]), 0 answer = [0, 0] for i in range(n): for j in range(m): if (board[i][j] == 'v' or board[i][j] == 'o') and (i, j) not in visited: v, o = bfs(i, j) answer[0] += o answer[1] += v print(*answer) 💾 느낀점 BFS 문제였고, 쉽게 풀 수 있는 문제였다. 다른 사람이 내 글을 보고 잘 이해할 수 있을지는 모르겠다. 조금 더 쉽게 설명할 수 있게 더 높은 수준의 이해가 필요할 것 같다.</p></div><footer class=entry-footer><span title=2021-10-19T00:00:00+00:00>2021년 10월 19일</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Jxun-h</span></footer><a class=entry-link aria-label="post link to [BOJ] 3184 양 with Python" href=https://jxun-h.github.io/posts/problem-solving/boj-3184-%EC%96%91-with-python/></a></article><footer class=page-footer><nav class=pagination><a class=prev href=https://jxun-h.github.io/series/boj/page/18/>«&nbsp;Prev&nbsp;18/21
+</a><a class=next href=https://jxun-h.github.io/series/boj/page/20/>Next&nbsp;20/21&nbsp;»</a></nav></footer></main><footer class=footer><span>&copy; 2026 <a href=https://jxun-h.github.io/>Jxun-h Dev Log</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script></body></html>

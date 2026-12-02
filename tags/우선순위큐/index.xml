@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>우선순위큐 on Jxun-h Dev Log</title>
     <link>https://jxun-h.github.io/tags/%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%ED%81%90/</link>
@@ -9,8 +9,8 @@
       <url>https://jxun-h.github.io/images/papermod-cover.png</url>
       <link>https://jxun-h.github.io/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en</language>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
     <lastBuildDate>Mon, 25 Oct 2021 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://jxun-h.github.io/tags/%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%ED%81%90/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -18,12 +18,60 @@
       <link>https://jxun-h.github.io/posts/problem-solving/boj-13334-%EC%B2%A0%EB%A1%9C-with-python/</link>
       <pubDate>Mon, 25 Oct 2021 00:00:00 +0000</pubDate>
       <guid>https://jxun-h.github.io/posts/problem-solving/boj-13334-%EC%B2%A0%EB%A1%9C-with-python/</guid>
-      <description>📌 BOJ 13334 철로 💡 조건 사람 수를 나타내는 양의 정수 n (1 ≤ n ≤ 100,000)
-n개의 각 줄에 정수 쌍 (hi, oi)가 주어진다.
-−100,000,000 ≤ hi ≤ 100,000,000
-−100,000,000 ≤ oi ≤ 100,000,000
-oi != hi
-철로의 길이를 나타내는 정수 d (1 ≤ d ≤ 200,000,000) 집과 사무실 모두가 철로 길이 안에 들어갈 수 있는 최대의 개수를 구하는 문제. 우선순위 큐, 즉 자료구조를 활용하는 문제. 🔖 예제 및 실행결과 예제 8 5 40 35 25 10 20 10 25 30 50 50 60 30 25 80 100 30 실행결과 4 ⌨️ 문제 풀이 가장 먼저 집과 사무실의 위치를 입력받는데, 그 위치가 정렬이 된 데이터가 아니기에 계산을 용이하도록 하기 위해</description>
+      <description>&lt;br&gt;
+&lt;h2 id=&#34;-boj-13334-철로&#34;&gt;📌 &lt;a href=&#34;https://www.acmicpc.net/problem/13334&#34; target=&#34;_blank&#34;&gt;BOJ 13334 철로&lt;/a&gt;&lt;/h2&gt;
+&lt;br&gt;
+&lt;h3 id=&#34;-조건&#34;&gt;💡 조건&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;사람 수를 나타내는 양의 정수 &lt;code&gt;n&lt;/code&gt; &lt;code&gt;(1 ≤ n ≤ 100,000)&lt;/code&gt;&lt;br&gt;
+&lt;code&gt;n&lt;/code&gt;개의 각 줄에 정수 쌍 &lt;code&gt;(hi, oi)&lt;/code&gt;가 주어진다.&lt;br&gt;
+&lt;code&gt;−100,000,000 ≤ hi ≤ 100,000,000&lt;/code&gt;&lt;br&gt;
+&lt;code&gt;−100,000,000 ≤ oi ≤ 100,000,000&lt;/code&gt;&lt;br&gt;
+&lt;code&gt;oi != hi&lt;/code&gt;&lt;br&gt;
+철로의 길이를 나타내는 정수 &lt;code&gt;d&lt;/code&gt; &lt;code&gt;(1 ≤ d ≤ 200,000,000)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;집과 사무실 모두가 철로 길이 안에 들어갈 수 있는 최대의 개수를 구하는 문제.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;우선순위 큐, 즉 자료구조를 활용하는 문제.&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;br&gt;
+&lt;h3 id=&#34;-예제-및-실행결과&#34;&gt;🔖 예제 및 실행결과&lt;/h3&gt;
+&lt;h4 id=&#34;예제&#34;&gt;예제&lt;/h4&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;8&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;5&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;40&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;35&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;25&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;10&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;20&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;10&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;25&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;30&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;50&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;50&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;60&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;30&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;25&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;80&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;100&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;30&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id=&#34;실행결과&#34;&gt;실행결과&lt;/h4&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;mi&#34;&gt;4&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;-문제-풀이&#34;&gt;⌨️ 문제 풀이&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;가장 먼저 집과 사무실의 위치를 입력받는데, 그 위치가 정렬이 된 데이터가 아니기에 계산을 용이하도록 하기 위해&lt;br&gt;
+데이터를 전처리를 해준 후, &lt;code&gt;data&lt;/code&gt; 리스트에 넣는다.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;철로의 길이를 입력받는다.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;data&lt;/code&gt;를 순회하면서, 집과 사무실의 거리가 철로의 길이보다 짧을 경우에만 &lt;code&gt;roads&lt;/code&gt; 리스트에 넣어준다.&lt;br&gt;
+&lt;strong&gt;모든 곳에서의 선분 d(철로의 길이) 안에 집과 사무실이 모두 안에 들어가야 하기 때문이다.&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;3번을 수행시켜 얻은 &lt;code&gt;roads&lt;/code&gt; 리스트를 정렬시킨다.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;정렬시킨 &lt;code&gt;roads&lt;/code&gt; 배열을 다시 순회하면서, &lt;code&gt;heapq&lt;/code&gt; 를 만들어 큐가 비어있을 경우 정렬된 데이터를 넣는다.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;큐&lt;/code&gt;의 시작점 위치가 &lt;code&gt;(현재 지정된 road의 끝나는 지점 - 철로 길이)&lt;/code&gt; 보다 짧으면 &lt;code&gt;큐&lt;/code&gt;에서 데이터를 뺀다.&lt;br&gt;
+&lt;code&gt;큐&lt;/code&gt;에 들어가 있는 집과 사무실 좌표 &lt;code&gt;순서쌍의 개수&lt;/code&gt;가 정답이기 때문에&lt;br&gt;
+철로의 길이 범위 밖으로 좌표가 나가는 애들은 과함하게 잘라준다.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
   </channel>
 </rss>
