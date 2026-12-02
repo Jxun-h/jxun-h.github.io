@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>데이터정합성 on Jxun-h Dev Log</title>
+    <link>https://jxun-h.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%A0%95%ED%95%A9%EC%84%B1/</link>
+    <description>Recent content in 데이터정합성 on Jxun-h Dev Log</description>
+    <image>
+      <title>Jxun-h Dev Log</title>
+      <url>https://jxun-h.github.io/images/papermod-cover.png</url>
+      <link>https://jxun-h.github.io/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Wed, 02 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <atom:link href="https://jxun-h.github.io/tags/%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%A0%95%ED%95%A9%EC%84%B1/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>목록과 엑셀이 다른 숫자를 보여준다</title>
+      <link>https://jxun-h.github.io/engineering/11-list-and-export-disagree/</link>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/11-list-and-export-disagree/</guid>
+      <description>같은 질문에 답이 둘이면 둘은 반드시 달라진다.</description>
+    </item>
+  </channel>
+</rss>

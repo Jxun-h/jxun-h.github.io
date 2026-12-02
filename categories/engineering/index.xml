@@ -11,8 +11,29 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 +0900</lastBuildDate>
     <atom:link href="https://jxun-h.github.io/categories/engineering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>한 칸만 바꿨는데 옆 칸이 같이 바뀐다</title>
+      <link>https://jxun-h.github.io/engineering/13-partial-update-overwrites-everything/</link>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/13-partial-update-overwrites-everything/</guid>
+      <description>null 은 값이 없다와 건드리지 마라를 동시에 뜻할 수 없다.</description>
+    </item>
+    <item>
+      <title>저장과 전송을 한 버튼에 묶으면</title>
+      <link>https://jxun-h.github.io/engineering/12-save-and-send-in-one-button/</link>
+      <pubDate>Wed, 02 Dec 2026 15:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/12-save-and-send-in-one-button/</guid>
+      <description>트랜잭션이 닿지 않는 곳에 쓰기 시작하면 그때부터 상태가 설계의 중심이 된다.</description>
+    </item>
+    <item>
+      <title>목록과 엑셀이 다른 숫자를 보여준다</title>
+      <link>https://jxun-h.github.io/engineering/11-list-and-export-disagree/</link>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/11-list-and-export-disagree/</guid>
+      <description>같은 질문에 답이 둘이면 둘은 반드시 달라진다.</description>
+    </item>
     <item>
       <title>문구를 코드 밖으로 뺐더니 배포가 둘로 늘었다</title>
       <link>https://jxun-h.github.io/engineering/10-messages-outside-the-code/</link>
