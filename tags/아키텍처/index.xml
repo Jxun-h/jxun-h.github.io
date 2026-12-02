@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:30:00 +0900</lastBuildDate>
     <atom:link href="https://jxun-h.github.io/tags/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>연동할 채널이 하나 늘 때마다 왜 처음부터인가</title>
+      <link>https://jxun-h.github.io/engineering/08-channel-integration/</link>
+      <pubDate>Wed, 02 Dec 2026 13:30:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/08-channel-integration/</guid>
+      <description>공통화의 기준은 코드가 비슷한가가 아니라 바뀌는 이유가 같은가다.</description>
+    </item>
     <item>
       <title>화면만 고쳤더니 밤에 배치가 되돌려 놨다</title>
       <link>https://jxun-h.github.io/engineering/05-dual-entry-points/</link>

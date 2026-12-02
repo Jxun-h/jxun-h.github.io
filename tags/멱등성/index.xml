@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:00:00 +0900</lastBuildDate>
     <atom:link href="https://jxun-h.github.io/tags/%EB%A9%B1%EB%93%B1%EC%84%B1/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>긁어온 데이터에는 믿을 만한 키가 없다</title>
+      <link>https://jxun-h.github.io/engineering/09-collected-data-has-no-stable-key/</link>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0900</pubDate>
+      <guid>https://jxun-h.github.io/engineering/09-collected-data-has-no-stable-key/</guid>
+      <description>외부 데이터는 중복으로 온다고 가정한다. 중복은 예외가 아니라 정상 동작이다.</description>
+    </item>
     <item>
       <title>멱등성 없는 재시도가 재고를 두 번 깎는다</title>
       <link>https://jxun-h.github.io/engineering/01-idempotent-retry/</link>
