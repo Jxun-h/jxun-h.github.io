@@ -1,0 +1,3 @@
+# SRI(integrity) 해시가 바이트 단위로 걸려 있으므로 줄끝 변환 금지
+*.css -text
+*.js -text
